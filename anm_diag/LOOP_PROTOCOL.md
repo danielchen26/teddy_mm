@@ -401,6 +401,16 @@ one class, the five, proposed from the witnesses by `events.propose_types`. Pass
 not add, TEDDY's state carries 0.93 on PD-L1 and its head's output as trained 0.09. Every cell had been read before;
 it checks the method and is not confirmatory.
 
+**Correcting the head, and the re-audit** ([`runs/head_correction_20261128`](runs/head_correction_20261128/),
+[`runs/reaudit_20261129`](runs/reaudit_20261129/)). The head correction was sealed and read once on 93 units drawn
+by lot; its judge had one pair of 279 with a change of four errors, and it answered nothing. Two rules follow for
+any later run. *Count before the lot*: how many pairs the judge will have is computed from runs already made,
+before data is drawn, and written into the design. *Name the input*: the account's first part is one minus what a
+view of one cell carries; the RNA of the group, one cell's RNA, and the positions given to the encoder are three
+inputs, and a statement about one is not a statement about another. The re-audit measured all three on pairs with
+a known answer and found the state's loss of single genes (0.01 of the knocked-out gene's own transcript, 151
+pairs), which the 512-component view had hidden.
+
 ## Commands
 
 ```

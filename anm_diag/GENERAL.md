@@ -504,6 +504,17 @@ A composition rule asked of every unit, with an answer known beforehand. Three t
 - *Relative readouts are centred first.* RNA levels are shares: a unit that removes an abundant transcript moves every
   other gene by one factor, which is no departure.
 
+**What the model is for, measured** ([`runs/reaudit_20261129`](runs/reaudit_20261129/)). Before asking a loop to
+correct a model, ask where the changes it is judged on live. Here 30% of the squared change is broad and in the RNA,
+and the state carries it; 59% is the knocked-out gene's own protein, of which about half is in the group's RNA and
+none in the state; the rest happens after transcription. Two general points:
+
+- *An account needs its input named.* A summary of the input, the input of one unit, the input of the group and
+  what the model is actually given can differ by a factor of ten on the same pair. An account that compares a state
+  with a summary nearly as lossy as the state reports "not in the input" where the loss is the state's.
+- *A known answer for the state itself.* The perturbed entity's own measurement is in the data by construction; what
+  the state keeps of it measures the loss before the state on every unit, with no second modality.
+
 **What is not done.** The auxiliary fits of the account are linear. One class of edge was tried, in one study; the
 edge across cell types was not tested (the THP-1 screen has no such unit that is not final). The typed state had
 nothing to bring back in the units opened, so its evidence is still that of run 41. The pair's own share is explored,
