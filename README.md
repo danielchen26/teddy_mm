@@ -377,6 +377,19 @@ repairs that were made delivered about two thirds. Disease is untested: every do
   witnesses group the five into one class with nothing declared by hand. Passed. For TEDDY, of the part that does not
   add on PD-L1: 0.94 at the input, 0.93 at the state, 0.87 read from the state by a readout of control cells, 0.09 at
   the head's output as trained. A check of the method on an answer known beforehand, not a finding on data never read.
+- **Correcting the head (28 November; on the owner's word; design, pass line and lot committed first;**
+  [`head_correction_20261128/`](anm_diag/runs/head_correction_20261128/)**): the run did not answer its question.**
+  93 units drawn by lot from the 188 never read, three rows of the head's last layer refitted. Of the 279 pairs the
+  judge had, one changed by four errors. A fault of the design: the final audit already showed that 2% of such pairs
+  change, and the count was not made before the lot. The 93 units are spent; 95 remain closed.
+- **A re-audit of the loop's own account (29 November; no new data, no training, no rule changed;**
+  [`reaudit_20261129/`](anm_diag/runs/reaudit_20261129/)**):** 146 of 9,920 pairs change (1.5%): 59% of the squared
+  change is the knocked-out gene's own protein, 30% the IFN-γ pathway, 9% other. The state carries a median of 0.01
+  of the knocked-out gene's own transcript (151 pairs): the encoder is given 2,048 positions where a cell has a
+  median of 3,386 known detected genes, and the mean over positions drops a single gene even when its token is
+  there. The account's "input" was 512 components, which keep 16% of it, so it could not see this. "Not in the
+  input" is mostly right for one cell and wrong for the group, where about half of an own pair's change is in the
+  RNA. The head as shipped is in no forecast of the loop. The forecasts and the final audit are untouched.
 - **Corrected along the way:** the first sealed run fed the head un-normalized embeddings; after the fix the designs
   were resealed and run once. Loss locations did not change; magnitudes did. A post hoc two-sided reread
   (exploratory) drops the MHC-I head claim and moves HLA-E's step one stage later.

@@ -246,6 +246,12 @@ A check with a known answer followed ([`runs/known_answer_20261127`](runs/known_
 data alone whether each knockout composes with IFN-γ by addition, the rule refuses exactly IFNGR1, IFNGR2, JAK1,
 JAK2 and STAT1 among 95 knockouts, each with a witness, and groups them into one class by its witnesses. TEDDY's state
 carries 0.93 of the part that does not add on PD-L1; the head's output as trained 0.09.
+An attempt to correct the head on 93 units drawn by lot had one pair to judge and answered nothing
+([`runs/head_correction_20261128`](runs/head_correction_20261128/)). The re-audit that followed
+([`runs/reaudit_20261129`](runs/reaudit_20261129/)) found where the model does lose: the state keeps broad changes
+and drops single genes (a median of 0.01 of the knocked-out gene's own transcript over 151 pairs), first at the
+2,048 positions the encoder is given and then at the mean over them; and that the account's "input", 512
+components, was nearly as blind to a single gene, so "not in the input" had been read for more than it says.
 
 ```
 python -m anm_diag scope SPEC.yaml --out DIR
