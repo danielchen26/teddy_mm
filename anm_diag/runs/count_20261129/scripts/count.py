@@ -176,7 +176,7 @@ def main():
     declared = K.declared()
     closed = json.loads((RUNS / "head_correction_20261128" / "results" / "units.json").read_text())["kept_closed"]["units"]
     n_closed = {k: sum(1 for u in closed if u.endswith("| " + COND[k])) for k in ("ctl", "co")}
-    seen53 = {(p["condition"], p["event"]): p["errors"] for p in json.loads((RUNS / "reaudit_20261129" / "results" / "own_transcript.json").read_text())["pairs"]}
+    seen53 = {(p["condition"], p["event"]): p["quick_errors"] for p in json.loads((RUNS / "reaudit_20261129" / "results" / "own_transcript.json").read_text())["pairs"]}
     out = {"rule": {"errors": FOUR, "each_half": TWO, "cells_per_half": MIN_HALF, "gene_mean_per_10000": MIN_MEAN, "partitions": PARTITIONS, "seed": SEED},
            "conditions": {}, "units": [], "closed_units": n_closed}
     check = []
