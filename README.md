@@ -390,6 +390,13 @@ repairs that were made delivered about two thirds. Disease is untested: every do
   there. The account's "input" was 512 components, which keep 16% of it, so it could not see this. "Not in the
   input" is mostly right for one cell and wrong for the group, where about half of an own pair's change is in the
   RNA. The head as shipped is in no forecast of the loop. The forecasts and the final audit are untouched.
+- **Count first (29 November; nothing trained, no closed unit opened;**
+  [`count_20261129/`](anm_diag/runs/count_20261129/)**):** on the 385 units whose RNA is at hand, 1.16 million
+  (knockout, gene) pairs. Replicated at four errors: 145 of 170 own transcripts; 2,813 pairs of the five IFN-γ
+  pathway knockouts (184 to 372 genes each under a signal, none with no signal given); and 604 of 1.12 million pairs
+  of every other knockout, where the null gives 143. Ten other knockouts move ten or more genes, with programmes
+  that make sense (TXNDC17, EIF3K, NONO, HNRNPA1, the mitochondrial ones). The 95 closed units are expected to hold
+  about four such events: too few to carry a sealed test of a model's forecasts for knockouts it has not seen.
 - **Corrected along the way:** the first sealed run fed the head un-normalized embeddings; after the fix the designs
   were resealed and run once. Loss locations did not change; magnitudes did. A post hoc two-sided reread
   (exploratory) drops the MHC-I head claim and moves HLA-E's step one stage later.
