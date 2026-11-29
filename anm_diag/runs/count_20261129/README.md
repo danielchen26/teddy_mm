@@ -86,6 +86,38 @@ not in the expectation); the five move tens of genes each (hundreds); 5 to 15 br
 by the rule as declared, 27 knockouts; the rule's line is 2 to 5 genes, and 15 units show ten or more); at least 30
 pairs above the null in the closed units, 0.5 (about 69).
 
+## Two checks added after the count
+
+Both were made the same evening, when the three steps proposed after the count were audited again
+([`NEXT.md`](NEXT.md)). Neither reads a unit that had not been read.
+
+**Clones.** "Replicated" above means the two random halves of a unit's cells agree. In a pooled screen the two
+halves can hold cells of the same clones, and then they agree for a reason that is not the knockout: a recent
+preprint shows this on sixteen screens, this one among them ([Huang 2026](https://doi.org/10.48550/arXiv.2610.32962)).
+So the count was made again under IFN-γ, the one condition whose guide labels are at hand here, with the halves made
+of different guides: the unit's largest guide against its other guides. The null was made harder too: mock units of
+three or four whole non-targeting guides, so that a mock unit carries its own clones
+([`results/clones_check.json`](results/clones_check.json), 3,074 genes, 59 non-targeting guides of at least 40 cells).
+
+| replicated gene pairs, IFN-γ | at four errors | in random halves | across guides |
+|---|---|---|---|
+| the five (5 units) | 1,141 | 1,087 | 1,056 |
+| every other knockout (90 units) | 187 | 161 | 144 |
+| a mock unit of 3 non-targeting guides (per unit; the largest) | 0.49; 5 | 0.38; 3 | 0.40; 4 |
+| a mock unit of 4 non-targeting guides (per unit; the largest) | 0.36; 4 | 0.27; 3 | 0.27; 3 |
+
+The count stands. Across guides the other knockouts keep 144 of 161 pairs, and the same knockouts lead: TXNDC17 44,
+EIF3K 18, SSR2 11, SET 10, NONO 8. Shared clones are not what the count sees under IFN-γ. With no signal given and in
+the co-culture the same check was not made: the guide labels of those cells are not at hand here.
+
+**Families.** Could a rule that finds types among events be tried on the broad knockouts? A tally on
+`results/count.json` ([`results/families.json`](results/families.json)): leaving out the five, 37 units of 24
+knockouts show at least four replicated genes beyond their own. Calling two units of one condition alike when they
+share three of their strongest genes, there is one family: C1QBP, CD47, SLIRP and VDAC2 in the co-culture, which all
+move the mitochondrial transcripts (MT-CO, MT-ND). No other two knockouts are alike. The share of mitochondrial
+transcripts is also a usual sign of the condition a cell is in, so this one family may not be a pathway at all.
+**This library holds 24 events to type and at most one type to find.**
+
 ## Limits
 
 - The 111 IFN-γ events whose RNA was never exported, and THP-1, are not in the count.
@@ -100,6 +132,8 @@ pairs above the null in the closed units, 0.5 (about 69).
 
 ```
 python scripts/count.py --cells CELLS.tsv --library LIBRARY.npz --counts MEL_COUNTS... --counts-ifn COUNTS_IFN.npz --packs PACK...
+python scripts/clones.py --library LIBRARY.npz --counts-ifn COUNTS_IFN.npz
+python scripts/families.py
 ```
 
 `CELLS.tsv` is the list of run 52. The count files of the 93 units of run 52 were written on the owner's machine

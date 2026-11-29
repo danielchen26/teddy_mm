@@ -1,0 +1,96 @@
+# After the count: the three steps audited again, and the public data that could carry the test — 29 November 2026
+
+Asked by the owner: audit the three steps proposed after the count and say how much of each can be done; then look
+for public perturbation data on which a model built on the TEG could be shown to work on cells. Nothing was trained,
+no data set was downloaded, no closed unit and no reserve donor was opened. The papers were found through PubMed,
+bioRxiv, arXiv and a web search; what was read of each is said at the end.
+
+## The three steps, audited again
+
+| step, as proposed | what this library gives it | how much can be done |
+|---|---|---|
+| 1. No training: let the rule that proposes types find them among the broad knockouts | 24 knockouts to type and one family to find ([`results/families.json`](results/families.json)), which may be the condition of the cells and not a pathway | All of it, in minutes. It answers almost nothing: one family found or missed is an anecdote, and it says nothing about the type of an event never seen. Worth running only to see that the code path works. |
+| 2. Write the data in TEG form; train two small models of equal size, one given the typed event and one not; leave events out | 179 knockouts, of which 5 + 24 move more than their own transcript; the own transcript is answered by anything that is told the event (145 of 170) | Half. The data format is worth writing, because the same format reads the public sets below. The comparison is not worth running here: with 29 informative events its outcome is known beforehand and it has no interval over events. |
+| 3. A sealed test on public data | nothing: the 95 closed units are expected to hold about four broad events | This is the step that has to carry the weight, and development has to move there too, not only the test. |
+
+The clone check added to the count ([`README.md`](README.md)) does not change this: the count stands.
+
+**Why.** A model that takes typed events can only be tested where there are many events of broad effect, replicated
+by something other than the same clones, and where the types have a known answer. This library was built for another
+question: three conditions and twenty proteins around one pathway. It stays the place where TEDDY is audited.
+
+## What "works on cells" would have to mean
+
+Two layers. The first: its forecasts are no worse than the simple rivals'. The second, which is what the loop needs:
+when the audit points at a part of the model, that part can be changed, and a sealed test gets better.
+
+The design ([`../typed_state_20261125/DESIGN.md`](../typed_state_20261125/DESIGN.md)) makes the first three claims
+below, and the native model of the owner's other project the fourth. Each can be tested on a data set that has a
+known answer, against a simple rival:
+
+| claim | on cells | known answer | simple rival |
+|---|---|---|---|
+| **A. Types.** Events that no readout tells apart are one type | knockdowns of one protein complex; cytokines of one family | CORUM complexes; cytokine families and receptors | clustering the mean profiles |
+| **B. Composition.** Two events on different blocks add; on the same block they do not | two genes perturbed in one cell | the measured double | the sum of the two singles |
+| **C. Context.** What an event does depends on the state it meets | one knockdown at rest and after stimulation; one cytokine in sixteen cell types; one line against another | the measured profile in the other context or donor | the mean over contexts; a linear model |
+| **D. Histories.** The state is what the history leaves | signals given in sequence over days | the sequence that was given | a classifier on the final RNA |
+
+The public yardstick is hard. On double perturbations no deep model was better than the sum of the two singles; on
+single perturbations never seen none was consistently better than the mean of the training set or a linear model;
+and on the 5,035 interactions found among 124,000 no model was better than predicting no change
+([Ahlmann-Eltze 2025](https://doi.org/10.1038/s41592-025-02772-6)).
+
+## The data
+
+| data set | events | what replicates an effect | serves | access and size | limits |
+|---|---|---|---|---|---|
+| [Replogle 2022](https://doi.org/10.1016/j.cell.2022.05.013): CRISPRi in K562 (all expressed genes, day 8; essential genes, day 6) and RPE1 (essential genes, day 7) | more than 2.5 million cells; 2,987 of 9,608 knockdowns change the cell as a whole (11 of 585 controls do); **1,973 strong events** (at least 50 genes changed); 327 CORUM complexes present, members correlate at 0.61 against 0.10 | most genes carry one library element (two guides in one vector), so there are no independent guides; the second cell line replicates the essential genes | A, C (two lines), the yardstick for events never seen | browser with single-cell and pseudobulk files (gwps.wi.mit.edu); read by `pertpy` in the scPerturb format; sizes not checked | RNA only; cell lines |
+| [Norman 2019](https://doi.org/10.1126/science.aax4438): CRISPR activation in K562, singles and pairs | 287 perturbations (132 pairs and their singles), about 110,000 cells, 273 cells per perturbation (median) | one pooled experiment | B, the yardstick for doubles | small; read by `pertpy` | a weighted sum of the two singles already explains 71% of the variance on average; few pairs; one line |
+| [Zhu 2026](https://doi.org/10.1016/j.cell.2026.08.002): CRISPRi of all expressed genes in primary human CD4 T cells at rest, 8 h and 48 h after stimulation | about 22 million cells with one guide; 11,527 genes with an estimate; 575 cells per gene and condition (mean); the median knockdown changes 2 genes, the top 5% more than 427; **3,341 strong events** from 1,860 regulators in 111 clusters, a third of them coherent in only one or two of the three conditions | **four donors and two guides per gene** | A, C, and a two-step history (knockdown, then stimulation, with its time) | cell-level counts, pseudobulk counts and estimates on the CZI Virtual Cell Models platform; raw data GEO GSE314342; large | RNA only (probe-based); one stimulation |
+| [Oesinghaus 2025](https://doi.org/10.64898/2025.12.12.693897), preprint: 90 cytokines and a control on blood cells of 12 donors, 24 h | 9,697,974 cells, 16 cell types; strong responses to IL-1, the common-γ-chain interleukins, IL-4, IL-10, the interferons and IL-32-β, most other cytokines act on one or a few cell types | **twelve donors** | A (families), C (cell type, and four donors with a high interferon baseline), edges (a cytokine that acts through a second one: IL-2, IL-12 and IL-15 on monocytes through the IFN-γ of NK cells) | per the provider's page: pseudobulk about 6 GB, cells 41 GB, CC BY-NC 4.0 | no gene is perturbed; one time point, so direct and indirect effects are mixed |
+| [Hutchins 2026](https://doi.org/10.1038/s41592-026-03213-8): signals given in sequence to human embryonic stem cells | three screens of 19,155, 11,857 and 9,921 cells; combinations of six pathways given in sequence, over up to four steps; 64 conditions in two of the screens | — | **D**, the only one with ordered histories longer than two | small; whether the data are public could not be confirmed (the journal's page could not be opened from here) | about 150 to 300 cells per condition |
+| [Zhang 2026](https://doi.org/10.1016/j.cell.2026.08.035) (not read in full): 1,100 drug and dose conditions in 50 cancer cell lines | 100 million cells | — | C (cell line), amplitude (dose) | very large | a drug has several targets, so the types have no clean answer |
+| this library (run 54) | 179 knockouts at hand in three conditions; **29 events that move more than their own transcript** | guides (checked under IFN-γ) | the audit of TEDDY; the only one with proteins | at hand | too few events |
+
+Two more things that bear on the choice. A typical knockdown is estimated to change about 45 genes and a typical
+essential gene more than 500, most of it below what a standard analysis detects
+([Nadig 2025](https://doi.org/10.1038/s41588-025-02169-3)) (not read in full): the count here, where half of the
+units show nothing, is what the field sees. And on the drug atlas and the cytokine atlas a small generative model
+given only the labels of a condition is reported to come close to the agreement between repeated measurements
+([Conci 2026](https://doi.org/10.64898/2026.10.30.763081)) (not read in full): there the usual task leaves little
+room for any model to stand out.
+
+## Reading
+
+- **There is such data for A, B and C**, with roughly a hundred times the events of this library (1,973 and 3,341 strong
+  events against 29), with known answers for the types, and in two sets with donors as replicates.
+- **For D there is only small data.** D is the claim that set the native model apart on symbols (long histories). A
+  cell in a pooled screen carries one or two events. So public cell data can show that the model works on cells in
+  the sense of A to C; it cannot today show the long-history advantage at scale.
+- **The bar is public and high.** A realistic "works": as good as the sum, the mean and the linear model on the
+  yardstick, and the known types found. A win over them would be news and is not to be promised.
+- **The clones lesson carries over.** Where a screen offers donors or independent guides, replication is judged
+  across them and not across random halves of cells ([Huang 2026](https://doi.org/10.48550/arXiv.2610.32962)).
+  Replogle 2022 offers neither for most genes; its second cell line is the replicate.
+- None of these has the twenty proteins. They test a model built on the TEG on RNA; the audit of TEDDY stays here.
+
+## Proposed, not started
+
+1. Count first, on pseudobulk-size files: for each candidate, how many (event, gene) pairs can be judged across its
+   own replicates, by the rule of the count.
+2. Development on Norman 2019 (small; B and the yardstick for doubles) and on Replogle 2022, essential genes in K562
+   and RPE1 (A against CORUM; C across the two lines; the yardstick for events never seen).
+3. The sealed test inside Zhu 2026, by lot and declared before its test part is downloaded: perturbed genes held out
+   and one donor held out. It is another laboratory, primary cells and another technology than the development sets.
+4. Hutchins 2026 for D, if its data turn out to be public.
+
+Each of these needs the owner's word: nothing is downloaded and nothing is trained before it.
+
+## What was read
+
+Read in the full text, by passages: Replogle 2022 (design, the tests, the complexes, data availability), Norman 2019
+(main text), Zhu 2026 (design, replication, clusters, data availability), Oesinghaus 2025 (design, donors,
+families, cascades), Hutchins 2026 (design and methods; its data-availability statement is not in the copy read),
+Ahlmann-Eltze 2025 and Huang 2026 (through an account of the full text). Abstract only: Nadig 2025, Zhang 2026,
+Conci 2026. GEO could not be queried from here, so the accession above is as the paper gives it. Numbers taken from
+a full text delivered by a connector can lose formatting and should be checked in the paper before they are used.
