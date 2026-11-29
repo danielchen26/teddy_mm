@@ -1,0 +1,7589 @@
+{
+ "rule": {
+  "errors": 4.0,
+  "each_half": 2.0,
+  "cells_per_half": 20,
+  "gene_mean_per_10000": 0.5,
+  "partitions": 5,
+  "seed": 20261129
+ },
+ "conditions": {
+  "Control": {
+   "units": 141,
+   "cells": 24347,
+   "control_cells": 3978,
+   "genes": 3125,
+   "genes_by_kind": {
+    "own": {
+     "pairs": 63,
+     "four_errors": 50,
+     "replicated": 48,
+     "replicated_and_by_1.5": 25,
+     "replicated_and_by_2": 9
+    },
+    "pathway": {
+     "pairs": 15621,
+     "four_errors": 5,
+     "replicated": 4,
+     "replicated_and_by_1.5": 0,
+     "replicated_and_by_2": 0
+    },
+    "other": {
+     "pairs": 424941,
+     "four_errors": 153,
+     "replicated": 132,
+     "replicated_and_by_1.5": 5,
+     "replicated_and_by_2": 0
+    }
+   },
+   "proteins_by_kind": {
+    "own": {
+     "pairs": 14,
+     "four_errors": 8,
+     "replicated": 8
+    },
+    "pathway": {
+     "pairs": 99,
+     "four_errors": 0,
+     "replicated": 0
+    },
+    "other": {
+     "pairs": 2707,
+     "four_errors": 11,
+     "replicated": 9
+    }
+   },
+   "null": {
+    "mock_units": 135,
+    "cells_per_mock_unit": 145,
+    "genes": {
+     "four_errors_per_unit": 0.6,
+     "replicated_per_unit": 0.48148148148148145,
+     "replicated_largest": 5,
+     "replicated_95th": 2.0,
+     "four_errors_largest": 5
+    },
+    "proteins": {
+     "four_errors_per_unit": 0.007407407407407408,
+     "replicated_per_unit": 0.007407407407407408,
+     "replicated_largest": 1
+    }
+   },
+   "broad_events": [
+    "EIF3K",
+    "HNRNPA1",
+    "NONO",
+    "TXNDC17"
+   ],
+   "replicated_pairs_beyond_own_in_the_ten_largest_units": 66,
+   "replicated_pairs_beyond_own": 136
+  },
+  "Co-culture": {
+   "units": 149,
+   "cells": 37871,
+   "control_cells": 5897,
+   "genes": 2893,
+   "genes_by_kind": {
+    "own": {
+     "pairs": 66,
+     "four_errors": 61,
+     "replicated": 61,
+     "replicated_and_by_1.5": 33,
+     "replicated_and_by_2": 13
+    },
+    "pathway": {
+     "pairs": 14461,
+     "four_errors": 1808,
+     "replicated": 1722,
+     "replicated_and_by_1.5": 173,
+     "replicated_and_by_2": 89
+    },
+    "other": {
+     "pairs": 416530,
+     "four_errors": 347,
+     "replicated": 311,
+     "replicated_and_by_1.5": 22,
+     "replicated_and_by_2": 8
+    }
+   },
+   "proteins_by_kind": {
+    "own": {
+     "pairs": 14,
+     "four_errors": 11,
+     "replicated": 11
+    },
+    "pathway": {
+     "pairs": 99,
+     "four_errors": 57,
+     "replicated": 56
+    },
+    "other": {
+     "pairs": 2867,
+     "four_errors": 25,
+     "replicated": 24
+    }
+   },
+   "null": {
+    "mock_units": 140,
+    "cells_per_mock_unit": 209,
+    "genes": {
+     "four_errors_per_unit": 0.4642857142857143,
+     "replicated_per_unit": 0.36428571428571427,
+     "replicated_largest": 3,
+     "replicated_95th": 2.0,
+     "four_errors_largest": 3
+    },
+    "proteins": {
+     "four_errors_per_unit": 0.0,
+     "replicated_per_unit": 0.0,
+     "replicated_largest": 0
+    }
+   },
+   "broad_events": [
+    "ACSL3",
+    "ACTA2",
+    "B2M",
+    "C1QBP",
+    "CD47",
+    "DDX17",
+    "EIF3K",
+    "FKBP4",
+    "HNRNPA1",
+    "IDH2",
+    "IFNGR1",
+    "IFNGR2",
+    "JAK1",
+    "JAK2",
+    "NONO",
+    "NPC1",
+    "PFN1",
+    "PTMA",
+    "SET",
+    "SLIRP",
+    "SMAD4",
+    "SSR2",
+    "STAT1",
+    "TFAP2A",
+    "TOP1MT",
+    "TXNDC17",
+    "VDAC2"
+   ],
+   "replicated_pairs_beyond_own_in_the_ten_largest_units": 1856,
+   "replicated_pairs_beyond_own": 2033
+  },
+  "IFNγ": {
+   "units": 95,
+   "cells": 25881,
+   "control_cells": 4000,
+   "genes": 3074,
+   "genes_by_kind": {
+    "own": {
+     "pairs": 41,
+     "four_errors": 37,
+     "replicated": 36,
+     "replicated_and_by_1.5": 18,
+     "replicated_and_by_2": 7
+    },
+    "pathway": {
+     "pairs": 15367,
+     "four_errors": 1141,
+     "replicated": 1087,
+     "replicated_and_by_1.5": 235,
+     "replicated_and_by_2": 102
+    },
+    "other": {
+     "pairs": 276622,
+     "four_errors": 187,
+     "replicated": 161,
+     "replicated_and_by_1.5": 4,
+     "replicated_and_by_2": 0
+    }
+   },
+   "proteins_by_kind": {
+    "own": {
+     "pairs": 14,
+     "four_errors": 10,
+     "replicated": 10
+    },
+    "pathway": {
+     "pairs": 99,
+     "four_errors": 15,
+     "replicated": 14
+    },
+    "other": {
+     "pairs": 1787,
+     "four_errors": 7,
+     "replicated": 7
+    }
+   },
+   "null": {
+    "mock_units": 85,
+    "cells_per_mock_unit": 229,
+    "genes": {
+     "four_errors_per_unit": 0.35294117647058826,
+     "replicated_per_unit": 0.2823529411764706,
+     "replicated_largest": 2,
+     "replicated_95th": 1.0,
+     "four_errors_largest": 2
+    },
+    "proteins": {
+     "four_errors_per_unit": 0.0,
+     "replicated_per_unit": 0.0,
+     "replicated_largest": 0
+    }
+   },
+   "broad_events": [
+    "CDKN1A",
+    "CSPG4",
+    "EIF3K",
+    "HLA-B",
+    "HNRNPA1",
+    "IFNGR1",
+    "IFNGR2",
+    "ITGA3",
+    "JAK1",
+    "JAK2",
+    "NONO",
+    "SET",
+    "SSR2",
+    "STAT1",
+    "STAT3",
+    "TXNDC17"
+   ],
+   "replicated_pairs_beyond_own_in_the_ten_largest_units": 1186,
+   "replicated_pairs_beyond_own": 1248
+  }
+ },
+ "units": [
+  {
+   "condition": "Control",
+   "event": "A2M",
+   "role": "drawn",
+   "cells": 165,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "ACTA2",
+   "role": "drawn",
+   "cells": 183,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "AGA",
+   "role": "drawn",
+   "cells": 155,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MYOF"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "AHNAK",
+   "role": "event",
+   "cells": 155,
+   "genes_four_errors": 3,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.288522867115539,
+    "errors": 5.604056517462137,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "SLC44A1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "APOD",
+   "role": "batch4",
+   "cells": 133,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "IK",
+    "PLEK2"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "APOE",
+   "role": "drawn",
+   "cells": 164,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "YRDC"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "ARMC6",
+   "role": "event",
+   "cells": 139,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "ATP1B1",
+   "role": "drawn",
+   "cells": 176,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.4340881088927271,
+    "errors": 9.76703888244835,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "ATP5MD",
+   "role": "drawn",
+   "cells": 161,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.2324114964358065,
+    "errors": 5.079581135036935,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "B2M",
+   "role": "recorded",
+   "cells": 150,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -1.0010072725729586,
+    "errors": 14.440478195828431,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "BOLA2B",
+   "role": "batch4",
+   "cells": 103,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MIS18A"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "BZW2",
+   "role": "drawn",
+   "cells": 150,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.38362547371107586,
+    "errors": 11.101106429620973,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CCNB1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "C6orf226",
+   "role": "drawn",
+   "cells": 118,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CCND2",
+   "role": "event",
+   "cells": 115,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CCR10",
+   "role": "drawn",
+   "cells": 131,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CD151",
+   "role": "drawn",
+   "cells": 144,
+   "genes_four_errors": 3,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": {
+    "change": -0.20245781712338906,
+    "errors": 4.940338586164391,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RBM3",
+    "SUCO"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CD274",
+   "role": "batch2",
+   "cells": 148,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "PDL1"
+   ],
+   "proteins_replicated": [
+    "PDL1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CD44",
+   "role": "batch2",
+   "cells": 180,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.22095861694002483,
+    "errors": 3.9113550588626014,
+    "replicated": false
+   },
+   "proteins_four_errors": [
+    "MHC1",
+    "CD44",
+    "CD47",
+    "CD58"
+   ],
+   "proteins_replicated": [
+    "MHC1",
+    "CD44",
+    "CD47"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CD47",
+   "role": "batch3",
+   "cells": 148,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.28164685491874963,
+    "errors": 9.937708861137937,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD47"
+   ],
+   "proteins_replicated": [
+    "CD47"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CD58",
+   "role": "event",
+   "cells": 141,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "CD58"
+   ],
+   "proteins_replicated": [
+    "CD58"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CD59",
+   "role": "event",
+   "cells": 175,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.31625149042970424,
+    "errors": 6.385357377796349,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD59"
+   ],
+   "proteins_replicated": [
+    "CD59"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "HMGB1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CD63",
+   "role": "drawn",
+   "cells": 117,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -1.1679525104163577,
+    "errors": 12.704448272182919,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RPL35A"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CDH19",
+   "role": "drawn",
+   "cells": 170,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "BDP1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CDK4",
+   "role": "event",
+   "cells": 140,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.18858097338654195,
+    "errors": 4.603948406673227,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "KIF20B"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CDKN1A",
+   "role": "event",
+   "cells": 163,
+   "genes_four_errors": 4,
+   "genes_replicated": 4,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "LSM4",
+    "NSL1",
+    "MZT1",
+    "SRP9"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CDKN2A",
+   "role": "event",
+   "cells": 124,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": 0.2799132033336944,
+    "errors": 3.9225039163671154,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CHCHD2",
+   "role": "drawn",
+   "cells": 162,
+   "genes_four_errors": 3,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.7282883202015413,
+    "errors": 12.808039523653695,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "ATP5MC3"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CKS1B",
+   "role": "drawn",
+   "cells": 147,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.49553688054265255,
+    "errors": 8.832007304818498,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "HJURP"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CORO1A",
+   "role": "drawn",
+   "cells": 143,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CSPG4",
+   "role": "event",
+   "cells": 162,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CTSA",
+   "role": "event",
+   "cells": 165,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.43712854051977906,
+    "errors": 11.274820912042598,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "CTSD",
+   "role": "drawn",
+   "cells": 182,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.6314287727870861,
+    "errors": 20.486178353920327,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD29"
+   ],
+   "proteins_replicated": [
+    "CD29"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MXD4"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CTSL",
+   "role": "event",
+   "cells": 148,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.8075729359581713,
+    "errors": 13.090836773836054,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MEIS2"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "CXCR4",
+   "role": "batch4",
+   "cells": 119,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "DAG1",
+   "role": "event",
+   "cells": 128,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "DDR1",
+   "role": "drawn",
+   "cells": 131,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "DLL3",
+   "role": "event",
+   "cells": 143,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TGOLN2"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "E2F1",
+   "role": "event",
+   "cells": 105,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "EEA1",
+   "role": "event",
+   "cells": 120,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.12432080044866717,
+    "errors": 3.6681442139247284,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MRPS23"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "EIF3K",
+   "role": "event",
+   "cells": 123,
+   "genes_four_errors": 18,
+   "genes_replicated": 16,
+   "genes_replicated_beyond_own": 15,
+   "own_transcript": {
+    "change": -0.49301142520963825,
+    "errors": 8.227629320407248,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "SNHG7",
+    "EIF1",
+    "C6orf48",
+    "ZFAS1",
+    "MT1X",
+    "KRT10",
+    "SNHG8",
+    "BAG1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "EMP1",
+   "role": "event",
+   "cells": 156,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "UFD1",
+    "LYRM4"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "ENPP1",
+   "role": "event",
+   "cells": 146,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "EVA1A",
+   "role": "event",
+   "cells": 121,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.008357467941377317,
+    "errors": 0.19560011518922354,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "FBXO32",
+   "role": "batch4",
+   "cells": 141,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "FGFR1",
+   "role": "event",
+   "cells": 186,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.13339182387390192,
+    "errors": 4.190680986949042,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "FMN1",
+   "role": "event",
+   "cells": 170,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "FSTL3",
+   "role": "event",
+   "cells": 175,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "GAA",
+   "role": "event",
+   "cells": 142,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "UFC1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "GAS5",
+   "role": "batch4",
+   "cells": 135,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "GPATCH4",
+   "role": "drawn",
+   "cells": 107,
+   "genes_four_errors": 3,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": {
+    "change": -0.28557686566382856,
+    "errors": 5.393441439992876,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "YTHDC1",
+    "SND1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "GRN",
+   "role": "event",
+   "cells": 119,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.33802301119385564,
+    "errors": 11.770097937269425,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "NAE1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "GSEC",
+   "role": "batch4",
+   "cells": 104,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "GSN",
+   "role": "drawn",
+   "cells": 177,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-A",
+   "role": "batch2",
+   "cells": 171,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.31128422357048335,
+    "errors": 6.545343098474449,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-B",
+   "role": "batch2",
+   "cells": 112,
+   "genes_four_errors": 3,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": {
+    "change": -0.08561573780504256,
+    "errors": 1.6862999549750046,
+    "replicated": false
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "HLA-C",
+    "DTWD1",
+    "YRDC"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-C",
+   "role": "event",
+   "cells": 107,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.8929875778226883,
+    "errors": 13.61265398720517,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TXLNA"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-DRB5",
+   "role": "event",
+   "cells": 162,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-E",
+   "role": "batch2",
+   "cells": 123,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.18821878668968448,
+    "errors": 5.827927345087044,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-H",
+   "role": "event",
+   "cells": 158,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CTGF"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "HNRNPA1",
+   "role": "event",
+   "cells": 122,
+   "genes_four_errors": 9,
+   "genes_replicated": 7,
+   "genes_replicated_beyond_own": 6,
+   "own_transcript": {
+    "change": -0.6561545718042687,
+    "errors": 9.705148796327816,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "HNRNPA3",
+    "ESD",
+    "ANXA5",
+    "COL1A1",
+    "NEDD4",
+    "C12orf75"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "IDH2",
+   "role": "drawn",
+   "cells": 179,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "EIF3D",
+    "SUGT1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "IDI2-AS1",
+   "role": "batch4",
+   "cells": 150,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PDLIM7"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "IFNGR1",
+   "role": "batch2",
+   "cells": 152,
+   "genes_four_errors": 4,
+   "genes_replicated": 4,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": {
+    "change": -0.20459967814929048,
+    "errors": 8.297788326386515,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD119"
+   ],
+   "proteins_replicated": [
+    "CD119"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "AREG",
+    "MT1X",
+    "ANAPC13"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "IFNGR2",
+   "role": "batch2",
+   "cells": 168,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.2583602961140216,
+    "errors": 7.4643885600348465,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "IRF3",
+   "role": "drawn",
+   "cells": 147,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.023907692030006034,
+    "errors": 0.6767306851531929,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "ISYNA1",
+   "role": "drawn",
+   "cells": 112,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PHLDA1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "ITGA3",
+   "role": "event",
+   "cells": 163,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.32324610433686685,
+    "errors": 7.421464070389704,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD49f"
+   ],
+   "proteins_replicated": [
+    "CD49f"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "JAK1",
+   "role": "event",
+   "cells": 158,
+   "genes_four_errors": 3,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.33193733975893536,
+    "errors": 12.388386408668476,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "NNMT"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "JAK2",
+   "role": "batch2",
+   "cells": 172,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "JPT1",
+   "role": "event",
+   "cells": 108,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.7013557844659342,
+    "errors": 9.613900093515802,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "KCNN4",
+   "role": "drawn",
+   "cells": 135,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "KDR",
+   "role": "event",
+   "cells": 152,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "S100A11"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "KLF4",
+   "role": "recorded",
+   "cells": 142,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "LCP1",
+   "role": "event",
+   "cells": 159,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "FEZ2"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "LGALS3",
+   "role": "drawn",
+   "cells": 142,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.5671000558513666,
+    "errors": 8.223803078605918,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "EIF2S1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "LGALS3BP",
+   "role": "event",
+   "cells": 134,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.3963431773004593,
+    "errors": 8.002137974869333,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "LINC00518",
+   "role": "drawn",
+   "cells": 159,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "LRPAP1",
+   "role": "drawn",
+   "cells": 141,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.6444919076866795,
+    "errors": 14.318098609692766,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "LRRC75A-AS1",
+   "role": "event",
+   "cells": 130,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "EMC4",
+    "IRF1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "LY96",
+   "role": "event",
+   "cells": 128,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TUBA4A"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "MC1R",
+   "role": "event",
+   "cells": 147,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "MFGE8",
+   "role": "event",
+   "cells": 183,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "DNAJC10",
+    "SEMA3A"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "MIA",
+   "role": "drawn",
+   "cells": 124,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "MT2A",
+   "role": "drawn",
+   "cells": 105,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.5194068538503025,
+    "errors": 4.676743582997156,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "DKK1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "NEAT1",
+   "role": "drawn",
+   "cells": 119,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.01004569451598547,
+    "errors": 0.16196507338204066,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "NGFR",
+   "role": "event",
+   "cells": 127,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PYGL"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "NONO",
+   "role": "batch3",
+   "cells": 133,
+   "genes_four_errors": 11,
+   "genes_replicated": 9,
+   "genes_replicated_beyond_own": 8,
+   "own_transcript": {
+    "change": -0.4102290054795259,
+    "errors": 11.476220431816603,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "NBDY",
+    "HPCAL1",
+    "SFPQ",
+    "MAD1L1",
+    "MYADM",
+    "COL18A1",
+    "C7orf50",
+    "PSMC3"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "NPC2",
+   "role": "event",
+   "cells": 140,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.5645555721965789,
+    "errors": 9.534609018718767,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "SLC43A3"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "NSG1",
+   "role": "drawn",
+   "cells": 158,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "NUP50-AS1",
+   "role": "drawn",
+   "cells": 163,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "PIK3IP1",
+   "role": "drawn",
+   "cells": 129,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "SOX4"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "PROS1",
+   "role": "event",
+   "cells": 133,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "PSAP",
+   "role": "drawn",
+   "cells": 182,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.10466619898314738,
+    "errors": 3.0233716377086135,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "NDUFS6"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "PSMB8-AS1",
+   "role": "event",
+   "cells": 135,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "PYGB",
+   "role": "drawn",
+   "cells": 140,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "SPARC"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "RAB27A",
+   "role": "event",
+   "cells": 146,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "RB1",
+   "role": "event",
+   "cells": 184,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "RNF213",
+   "role": "drawn",
+   "cells": 142,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "S100A6",
+   "role": "batch2",
+   "cells": 139,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.717134898264971,
+    "errors": 10.254551191514162,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "SAT1",
+   "role": "event",
+   "cells": 155,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": 0.11564487903364329,
+    "errors": 1.6171906046043534,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "BRIX1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SCARB2",
+   "role": "batch2",
+   "cells": 155,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.3610031674201438,
+    "errors": 10.204133468614637,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "SDC3",
+   "role": "event",
+   "cells": 143,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "SDCBP",
+   "role": "drawn",
+   "cells": 160,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.41200964266847295,
+    "errors": 11.209735124895719,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RAC1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SEC11C",
+   "role": "event",
+   "cells": 154,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.33936675831584173,
+    "errors": 7.842555190139104,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CCNB2"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SERPINA3",
+   "role": "event",
+   "cells": 121,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RAB5IF"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SERPINF1",
+   "role": "event",
+   "cells": 158,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "SET",
+   "role": "event",
+   "cells": 114,
+   "genes_four_errors": 5,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": {
+    "change": -1.1642104024207744,
+    "errors": 16.05763865261378,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TMED2",
+    "NDUFA12"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SGK1",
+   "role": "drawn",
+   "cells": 123,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MRPS18C"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SHMT2",
+   "role": "event",
+   "cells": 115,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.20652025050762365,
+    "errors": 8.093947619032178,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TCOF1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SLC19A1",
+   "role": "batch2",
+   "cells": 104,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "SLC22A18",
+   "role": "event",
+   "cells": 182,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "SLC25A13",
+   "role": "batch4",
+   "cells": 131,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TMEM179B"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SLC26A2",
+   "role": "event",
+   "cells": 149,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "C5orf24",
+    "TTC3"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SLC5A3",
+   "role": "drawn",
+   "cells": 177,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "SMAD3",
+   "role": "event",
+   "cells": 170,
+   "genes_four_errors": 4,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": {
+    "change": -0.07763398799646315,
+    "errors": 2.461600032297316,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PMEPA1",
+    "CHMP3",
+    "CCT3"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SMAD4",
+   "role": "drawn",
+   "cells": 149,
+   "genes_four_errors": 4,
+   "genes_replicated": 4,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "ID3",
+    "CD63",
+    "ID1",
+    "TPM1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SNHG6",
+   "role": "batch4",
+   "cells": 132,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "SOX4",
+   "role": "drawn",
+   "cells": 186,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.12181840525597282,
+    "errors": 3.3668919937279975,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MDK"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "SPESP1",
+   "role": "drawn",
+   "cells": 165,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "SSR2",
+   "role": "batch2",
+   "cells": 100,
+   "genes_four_errors": 3,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": {
+    "change": -0.5168681554619904,
+    "errors": 8.376792259663922,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1",
+    "CD119",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "MHC1",
+    "CD119"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CALR",
+    "EMC3"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "ST3GAL6-AS1",
+   "role": "event",
+   "cells": 145,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "STAT1",
+   "role": "event",
+   "cells": 125,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.1994451470562955,
+    "errors": 6.466133759795485,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "STAT3",
+   "role": "event",
+   "cells": 143,
+   "genes_four_errors": 6,
+   "genes_replicated": 6,
+   "genes_replicated_beyond_own": 5,
+   "own_transcript": {
+    "change": -0.14728779282206847,
+    "errors": 4.5884885407884255,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "NNMT",
+    "B2M",
+    "HLA-B",
+    "HLA-A",
+    "TIMP1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "STX7",
+   "role": "batch4",
+   "cells": 147,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TK1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "TAPBP",
+   "role": "event",
+   "cells": 139,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.18467917903583458,
+    "errors": 5.234955157336078,
+    "replicated": false
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "FBXO7"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "TIMM50",
+   "role": "drawn",
+   "cells": 104,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.11560558568350993,
+    "errors": 2.46659372905815,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "TIMP1",
+   "role": "batch4",
+   "cells": 155,
+   "genes_four_errors": 3,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": {
+    "change": -0.7833721855661868,
+    "errors": 8.919097519047652,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "SSNA1",
+    "GNAI3"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "TIMP2",
+   "role": "drawn",
+   "cells": 119,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.44559043134918996,
+    "errors": 8.46990810653692,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "SF3B1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "TIMP3",
+   "role": "event",
+   "cells": 123,
+   "genes_four_errors": 3,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.17930880208457145,
+    "errors": 4.448313806129606,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PSMD14"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "TM4SF1",
+   "role": "batch4",
+   "cells": 161,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.14700150352007135,
+    "errors": 3.497764573987939,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "TMEM173",
+   "role": "batch2",
+   "cells": 158,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RPL36AL"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "TOP1MT",
+   "role": "event",
+   "cells": 159,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RPL8"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "TP53",
+   "role": "event",
+   "cells": 158,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "TPP1",
+   "role": "event",
+   "cells": 140,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "TSC22D3",
+   "role": "drawn",
+   "cells": 187,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "TTLL1",
+   "role": "event",
+   "cells": 186,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "TXNDC17",
+   "role": "batch4",
+   "cells": 151,
+   "genes_four_errors": 18,
+   "genes_replicated": 16,
+   "genes_replicated_beyond_own": 15,
+   "own_transcript": {
+    "change": -0.44747202792758867,
+    "errors": 10.80105132325644,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD49f"
+   ],
+   "proteins_replicated": [
+    "CD49f"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "PTGR1",
+    "GCLM",
+    "AKR1C2",
+    "SPP1",
+    "TMSB4X",
+    "COL5A2",
+    "IGFBP5",
+    "HPRT1"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "UCN2",
+   "role": "drawn",
+   "cells": 112,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "C3orf14"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "VAT1",
+   "role": "batch4",
+   "cells": 125,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.22747863488718154,
+    "errors": 8.05920725314428,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RPL19"
+   ]
+  },
+  {
+   "condition": "Control",
+   "event": "VDAC2",
+   "role": "drawn",
+   "cells": 156,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.6838530494624073,
+    "errors": 13.90622598476623,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Control",
+   "event": "XAGE1A",
+   "role": "batch4",
+   "cells": 113,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "ACSL3",
+   "role": "event",
+   "cells": 114,
+   "genes_four_errors": 6,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": {
+    "change": -0.3708988425142076,
+    "errors": 8.42177718503657,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "SLC12A8",
+    "CTSS",
+    "COL1A1",
+    "MRPL35"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "ACTA2",
+   "role": "event",
+   "cells": 260,
+   "genes_four_errors": 4,
+   "genes_replicated": 4,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "RPS18",
+    "FN1",
+    "OLA1",
+    "EEF1B2"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "AEBP1",
+   "role": "drawn",
+   "cells": 252,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "AGA",
+   "role": "drawn",
+   "cells": 231,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "AHNAK",
+   "role": "drawn",
+   "cells": 199,
+   "genes_four_errors": 3,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.2151365421626325,
+    "errors": 6.499538827872756,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RFC2"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "APOC2",
+   "role": "drawn",
+   "cells": 214,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "APOD",
+   "role": "event",
+   "cells": 209,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RAB7A"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "ATP1B1",
+   "role": "event",
+   "cells": 216,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.3143015636002143,
+    "errors": 9.697541687996166,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "B2M",
+   "role": "event",
+   "cells": 280,
+   "genes_four_errors": 5,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": {
+    "change": -1.0812593833826036,
+    "errors": 24.353269459566867,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1",
+    "HLAE",
+    "CD119",
+    "CD47",
+    "CD59",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "MHC1",
+    "HLAE",
+    "CD119",
+    "CD47",
+    "CD59",
+    "CD9"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "CALR",
+    "PKM",
+    "TAP1",
+    "HSP90B1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "BOLA2",
+   "role": "event",
+   "cells": 131,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PPP4C"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "C19orf48",
+   "role": "event",
+   "cells": 236,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "BIN1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "C1QBP",
+   "role": "drawn",
+   "cells": 113,
+   "genes_four_errors": 7,
+   "genes_replicated": 6,
+   "genes_replicated_beyond_own": 5,
+   "own_transcript": {
+    "change": -1.1350422085065164,
+    "errors": 17.70217503907639,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "MT-ND2",
+    "MT-CO1",
+    "MT-CO3",
+    "MT-CO2",
+    "MT-ND1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "C6orf226",
+   "role": "drawn",
+   "cells": 201,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "SAC3D1",
+    "S100A9"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CCR10",
+   "role": "event",
+   "cells": 195,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD151",
+   "role": "event",
+   "cells": 222,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.3476006812546481,
+    "errors": 12.314801371934138,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD274",
+   "role": "batch2",
+   "cells": 228,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "PDL1",
+    "CD58"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "CD58"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD44",
+   "role": "recorded",
+   "cells": 289,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.3734230480933911,
+    "errors": 8.057854078031536,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "PDL1",
+    "MHC1",
+    "CD29",
+    "CD44",
+    "CD47"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "MHC1",
+    "CD29",
+    "CD44",
+    "CD47"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD47",
+   "role": "batch3",
+   "cells": 201,
+   "genes_four_errors": 6,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": {
+    "change": -0.22565494050186413,
+    "errors": 6.425220197937526,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD117",
+    "CD184",
+    "CD309",
+    "CD47",
+    "CD61"
+   ],
+   "proteins_replicated": [
+    "CD117",
+    "CD184",
+    "CD309",
+    "CD47",
+    "CD61"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "MT-CO2",
+    "MT-CO3",
+    "MT-CO1",
+    "MT-ND4"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD58",
+   "role": "batch3",
+   "cells": 280,
+   "genes_four_errors": 4,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "PDL1",
+    "CD58"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "CD58"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TNPO3",
+    "SF3A1",
+    "HSPB1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD59",
+   "role": "batch3",
+   "cells": 251,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.20197438198408757,
+    "errors": 5.746303270611926,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD59"
+   ],
+   "proteins_replicated": [
+    "CD59"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CDH19",
+   "role": "recorded",
+   "cells": 267,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CDK4",
+   "role": "batch4",
+   "cells": 156,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.4196922863484808,
+    "errors": 13.228795112233302,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RPL38"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CDKN1A",
+   "role": "event",
+   "cells": 267,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "NT5C3A"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CDKN2A",
+   "role": "drawn",
+   "cells": 181,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": 0.47653708562721475,
+    "errors": 8.05080811846408,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CDKN2B",
+   "role": "drawn",
+   "cells": 196,
+   "genes_four_errors": 4,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TYMS",
+    "MXD4",
+    "PTMA"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CGAS",
+   "role": "drawn",
+   "cells": 226,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CITED1",
+   "role": "event",
+   "cells": 257,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CKS1B",
+   "role": "event",
+   "cells": 193,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.39994149290986425,
+    "errors": 9.570311927528108,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RAB11B"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CTSA",
+   "role": "batch2",
+   "cells": 200,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.6778230902462394,
+    "errors": 20.31600599732726,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CTSB",
+   "role": "event",
+   "cells": 249,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.6833789613226731,
+    "errors": 21.210409450442246,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "IPO9"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CTSD",
+   "role": "event",
+   "cells": 290,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -1.1082288166118859,
+    "errors": 30.708295559201847,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CTSL",
+   "role": "batch2",
+   "cells": 214,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -1.005826390545537,
+    "errors": 21.490905416282622,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "AHSA1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CXCR4",
+   "role": "batch4",
+   "cells": 206,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "DAG1",
+   "role": "batch4",
+   "cells": 188,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "DDR1",
+   "role": "event",
+   "cells": 203,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "DDX17",
+   "role": "event",
+   "cells": 157,
+   "genes_four_errors": 6,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": {
+    "change": -0.2088639887656274,
+    "errors": 5.792945721902156,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "ANGPTL4",
+    "NDUFS5",
+    "COPS6",
+    "MAP1LC3B"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "DLL3",
+   "role": "drawn",
+   "cells": 200,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "E2F1",
+   "role": "drawn",
+   "cells": 132,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "FKBP1A"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "EEA1",
+   "role": "drawn",
+   "cells": 193,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "EIF3K",
+   "role": "event",
+   "cells": 149,
+   "genes_four_errors": 30,
+   "genes_replicated": 29,
+   "genes_replicated_beyond_own": 28,
+   "own_transcript": {
+    "change": -0.4536114891185872,
+    "errors": 8.640556911290984,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "CD9"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "EIF1",
+    "SNHG7",
+    "ZFAS1",
+    "SNHG8",
+    "KRT10",
+    "C6orf48",
+    "ITGAE",
+    "SNHG15"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "EMP1",
+   "role": "drawn",
+   "cells": 187,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "ENPP1",
+   "role": "drawn",
+   "cells": 201,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PXMP2"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "EVA1A",
+   "role": "event",
+   "cells": 201,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "FBXO32",
+   "role": "event",
+   "cells": 261,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "NDUFB4"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "FGFR1",
+   "role": "drawn",
+   "cells": 277,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "FKBP4",
+   "role": "event",
+   "cells": 147,
+   "genes_four_errors": 5,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": {
+    "change": -0.6617594161107117,
+    "errors": 15.281051139666632,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "IGFBP7",
+    "RPL5",
+    "WDR75",
+    "DDX42"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "FMN1",
+   "role": "event",
+   "cells": 256,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "FOS",
+   "role": "event",
+   "cells": 173,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "FRZB",
+   "role": "drawn",
+   "cells": 164,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "S100A6"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "FSTL3",
+   "role": "drawn",
+   "cells": 252,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "GAA",
+   "role": "event",
+   "cells": 243,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "GPATCH4",
+   "role": "event",
+   "cells": 162,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.2229862481588829,
+    "errors": 5.944543031969283,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "GPNMB",
+   "role": "drawn",
+   "cells": 209,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "GRN",
+   "role": "event",
+   "cells": 202,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.4121108664349389,
+    "errors": 17.35950352619552,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RPS15"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "GSEC",
+   "role": "event",
+   "cells": 176,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "ID3",
+    "GNAI2"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "GSN",
+   "role": "batch4",
+   "cells": 256,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HASPIN",
+   "role": "drawn",
+   "cells": 115,
+   "genes_four_errors": 3,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "DST",
+    "BOP1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-A",
+   "role": "event",
+   "cells": 269,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.42867532068552805,
+    "errors": 10.124057290780085,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-B",
+   "role": "batch2",
+   "cells": 144,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.8476695570740072,
+    "errors": 10.047916460545116,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "MHC1",
+    "CD9"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "HLA-C"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-C",
+   "role": "batch2",
+   "cells": 158,
+   "genes_four_errors": 3,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": {
+    "change": -1.2266324779341768,
+    "errors": 15.652162195935064,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "HLA-B",
+    "MRPS18B"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-E",
+   "role": "batch2",
+   "cells": 192,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.7019890896113897,
+    "errors": 17.550969579393637,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "HLAE"
+   ],
+   "proteins_replicated": [
+    "HLAE"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-F",
+   "role": "event",
+   "cells": 230,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.17434566646293365,
+    "errors": 7.523403963640398,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HNRNPA1",
+   "role": "drawn",
+   "cells": 171,
+   "genes_four_errors": 25,
+   "genes_replicated": 25,
+   "genes_replicated_beyond_own": 24,
+   "own_transcript": {
+    "change": -0.5212458613501904,
+    "errors": 9.201080310464098,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "PDL1"
+   ],
+   "proteins_replicated": [
+    "PDL1"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "HNRNPA3",
+    "HNRNPA2B1",
+    "ESD",
+    "MDK",
+    "ATP5MC1",
+    "SPNS1",
+    "BTF3",
+    "REEP5"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IDH2",
+   "role": "event",
+   "cells": 274,
+   "genes_four_errors": 5,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 5,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "PKM",
+    "PPIB",
+    "SPP1",
+    "RPLP1",
+    "PDCD7"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IDI2-AS1",
+   "role": "event",
+   "cells": 226,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "role": "recorded",
+   "cells": 321,
+   "genes_four_errors": 342,
+   "genes_replicated": 326,
+   "genes_replicated_beyond_own": 325,
+   "own_transcript": {
+    "change": -0.27508461221784364,
+    "errors": 14.85929386160301,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "PDL1",
+    "MHC1",
+    "CD117",
+    "CD119",
+    "CD140a",
+    "CD140b",
+    "CD184",
+    "CD202b",
+    "CD44",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD61",
+    "CD9",
+    "CD279"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "MHC1",
+    "CD117",
+    "CD119",
+    "CD140a",
+    "CD140b",
+    "CD202b",
+    "CD44",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD61",
+    "CD9",
+    "CD279"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "CD74",
+    "HLA-DRB1",
+    "HLA-DRA",
+    "HLA-DPA1",
+    "B2M",
+    "HLA-B",
+    "STAT1",
+    "WARS"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "role": "recorded",
+   "cells": 475,
+   "genes_four_errors": 386,
+   "genes_replicated": 373,
+   "genes_replicated_beyond_own": 372,
+   "own_transcript": {
+    "change": -0.1340616960310082,
+    "errors": 6.61536844250735,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "PDL1",
+    "MHC1",
+    "CD117",
+    "CD119",
+    "CD44",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD61",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "MHC1",
+    "CD117",
+    "CD119",
+    "CD44",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD61",
+    "CD9"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "CD74",
+    "B2M",
+    "HLA-DRB1",
+    "HLA-DRA",
+    "HLA-DPA1",
+    "HLA-B",
+    "WARS",
+    "HLA-A"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IRF4",
+   "role": "event",
+   "cells": 179,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "ISYNA1",
+   "role": "drawn",
+   "cells": 146,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "BAX",
+    "SSBP4"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "ITGA3",
+   "role": "batch3",
+   "cells": 209,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.3508884886129302,
+    "errors": 9.459590293664895,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD49f"
+   ],
+   "proteins_replicated": [
+    "CD49f"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CXCL10"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK1",
+   "role": "recorded",
+   "cells": 390,
+   "genes_four_errors": 359,
+   "genes_replicated": 338,
+   "genes_replicated_beyond_own": 337,
+   "own_transcript": {
+    "change": -0.3362710107067305,
+    "errors": 26.3987058704742,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "PDL1",
+    "MHC1",
+    "CD117",
+    "CD184",
+    "CD202b",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "MHC1",
+    "CD117",
+    "CD184",
+    "CD202b",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD9"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "CD74",
+    "HLA-DPA1",
+    "HLA-DRA",
+    "B2M",
+    "HLA-B",
+    "HLA-DRB1",
+    "WARS",
+    "GBP1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "role": "recorded",
+   "cells": 418,
+   "genes_four_errors": 388,
+   "genes_replicated": 370,
+   "genes_replicated_beyond_own": 370,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "PDL1",
+    "MHC1",
+    "HLAE",
+    "CD117",
+    "CD119",
+    "CD140a",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD61",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "MHC1",
+    "HLAE",
+    "CD117",
+    "CD119",
+    "CD140a",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD61",
+    "CD9"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "HLA-DRA",
+    "CD74",
+    "HLA-DPA1",
+    "HLA-DRB1",
+    "HLA-B",
+    "B2M",
+    "WARS",
+    "HLA-DMA"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JMJD7",
+   "role": "drawn",
+   "cells": 270,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "EEF1A1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "KCNN4",
+   "role": "event",
+   "cells": 216,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PBDC1",
+    "RPL37A"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "KDR",
+   "role": "batch4",
+   "cells": 225,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "KLF4",
+   "role": "drawn",
+   "cells": 182,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "HLA-DPA1",
+    "HLA-DRA"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "LCP1",
+   "role": "drawn",
+   "cells": 243,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "LEF1-AS1",
+   "role": "event",
+   "cells": 242,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "LGALS3",
+   "role": "event",
+   "cells": 145,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.550622917891328,
+    "errors": 9.001151292879404,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "LGALS3BP",
+   "role": "drawn",
+   "cells": 190,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.6244838662402254,
+    "errors": 14.39864186674703,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "LINC00518",
+   "role": "drawn",
+   "cells": 246,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "LRPAP1",
+   "role": "drawn",
+   "cells": 236,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.506106727466022,
+    "errors": 17.56887144750587,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "MFGE8",
+   "role": "event",
+   "cells": 290,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "MIA",
+   "role": "event",
+   "cells": 197,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "LAMC1",
+    "NSRP1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "MT2A",
+   "role": "drawn",
+   "cells": 152,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.20423551823710406,
+    "errors": 2.3770547664135107,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "BLOC1S1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "NEAT1",
+   "role": "event",
+   "cells": 184,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": 0.05564682812077959,
+    "errors": 1.2305388220132063,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "NMRK1",
+   "role": "batch4",
+   "cells": 215,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "SRP9"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "NONO",
+   "role": "batch3",
+   "cells": 174,
+   "genes_four_errors": 14,
+   "genes_replicated": 12,
+   "genes_replicated_beyond_own": 11,
+   "own_transcript": {
+    "change": -0.4053694240150717,
+    "errors": 12.478670792282987,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "NBDY",
+    "C7orf50",
+    "HPCAL1",
+    "ANXA10",
+    "SFPQ",
+    "TXN",
+    "COL18A1",
+    "CTSL"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "NPC1",
+   "role": "event",
+   "cells": 240,
+   "genes_four_errors": 30,
+   "genes_replicated": 27,
+   "genes_replicated_beyond_own": 27,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "PDL1"
+   ],
+   "proteins_replicated": [
+    "PDL1"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "SQSTM1",
+    "FTH1",
+    "BRI3",
+    "DBI",
+    "NPC2",
+    "CLTA",
+    "TMSB4X",
+    "CSTB"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "NPC2",
+   "role": "event",
+   "cells": 228,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.45984909517499256,
+    "errors": 12.712828656464943,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "EFHD2"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "NUP50-AS1",
+   "role": "drawn",
+   "cells": 284,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "PFN1",
+   "role": "batch2",
+   "cells": 102,
+   "genes_four_errors": 5,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": {
+    "change": -0.7241089246834922,
+    "errors": 7.559178464348593,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "ACTB",
+    "ACTG1",
+    "MYL6",
+    "RPLP1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "PIK3IP1",
+   "role": "batch4",
+   "cells": 187,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "PROS1",
+   "role": "batch4",
+   "cells": 179,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "PTMA",
+   "role": "drawn",
+   "cells": 232,
+   "genes_four_errors": 24,
+   "genes_replicated": 20,
+   "genes_replicated_beyond_own": 19,
+   "own_transcript": {
+    "change": -1.1959350095507766,
+    "errors": 17.6701346732577,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "SPP1",
+    "VAMP5",
+    "PGD",
+    "UCHL1",
+    "TAP1",
+    "SERPINB6",
+    "CUTA",
+    "ACTN4"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "PYGB",
+   "role": "event",
+   "cells": 166,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.14429418829180385,
+    "errors": 5.482850642925767,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "RAB27A",
+   "role": "drawn",
+   "cells": 220,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.12221444013193011,
+    "errors": 4.12810296793957,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "RB1",
+   "role": "event",
+   "cells": 261,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "IFRD1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "RBP7",
+   "role": "batch4",
+   "cells": 223,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "UQCR11"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "RNF213",
+   "role": "drawn",
+   "cells": 177,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.12634282859005153,
+    "errors": 3.63853505686309,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "STX8"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "RPSA",
+   "role": "event",
+   "cells": 124,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.3069058539448988,
+    "errors": 5.652499045124543,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "RTP4",
+   "role": "batch4",
+   "cells": 250,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CTBP1",
+    "TAF11"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "S100A6",
+   "role": "event",
+   "cells": 225,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.8642825492532622,
+    "errors": 17.739766631290415,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "COA6"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "S100B",
+   "role": "drawn",
+   "cells": 192,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SAT1",
+   "role": "event",
+   "cells": 195,
+   "genes_four_errors": 3,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": {
+    "change": -0.00926308152057076,
+    "errors": 0.16164819644461662,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CD82",
+    "JKAMP",
+    "SQSTM1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SCARB2",
+   "role": "event",
+   "cells": 192,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.3923784986712531,
+    "errors": 14.139159666378218,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SDC3",
+   "role": "drawn",
+   "cells": 262,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SDCBP",
+   "role": "event",
+   "cells": 229,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.5795142674607863,
+    "errors": 18.380603992649633,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SERPINA3",
+   "role": "event",
+   "cells": 171,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "OSER1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SERPINE2",
+   "role": "event",
+   "cells": 169,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.6180969157461216,
+    "errors": 17.78583486832795,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SET",
+   "role": "batch4",
+   "cells": 160,
+   "genes_four_errors": 13,
+   "genes_replicated": 10,
+   "genes_replicated_beyond_own": 9,
+   "own_transcript": {
+    "change": -1.026571251468015,
+    "errors": 17.116762199563233,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "NSFL1C",
+    "MT-CO1",
+    "CXCL8",
+    "MDK",
+    "UFC1",
+    "MT-CO2",
+    "SAP18",
+    "STX16"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SGK1",
+   "role": "drawn",
+   "cells": 203,
+   "genes_four_errors": 4,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TOMM7",
+    "MSMP",
+    "CDK2AP2"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SLC22A18",
+   "role": "event",
+   "cells": 278,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SLC25A13",
+   "role": "drawn",
+   "cells": 240,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SLC5A3",
+   "role": "drawn",
+   "cells": 261,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MIS18BP1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SLC7A5P1",
+   "role": "batch4",
+   "cells": 192,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SLIRP",
+   "role": "event",
+   "cells": 136,
+   "genes_four_errors": 16,
+   "genes_replicated": 16,
+   "genes_replicated_beyond_own": 15,
+   "own_transcript": {
+    "change": -0.2882463930013228,
+    "errors": 6.085730323007681,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "MT-CO1",
+    "MT-CO2",
+    "MT-ND4",
+    "MT-CO3",
+    "MT-ND1",
+    "MT-CYB",
+    "MT-ND2",
+    "MT-ND3"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SMAD3",
+   "role": "event",
+   "cells": 262,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.12013390713335534,
+    "errors": 5.733734606120953,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RAE1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SMAD4",
+   "role": "event",
+   "cells": 198,
+   "genes_four_errors": 9,
+   "genes_replicated": 7,
+   "genes_replicated_beyond_own": 7,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "ID3",
+    "ID1",
+    "ANXA10",
+    "TOMM7",
+    "LY6E",
+    "TMSB10",
+    "BST2"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SNHG6",
+   "role": "event",
+   "cells": 189,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SOX4",
+   "role": "event",
+   "cells": 220,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RPS3A"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SPESP1",
+   "role": "drawn",
+   "cells": 233,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SSR2",
+   "role": "event",
+   "cells": 142,
+   "genes_four_errors": 5,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": {
+    "change": -0.5120074108131983,
+    "errors": 11.664838264656858,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "CD9"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "EPHX1",
+    "HSPA5",
+    "RTCB",
+    "FXYD5"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "ST3GAL6-AS1",
+   "role": "drawn",
+   "cells": 211,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT1",
+   "role": "recorded",
+   "cells": 396,
+   "genes_four_errors": 337,
+   "genes_replicated": 319,
+   "genes_replicated_beyond_own": 318,
+   "own_transcript": {
+    "change": -1.4524354268001125,
+    "errors": 52.563763942071,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "PDL1",
+    "MHC1",
+    "HLAE",
+    "CD117",
+    "CD119",
+    "CD140a",
+    "CD184",
+    "CD44",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD61",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "MHC1",
+    "HLAE",
+    "CD117",
+    "CD119",
+    "CD140a",
+    "CD184",
+    "CD44",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD61",
+    "CD9"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "CD74",
+    "HLA-B",
+    "B2M",
+    "HLA-DRA",
+    "HLA-DRB1",
+    "HLA-A",
+    "HLA-DPA1",
+    "TAP1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT3",
+   "role": "batch2",
+   "cells": 185,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "HLA-B"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STOM",
+   "role": "event",
+   "cells": 234,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.20570247948158302,
+    "errors": 9.872077779588679,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CEP57"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STX7",
+   "role": "batch2",
+   "cells": 213,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TAPBP",
+   "role": "recorded",
+   "cells": 170,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.40307638924062206,
+    "errors": 11.45216205156817,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1",
+    "CD47",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "MHC1",
+    "CD47",
+    "CD9"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TAPBPL",
+   "role": "event",
+   "cells": 237,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PAWR"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TFAP2A",
+   "role": "drawn",
+   "cells": 228,
+   "genes_four_errors": 4,
+   "genes_replicated": 4,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "SERPINE1",
+    "TPI1",
+    "THRAP3",
+    "ANXA2"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TGFB1",
+   "role": "drawn",
+   "cells": 261,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.4152937461019387,
+    "errors": 19.097479216194547,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TIMM50",
+   "role": "event",
+   "cells": 106,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.08745328612765846,
+    "errors": 1.8106593876843262,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PMM1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TIMP1",
+   "role": "event",
+   "cells": 248,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.5337609280789137,
+    "errors": 7.7868337670958025,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TIMP2",
+   "role": "drawn",
+   "cells": 159,
+   "genes_four_errors": 4,
+   "genes_replicated": 4,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": {
+    "change": -0.4127763344140164,
+    "errors": 10.53119293561811,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "UBL5",
+    "UPP1",
+    "KRT8"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TIMP3",
+   "role": "event",
+   "cells": 205,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.14513989417670553,
+    "errors": 5.024781678475521,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TM4SF1",
+   "role": "drawn",
+   "cells": 231,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.3409097920125389,
+    "errors": 9.71108168753649,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "S100A9"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TMEM173",
+   "role": "drawn",
+   "cells": 228,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TOP1MT",
+   "role": "batch2",
+   "cells": 192,
+   "genes_four_errors": 4,
+   "genes_replicated": 4,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "RPL8",
+    "CSE1L",
+    "CYC1",
+    "MT-ATP6"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TSC22D3",
+   "role": "drawn",
+   "cells": 270,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TTLL1",
+   "role": "batch4",
+   "cells": 240,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "NQO1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TXNDC17",
+   "role": "batch4",
+   "cells": 158,
+   "genes_four_errors": 38,
+   "genes_replicated": 37,
+   "genes_replicated_beyond_own": 36,
+   "own_transcript": {
+    "change": -0.3476849809124475,
+    "errors": 8.774109883513692,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD49f"
+   ],
+   "proteins_replicated": [
+    "CD49f"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "PTGR1",
+    "AKR1C2",
+    "HLA-DPA1",
+    "LGALS3BP",
+    "TXN",
+    "SRGN",
+    "TXNRD1",
+    "SPP1"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TYR",
+   "role": "event",
+   "cells": 270,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PRDX4"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "UCN2",
+   "role": "event",
+   "cells": 169,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TPM4"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "VAT1",
+   "role": "event",
+   "cells": 166,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.4198965646205388,
+    "errors": 14.19654717018435,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "VDAC2",
+   "role": "event",
+   "cells": 240,
+   "genes_four_errors": 17,
+   "genes_replicated": 17,
+   "genes_replicated_beyond_own": 16,
+   "own_transcript": {
+    "change": -0.7080095789759726,
+    "errors": 17.91002341329456,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "MT-ND2",
+    "MT-CO3",
+    "MT-CYB",
+    "MT-ND5",
+    "MT-ND1",
+    "MT-ND3",
+    "MT-CO2",
+    "MT-ND4"
+   ]
+  },
+  {
+   "condition": "Co-culture",
+   "event": "WBP2",
+   "role": "drawn",
+   "cells": 243,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.1804157326337418,
+    "errors": 8.857733134491985,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "WNT7A",
+   "role": "drawn",
+   "cells": 200,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "Co-culture",
+   "event": "XAGE1A",
+   "role": "batch4",
+   "cells": 155,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "AHNAK",
+   "role": "library",
+   "cells": 224,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.35175266471505173,
+    "errors": 7.783659148933546,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "ZNF207"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "APOD",
+   "role": "library",
+   "cells": 250,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "ARMC6",
+   "role": "library",
+   "cells": 204,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "B2M",
+   "role": "library",
+   "cells": 277,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.8164009783725228,
+    "errors": 21.05994368714589,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "BOLA2B",
+   "role": "library",
+   "cells": 136,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "ANKRD11"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CCND2",
+   "role": "library",
+   "cells": 245,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "UMPS"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD274",
+   "role": "library",
+   "cells": 287,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "PDL1"
+   ],
+   "proteins_replicated": [
+    "PDL1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "FTH1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD44",
+   "role": "library",
+   "cells": 263,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.22951475000894228,
+    "errors": 5.017047783535517,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1",
+    "CD44",
+    "CD47"
+   ],
+   "proteins_replicated": [
+    "MHC1",
+    "CD44",
+    "CD47"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD47",
+   "role": "library",
+   "cells": 253,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.4360257355254217,
+    "errors": 11.696509104330232,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD47"
+   ],
+   "proteins_replicated": [
+    "CD47"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD58",
+   "role": "library",
+   "cells": 215,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "CD58"
+   ],
+   "proteins_replicated": [
+    "CD58"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD59",
+   "role": "library",
+   "cells": 289,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.2917535248240488,
+    "errors": 7.4219893463182265,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD59"
+   ],
+   "proteins_replicated": [
+    "CD59"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CDK4",
+   "role": "library",
+   "cells": 209,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.2655596997260905,
+    "errors": 9.49675120934899,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CDKN1A",
+   "role": "library",
+   "cells": 238,
+   "genes_four_errors": 7,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 5,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "H2AFZ",
+    "TUBA1B",
+    "PTMA",
+    "CENPW",
+    "NINJ1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CDKN2A",
+   "role": "library",
+   "cells": 235,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": 0.3486129238297965,
+    "errors": 6.4442072681046865,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CCL2"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CSPG4",
+   "role": "library",
+   "cells": 306,
+   "genes_four_errors": 3,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "TWF2",
+    "PSMA4",
+    "B2M"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CTSA",
+   "role": "library",
+   "cells": 235,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.49465731513627026,
+    "errors": 16.589347702279504,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CTSL",
+   "role": "library",
+   "cells": 219,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.8944442637875403,
+    "errors": 15.17324818182828,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CXCR4",
+   "role": "library",
+   "cells": 227,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "DAG1",
+   "role": "library",
+   "cells": 206,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "DLL3",
+   "role": "library",
+   "cells": 238,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "AP1S2"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "E2F1",
+   "role": "library",
+   "cells": 169,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "ARPC1A"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "EEA1",
+   "role": "library",
+   "cells": 185,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.10719260642305017,
+    "errors": 3.8443169959508223,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "EIF3K",
+   "role": "library",
+   "cells": 198,
+   "genes_four_errors": 25,
+   "genes_replicated": 23,
+   "genes_replicated_beyond_own": 22,
+   "own_transcript": {
+    "change": -0.4972707607752146,
+    "errors": 10.21478635675277,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "EIF1",
+    "SNHG7",
+    "SNHG8",
+    "ZFAS1",
+    "KRT10",
+    "C6orf48",
+    "SNHG15",
+    "RBCK1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "EMP1",
+   "role": "library",
+   "cells": 250,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "ENPP1",
+   "role": "library",
+   "cells": 251,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PTP4A1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "EVA1A",
+   "role": "library",
+   "cells": 197,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MSMP"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "FBXO32",
+   "role": "library",
+   "cells": 261,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "FGFR1",
+   "role": "library",
+   "cells": 316,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.1338082108279289,
+    "errors": 5.869764009866724,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PRKCSH"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "FMN1",
+   "role": "library",
+   "cells": 309,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "FSTL3",
+   "role": "library",
+   "cells": 281,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "GAA",
+   "role": "library",
+   "cells": 232,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "P4HB"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "GAS5",
+   "role": "library",
+   "cells": 245,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "GRN",
+   "role": "library",
+   "cells": 233,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.27225506582373327,
+    "errors": 9.93473087932422,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MPHOSPH8"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "GSEC",
+   "role": "library",
+   "cells": 186,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "DECR1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-A",
+   "role": "library",
+   "cells": 280,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.28853277725832793,
+    "errors": 7.908829825806226,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-B",
+   "role": "library",
+   "cells": 159,
+   "genes_four_errors": 4,
+   "genes_replicated": 4,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": {
+    "change": -0.5483752425082917,
+    "errors": 8.633510435727858,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "HLA-C",
+    "HLA-E",
+    "HLA-A"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-C",
+   "role": "library",
+   "cells": 178,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -1.0140145380893784,
+    "errors": 15.465120668940706,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "HLA-B"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-DRB5",
+   "role": "library",
+   "cells": 268,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-E",
+   "role": "library",
+   "cells": 203,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.9906241917193963,
+    "errors": 18.15888118369387,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-H",
+   "role": "library",
+   "cells": 247,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HNRNPA1",
+   "role": "library",
+   "cells": 165,
+   "genes_four_errors": 8,
+   "genes_replicated": 7,
+   "genes_replicated_beyond_own": 6,
+   "own_transcript": {
+    "change": -0.5903105674810483,
+    "errors": 9.888635020565909,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "HNRNPA3",
+    "COL1A1",
+    "ANXA5",
+    "COL4A1",
+    "HSP90AA1",
+    "IL7R"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IDI2-AS1",
+   "role": "library",
+   "cells": 251,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR1",
+   "role": "library",
+   "cells": 198,
+   "genes_four_errors": 196,
+   "genes_replicated": 184,
+   "genes_replicated_beyond_own": 184,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "PDL1",
+    "CD119"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "CD119"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "TAP1",
+    "GBP1",
+    "IDO1",
+    "HLA-E",
+    "GBP2",
+    "LAP3",
+    "GBP4",
+    "WARS"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR2",
+   "role": "library",
+   "cells": 278,
+   "genes_four_errors": 235,
+   "genes_replicated": 221,
+   "genes_replicated_beyond_own": 220,
+   "own_transcript": {
+    "change": -0.11421696582251639,
+    "errors": 4.040754783310688,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "PDL1",
+    "CD119"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "CD119"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "GBP4",
+    "IDO1",
+    "GBP1",
+    "IRF1",
+    "TAP1",
+    "GBP2",
+    "WARS",
+    "PARP14"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "ITGA3",
+   "role": "library",
+   "cells": 227,
+   "genes_four_errors": 4,
+   "genes_replicated": 4,
+   "genes_replicated_beyond_own": 3,
+   "own_transcript": {
+    "change": -0.4282000486328541,
+    "errors": 10.558829532828407,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "CD49f"
+   ],
+   "proteins_replicated": [
+    "CD49f"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "NR1D1",
+    "YBX3",
+    "TUBB"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "JAK1",
+   "role": "library",
+   "cells": 248,
+   "genes_four_errors": 264,
+   "genes_replicated": 251,
+   "genes_replicated_beyond_own": 250,
+   "own_transcript": {
+    "change": -0.2669150556520589,
+    "errors": 11.410758386183346,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "PDL1",
+    "CD309",
+    "CD59",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "CD309",
+    "CD59",
+    "CD9"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "GBP1",
+    "GBP2",
+    "STAT1",
+    "TAP1",
+    "IRF1",
+    "GBP4",
+    "IDO1",
+    "WARS"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "JAK2",
+   "role": "library",
+   "cells": 244,
+   "genes_four_errors": 220,
+   "genes_replicated": 210,
+   "genes_replicated_beyond_own": 210,
+   "own_transcript": null,
+   "proteins_four_errors": [
+    "PDL1",
+    "MHC1",
+    "CD119",
+    "CD140a",
+    "CD47"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "MHC1",
+    "CD119",
+    "CD140a"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "IDO1",
+    "GBP1",
+    "TAP1",
+    "IRF1",
+    "GBP4",
+    "WARS",
+    "STAT1",
+    "HLA-E"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "JPT1",
+   "role": "library",
+   "cells": 153,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.509054722993446,
+    "errors": 8.12899240715579,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "KDR",
+   "role": "library",
+   "cells": 276,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "FAM32A"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "KLF4",
+   "role": "library",
+   "cells": 222,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "FUCA2",
+    "SKAP2"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "LCP1",
+   "role": "library",
+   "cells": 293,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "LGALS3BP",
+   "role": "library",
+   "cells": 187,
+   "genes_four_errors": 2,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.30829617342846904,
+    "errors": 5.72911822330961,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "LRRC75A-AS1",
+   "role": "library",
+   "cells": 211,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "ARL6IP1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "LY96",
+   "role": "library",
+   "cells": 248,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "STRA6"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "MC1R",
+   "role": "library",
+   "cells": 233,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CNIH4"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "MFGE8",
+   "role": "library",
+   "cells": 341,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "NGFR",
+   "role": "library",
+   "cells": 195,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "BRCA1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "NONO",
+   "role": "library",
+   "cells": 192,
+   "genes_four_errors": 12,
+   "genes_replicated": 11,
+   "genes_replicated_beyond_own": 10,
+   "own_transcript": {
+    "change": -0.347484041446199,
+    "errors": 10.134735795921761,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "NBDY",
+    "C7orf50",
+    "STAT1",
+    "MAD1L1",
+    "HPCAL1",
+    "NEAT1",
+    "RPL28",
+    "PEPD"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "NPC2",
+   "role": "library",
+   "cells": 232,
+   "genes_four_errors": 3,
+   "genes_replicated": 3,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": {
+    "change": -0.6601038312110407,
+    "errors": 14.530384199179364,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "GSDMD",
+    "GIPC1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "PROS1",
+   "role": "library",
+   "cells": 162,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "PSMB8-AS1",
+   "role": "library",
+   "cells": 203,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TAP1",
+    "SEPT9"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "RAB27A",
+   "role": "library",
+   "cells": 225,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.04524235440542296,
+    "errors": 1.4833992027261076,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "RB1",
+   "role": "library",
+   "cells": 265,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "IL1B"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "S100A6",
+   "role": "library",
+   "cells": 228,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.8140858932764905,
+    "errors": 15.368474988422939,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CFH"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SAT1",
+   "role": "library",
+   "cells": 226,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.01440992875344449,
+    "errors": 0.22717104095788568,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SCARB2",
+   "role": "library",
+   "cells": 231,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.3423410606997418,
+    "errors": 11.026951419873576,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "S100A9"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SDC3",
+   "role": "library",
+   "cells": 295,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "ACTN1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SEC11C",
+   "role": "library",
+   "cells": 227,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.23814584007101047,
+    "errors": 5.650067215135549,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SERPINA3",
+   "role": "library",
+   "cells": 209,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SERPINF1",
+   "role": "library",
+   "cells": 212,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SET",
+   "role": "library",
+   "cells": 181,
+   "genes_four_errors": 14,
+   "genes_replicated": 13,
+   "genes_replicated_beyond_own": 12,
+   "own_transcript": {
+    "change": -1.0576985300737356,
+    "errors": 16.835897820451294,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "MT-CYB",
+    "UFC1",
+    "MT-CO2",
+    "STX16",
+    "RPL19",
+    "MT-ND2",
+    "PAIP2",
+    "MT-CO3"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SHMT2",
+   "role": "library",
+   "cells": 190,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "CXCL10"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SLC19A1",
+   "role": "library",
+   "cells": 181,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TFDP1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SLC22A18",
+   "role": "library",
+   "cells": 325,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SLC25A13",
+   "role": "library",
+   "cells": 268,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "NDUFV1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SLC26A2",
+   "role": "library",
+   "cells": 262,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 2,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "TOMM7",
+    "KRT17"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SMAD3",
+   "role": "library",
+   "cells": 272,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.08158690541873082,
+    "errors": 3.111451741909356,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "PMEPA1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SNHG6",
+   "role": "library",
+   "cells": 199,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RPL30"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SSR2",
+   "role": "library",
+   "cells": 208,
+   "genes_four_errors": 16,
+   "genes_replicated": 13,
+   "genes_replicated_beyond_own": 12,
+   "own_transcript": {
+    "change": -0.4613842316006238,
+    "errors": 10.036212752764268,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1",
+    "CD9"
+   ],
+   "proteins_replicated": [
+    "MHC1",
+    "CD9"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "SLC3A2",
+    "BCAP31",
+    "SEC61B",
+    "EMC3",
+    "SPCS2",
+    "REEP5",
+    "POR",
+    "CALR"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "ST3GAL6-AS1",
+   "role": "library",
+   "cells": 237,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "STAT1",
+   "role": "library",
+   "cells": 203,
+   "genes_four_errors": 229,
+   "genes_replicated": 224,
+   "genes_replicated_beyond_own": 223,
+   "own_transcript": {
+    "change": -1.7393257196652403,
+    "errors": 26.45056152473219,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "PDL1",
+    "MHC1",
+    "CD117"
+   ],
+   "proteins_replicated": [
+    "PDL1",
+    "MHC1",
+    "CD117"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "GBP1",
+    "GBP2",
+    "IRF1",
+    "WARS",
+    "TAP1",
+    "LAP3",
+    "IDO1",
+    "HLA-E"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "STAT3",
+   "role": "library",
+   "cells": 203,
+   "genes_four_errors": 5,
+   "genes_replicated": 5,
+   "genes_replicated_beyond_own": 4,
+   "own_transcript": {
+    "change": -0.3033212239079434,
+    "errors": 8.679671643903262,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "TIMP1",
+    "CXCL9",
+    "HLA-B",
+    "B2M"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "STX7",
+   "role": "library",
+   "cells": 246,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TAPBP",
+   "role": "library",
+   "cells": 220,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.24117153770815236,
+    "errors": 6.224224591948559,
+    "replicated": true
+   },
+   "proteins_four_errors": [
+    "MHC1"
+   ],
+   "proteins_replicated": [
+    "MHC1"
+   ],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TIMP1",
+   "role": "library",
+   "cells": 232,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.6773413997097264,
+    "errors": 9.8404270905467,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TIMP3",
+   "role": "library",
+   "cells": 209,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.18824530099777942,
+    "errors": 6.212341651648413,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TM4SF1",
+   "role": "library",
+   "cells": 241,
+   "genes_four_errors": 2,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": {
+    "change": -0.17765075735146518,
+    "errors": 4.704781937433795,
+    "replicated": false
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TMEM173",
+   "role": "library",
+   "cells": 227,
+   "genes_four_errors": 1,
+   "genes_replicated": 1,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "MAGEA12"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TOP1MT",
+   "role": "library",
+   "cells": 205,
+   "genes_four_errors": 2,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TP53",
+   "role": "library",
+   "cells": 229,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TPP1",
+   "role": "library",
+   "cells": 230,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TTLL1",
+   "role": "library",
+   "cells": 278,
+   "genes_four_errors": 0,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TXNDC17",
+   "role": "library",
+   "cells": 214,
+   "genes_four_errors": 50,
+   "genes_replicated": 44,
+   "genes_replicated_beyond_own": 43,
+   "own_transcript": {
+    "change": -0.4410876806220997,
+    "errors": 11.443305034170882,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": true,
+   "strongest_genes_beyond_own": [
+    "TXNRD1",
+    "PTGR1",
+    "RPSA",
+    "B2M",
+    "KRT18",
+    "GCLM",
+    "SRGN",
+    "SECTM1"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "VAT1",
+   "role": "library",
+   "cells": 164,
+   "genes_four_errors": 2,
+   "genes_replicated": 2,
+   "genes_replicated_beyond_own": 1,
+   "own_transcript": {
+    "change": -0.18447005434824928,
+    "errors": 6.828683689749733,
+    "replicated": true
+   },
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": [
+    "RPL27A"
+   ]
+  },
+  {
+   "condition": "IFNγ",
+   "event": "XAGE1A",
+   "role": "library",
+   "cells": 176,
+   "genes_four_errors": 1,
+   "genes_replicated": 0,
+   "genes_replicated_beyond_own": 0,
+   "own_transcript": null,
+   "proteins_four_errors": [],
+   "proteins_replicated": [],
+   "broad": false,
+   "strongest_genes_beyond_own": []
+  }
+ ],
+ "closed_units": {
+  "ctl": 47,
+  "co": 48
+ },
+ "check_against_run_53": {
+  "own_transcripts_of_run_53_found_here": 136,
+  "of_at_least_four_errors_there": 121,
+  "of_at_least_four_errors_here": 121,
+  "largest_difference_of_the_errors": 5.672036049730877e-07,
+  "agree_on_four_errors": 136
+ },
+ "expected_in_the_closed_units": {
+  "Control": {
+   "the 93 units of run 52 (the other half of the same lot)": {
+    "units": 46,
+    "closed_units": 47,
+    "own_transcripts_replicated": {
+     "expected": 15.32608695652174,
+     "interval": [
+      9.0,
+      22.0
+     ]
+    },
+    "gene_pairs_beyond_own_replicated": {
+     "expected": 29.630434782608695,
+     "interval": [
+      19.0,
+      41.0
+     ]
+    },
+    "gene_pairs_beyond_own_replicated_above_the_null": {
+     "expected": 7.000805152979066,
+     "interval": [
+      -2.6296296296296284,
+      18.370370370370377
+     ]
+    },
+    "broad_events": {
+     "expected": 0.0,
+     "interval": [
+      0.0,
+      0.0
+     ]
+    },
+    "protein_pairs_replicated": {
+     "expected": 1.0217391304347825,
+     "interval": [
+      0.0,
+      3.0
+     ]
+    }
+   },
+   "the units of the final audit (drawn by lot on 22 November)": {
+    "units": 63,
+    "closed_units": 47,
+    "own_transcripts_replicated": {
+     "expected": 14.92063492063492,
+     "interval": [
+      9.0,
+      21.0
+     ]
+    },
+    "gene_pairs_beyond_own_replicated": {
+     "expected": 49.23809523809524,
+     "interval": [
+      27.0,
+      81.0
+     ]
+    },
+    "gene_pairs_beyond_own_replicated_above_the_null": {
+     "expected": 26.60846560846561,
+     "interval": [
+      3.370370370370373,
+      60.395370370370244
+     ]
+    },
+    "broad_events": {
+     "expected": 1.492063492063492,
+     "interval": [
+      0.0,
+      4.0
+     ]
+    },
+    "protein_pairs_replicated": {
+     "expected": 3.73015873015873,
+     "interval": [
+      1.0,
+      8.0
+     ]
+    }
+   }
+  },
+  "Co-culture": {
+   "the 93 units of run 52 (the other half of the same lot)": {
+    "units": 47,
+    "closed_units": 48,
+    "own_transcripts_replicated": {
+     "expected": 12.25531914893617,
+     "interval": [
+      7.0,
+      18.0
+     ]
+    },
+    "gene_pairs_beyond_own_replicated": {
+     "expected": 79.65957446808511,
+     "interval": [
+      31.0,
+      144.0
+     ]
+    },
+    "gene_pairs_beyond_own_replicated_above_the_null": {
+     "expected": 62.17386018237084,
+     "interval": [
+      12.514285714285716,
+      130.51428571428573
+     ]
+    },
+    "broad_events": {
+     "expected": 4.085106382978723,
+     "interval": [
+      1.0,
+      8.0
+     ]
+    },
+    "protein_pairs_replicated": {
+     "expected": 1.0212765957446808,
+     "interval": [
+      0.0,
+      3.0
+     ]
+    }
+   },
+   "the units of the final audit (drawn by lot on 22 November)": {
+    "units": 64,
+    "closed_units": 48,
+    "own_transcripts_replicated": {
+     "expected": 22.5,
+     "interval": [
+      16.0,
+      29.0
+     ]
+    },
+    "gene_pairs_beyond_own_replicated": {
+     "expected": 112.5,
+     "interval": [
+      50.0,
+      199.0
+     ]
+    },
+    "gene_pairs_beyond_own_replicated_above_the_null": {
+     "expected": 95.01428571428573,
+     "interval": [
+      33.51428571428572,
+      175.51428571428573
+     ]
+    },
+    "broad_events": {
+     "expected": 9.0,
+     "interval": [
+      4.0,
+      14.024999999999864
+     ]
+    },
+    "protein_pairs_replicated": {
+     "expected": 6.75,
+     "interval": [
+      0.0,
+      20.0
+     ]
+    }
+   }
+  }
+ }
+}

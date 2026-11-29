@@ -514,6 +514,11 @@ none in the state; the rest happens after transcription. Two general points:
   with a summary nearly as lossy as the state reports "not in the input" where the loss is the state's.
 - *A known answer for the state itself.* The perturbed entity's own measurement is in the data by construction; what
   the state keeps of it measures the loss before the state on every unit, with no second modality.
+- *Count the questions by kind before choosing the test* ([`runs/count_20261129`](runs/count_20261129/)). The pairs
+  that can be judged fall into three kinds: the perturbed entity's own measurement (a system that is told the event
+  answers it), events known beforehand to be broad, and everything else. Only the third says whether a forecast for
+  an event never seen can be tested, and it has to be counted against a null made of unperturbed units. Here it is
+  0.04% of the pairs, from a few events; a sealed set holds a test only if it is expected to hold enough events.
 
 **What is not done.** The auxiliary fits of the account are linear. One class of edge was tried, in one study; the
 edge across cell types was not tested (the THP-1 screen has no such unit that is not final). The typed state had
