@@ -268,6 +268,13 @@ corrects the model itself is not closed, and this library leaves it little room.
 would show where the graph has no record and the change is broad: an event never seen that moves other proteins.
 That needs fresh data with proteins. Nothing was trained; no closed unit and no reserve donor was opened.
 
+*Where the root is* (asked by the owner the same night). Of the squared change of the 120 pairs that change, 58% is
+forecast; of the other 42 points a better encoder could supply about 5 at most (the pathway pairs), and the closed
+units hold about 2 protein pairs to test a gain on. The link has not closed because the model is not what limits a
+protein forecast here, not for want of a repair or of a model trained under the TEG. The count on the candidate
+loses its purpose and is proposed to be dropped; the two ways on are in the
+[README of run 55](../named_reading_20261130/README.md#where-the-change-that-is-not-forecast-lies). The owner's decision.
+
 ## What was read
 
 Read in the full text, by passages: Replogle 2022 (design, the tests, the complexes, data availability), Norman 2019
