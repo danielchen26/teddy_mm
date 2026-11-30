@@ -148,6 +148,43 @@ Two consequences.
   the state to carry the broad changes as it does here (a guess). An earlier wording gave this as two ways to
   choose between; the verdict on this library stands either way.
 
+## Where a model would be tested
+
+*Asked by the owner on 30 November: what is the place that tests the model, when data with proteins were said to be
+scarce, and what the reserve donors have to do with it. No new number; earlier runs are read again.*
+
+A place tests the model when three things hold together: the change of the protein is in the RNA; no record of the
+graph can stand in for the model (the event was never seen, or nothing is named); and questions are left that no run
+has read. What was said to be scarce is one kind of data, knockouts with proteins measured: the two screens of this
+repository, nearly used up, and one candidate. Cells with RNA and proteins measured together and no knockout are
+many, and this repository holds some: the donors.
+
+| candidate | in the RNA | the graph cannot stand in | questions never read |
+|---|---|---|---|
+| this library, the melanoma knockouts | mostly not (above) | no: the graph supplies the own pairs | about 2 protein pairs (run 54) |
+| donors and disease | not settled | yes: no grouping of donors covers a member, and a donor's batch-mates say about a fifth of what it measured ([`../type_growth_20261124`](../type_growth_20261124/README.md)) | the 73 reserve donors |
+| Chen 2025, knockouts of nuclear factors in T cells | not counted | yes, for a knockout never seen | all of it; not counted |
+| a model with a planted, known fault | yes, by construction | yes | yes; it speaks for the method, not for TEDDY |
+
+**The reserve donors.** The owner's aim of 16 November is a head that works on donors and diseases it has not
+seen. Its data are blood cells with RNA and proteins and no knockout
+([Stephenson 2021](https://doi.org/10.1038/s41591-021-01329-2)) (not read in full): healthy donors and patients
+with COVID-19. One test was read once, on 40 donors drawn by rule, 20 healthy and 20 patients: the gain of a head
+trained with more cells did not carry to that study, −0.013 [−0.022, −0.004]
+([`../round1_coverage_20261116`](../round1_coverage_20261116/README.md)). The 73 donors that were not drawn stay
+closed. They can serve as one more sealed test and no more, which is why opening them takes the owner's word.
+
+**What is not settled there.** On those 40 donors 0.798 of the variation of the proteins is left unexplained even
+by a readout fitted on the donor's own cells, at the state; whether that is noise of the measurement or signal the
+state does not hold, the run could not say. On the eight development donors the account put 11 of 26 changes
+outside the input, by the measure of one cell that run 53 corrected, and one part before the state
+([`../one_loop_20261125`](../one_loop_20261125/README.md)); a donor is also a batch there.
+
+**Proposed, not started.** Before any reserve donor: on the 48 donors already read, count how much of a protein's
+variation is readable from the RNA and not from the state. Nothing trained, nothing closed opened. If that is
+large, the donors are a place that tests the model and the 73 are its sealed test; if it is small, they are not
+one either. The owner's decision.
+
 ## The third thing: the candidate with proteins
 
 The processed object of Chen 2025 (Zenodo record 16020737, one file of 28 GB) **was not fetched**: the host is not
