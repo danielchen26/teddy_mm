@@ -94,6 +94,49 @@ room for any model to stand out.
 Each of these needs the owner's word, and so does opening line 2 at all: nothing is downloaded and nothing is
 trained before it.
 
+## Line 1: why its inner part has not closed, and public data that measure proteins
+
+Added late on 29 November. The owner asked whether line 1 cannot close because no model was trained natively under
+the TEG and no matching data can be found; and asked for the search for public data with proteins to be finished.
+
+**What has closed and what has not.** The outer loop has closed: a forecast, a sealed test, a repair computed
+outside the model, the final test. The inner part has not: the audit points at a fault, the model itself is changed,
+and a sealed test gets better. Three reasons, by how sure they are:
+
+1. *Established.* Three trainings were aimed at the wrong place (runs 38, 50 and 52). The fault was located only on
+   29 November (run 53): the state does not keep a single gene (151 pairs, median 0.01), while it keeps a broad
+   change (0.93). No repair has been aimed at it since; the nearest thing is the untrained typed state of
+   25 November (IRF1: 0.40 to 0.27, with 0.18 as the floor).
+2. *Established.* Even the right repair could not be judged on this library. The questions in which one gene decides
+   a protein are few: 42 pairs of a knockout and its own protein in the units read, and about two expected in the 95
+   closed units (run 54).
+3. *A hypothesis, not a cause:* that a model has to be trained under the TEG before it can be corrected. Other
+   repairs exist (a state that keeps the named genes; training the encoder). None of them can be judged before
+   reason 2 is lifted.
+
+**So what blocks line 1 is data, not the lack of a native model.**
+
+**Public perturbation data that measure proteins.** Searched: scPerturb 1.4 (54 files), the 56 loaders of `pertpy`,
+a 2026 review of CRISPR screens in immunology ([Shi 2026](https://doi.org/10.1084/jem.20241266)) (not read in
+full), PubMed, bioRxiv and a web search.
+
+| data set | RNA in the same cell | proteins | events | where it stands |
+|---|---|---|---|---|
+| the two screens of line 1 (the melanoma screen, the THP-1 screen) | yes | yes | knockouts | the only sets with proteins in scPerturb and in `pertpy`; their fresh questions are nearly used up |
+| [Chen 2025](https://doi.org/10.1038/s41586-025-08795-5) (not read in full), Perturb-icCITE-seq | yes | more than 300 surface and intracellular epitopes, per the review | knockouts of "hundreds of genes", candidates from a genome-wide screen for regulators of FOXP3, in primary human T cells | **a candidate.** Processed data are public (Zenodo record 16020737, one object of 28 GB, CC BY 4.0). The number of genes, the cells per gene and the donors are not confirmed: the publisher's page could not be opened from here |
+| [Wang 2026](https://doi.org/10.64898/2026.08.08.743670), preprint, SCITO-Perturb-seq | **no** | 201 surface proteins | activation of 18,325 genes, two guides each, in CD4 T cells of one donor; 3.13 million cells; 2,848 genes change at least one protein; 4,297 significant pairs of a gene and a protein | TEDDY cannot read it: its input is RNA. Known answers from an event to a protein, as side evidence only. GEO GSE330295 as the preprint gives it |
+| Cascade, announced in November 2026 | 100 million cells | more than 1,000 secreted proteins in about 11,000 profiles, not in the same cell | cytokines, chemokines and drugs on blood cells of 12 donors | being generated; to be licensed, not public |
+
+Two more signs that paired data are scarce: the review above lists, besides these, only methods without a data set
+of size; and a 2026 model for multimodal perturbation prediction infers its proteins from RNA and checks them on the
+CITE-seq of one patient ([Shi 2026, StateXDiff](https://doi.org/10.48550/arXiv.2605.16104)) (not read in full).
+
+**Proposed, not started.** Read Chen 2025 in full; then count, on its object, how many pairs of a knockout and a
+protein can be judged across its own replicates, and how many of its proteins the head of TEDDY outputs. Known
+risks before any count: the cells are fixed and opened for the intracellular stain, so their RNA may differ from what
+TEDDY was trained on; they are T cells in culture; and the knocked-out genes were chosen because they move FOXP3.
+The 28 GB are downloaded only on the owner's word.
+
 ## What was read
 
 Read in the full text, by passages: Replogle 2022 (design, the tests, the complexes, data availability), Norman 2019
@@ -102,3 +145,6 @@ families, cascades), Hutchins 2026 (design and methods; its data-availability st
 Ahlmann-Eltze 2025 and Huang 2026 (through an account of the full text). Abstract only: Nadig 2025, Zhang 2026,
 Conci 2026. GEO could not be queried from here, so the accession above is as the paper gives it. Numbers taken from
 a full text delivered by a connector can lose formatting and should be checked in the paper before they are used.
+For the section on proteins: Wang 2026 through an account of its full text; Chen 2025 by its abstract, the review's
+account and a commentary; the review by its first half; StateXDiff by the pages on its data. A correction to Chen 2025
+was published in July 2025 and was not read. The announcement of Cascade is a news item, not a paper.
