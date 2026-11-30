@@ -261,6 +261,10 @@ The account also keeps what the group of an event's cells holds beside what one 
 genes a readout is made from, a declared partner) in the group, and `events.follows` forecasts the readout from
 them with no record and no constant. On the melanoma library that reading forecasts about half of the change of a
 knocked-out gene's own protein, and no more than the class of its edge; it is a reading, not a forecast rule.
+At the level of the RNA the same two shares of `account.reading` were taken for every gene a knockout moves
+([`runs/rna_breadth_20261130`](runs/rna_breadth_20261130/)): the state reads less than 512 components of the control
+cells unless the change is broad (0.41 against 0.59 where 10 to 99 genes move, 0.85 against 0.86 where 100 or more
+do). A summary of the same size, fitted without the event, is the yardstick a state is read against.
 
 ```
 python -m anm_diag scope SPEC.yaml --out DIR

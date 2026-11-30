@@ -526,6 +526,13 @@ none in the state; the rest happens after transcription. Two general points:
   cautions from its first use. A thing with no count among the few cells of an event has not changed by that alone:
   the error is that of the two means if the event changed nothing. And a new reading is compared with what the
   graph already forecasts, here the class of an edge, before it is called a gain.
+- *A state is read against a summary of its own size* ([`runs/rna_breadth_20261130`](runs/rna_breadth_20261130/)).
+  That a state does not hold a change says little by itself: no state of a few hundred numbers holds every change of
+  thousands of measurements. What can be said is whether it holds less than a summary of the same size that was
+  fitted without the event, and for which events. Set the events out by the breadth of what they change. In the
+  first use the state and the yardstick were alike for broad changes and the state behind for narrow ones; both lost
+  most of a change of one measurement. A state that is to be tested this way has to be of a fixed size and computed
+  before the question is asked, or one that passes its input through wins by copying.
 
 **What is not done.** The auxiliary fits of the account are linear. One class of edge was tried, in one study; the
 edge across cell types was not tested (the THP-1 screen has no such unit that is not final). The typed state had

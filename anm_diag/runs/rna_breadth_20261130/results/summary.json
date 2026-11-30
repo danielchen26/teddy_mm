@@ -1,0 +1,912 @@
+{
+ "strata": {
+  "Co-culture": {
+   "cells": 37871,
+   "control_cells": 5897,
+   "units": 149,
+   "genes_judged": 2893,
+   "genes_of_the_view": 12483,
+   "check_against_account_reading": {
+    "pairs": 20,
+    "tolerance": 0.02,
+    "largest_difference": {
+     "the state": {
+      "read": 3.774758283725532e-15,
+      "carried": 7.66053886991358e-15
+     },
+     "the 512 components": {
+      "read": 4.440892098500626e-15,
+      "carried": 2.220446049250313e-15
+     },
+     "the 512 components of the control cells": {
+      "read": 2.9976021664879227e-15,
+      "carried": 8.881784197001252e-16
+     }
+    }
+   }
+  },
+  "Control": {
+   "cells": 24347,
+   "control_cells": 3978,
+   "units": 141,
+   "genes_judged": 3125,
+   "genes_of_the_view": 12824,
+   "check_against_account_reading": {
+    "pairs": 20,
+    "tolerance": 0.02,
+    "largest_difference": {
+     "the state": {
+      "read": 1.887379141862766e-15,
+      "carried": 9.992007221626409e-16
+     },
+     "the 512 components": {
+      "read": 1.1102230246251565e-15,
+      "carried": 1.1102230246251565e-15
+     },
+     "the 512 components of the control cells": {
+      "read": 1.3322676295501878e-15,
+      "carried": 4.440892098500626e-16
+     }
+    }
+   }
+  },
+  "IFNγ": {
+   "cells": 25881,
+   "control_cells": 4000,
+   "units": 95,
+   "genes_judged": 3074,
+   "genes_of_the_view": 12267,
+   "check_against_account_reading": {
+    "pairs": 20,
+    "tolerance": 0.02,
+    "largest_difference": {
+     "the state": {
+      "read": 4.440892098500626e-16,
+      "carried": 6.661338147750939e-16
+     },
+     "the 512 components": {
+      "read": 6.661338147750939e-16,
+      "carried": 5.551115123125783e-16
+     },
+     "the 512 components of the control cells": {
+      "read": 6.661338147750939e-16,
+      "carried": 6.661338147750939e-16
+     }
+    }
+   }
+  },
+  "THP-1": {
+   "cells": 7478,
+   "control_cells": 2386,
+   "units": 5,
+   "genes_judged": 2900,
+   "genes_of_the_view": 13289,
+   "check_against_account_reading": {
+    "pairs": 20,
+    "tolerance": 0.02,
+    "largest_difference": {
+     "the state": {
+      "read": 3.1086244689504383e-15,
+      "carried": 1.6653345369377348e-15
+     },
+     "the 512 components": {
+      "read": 5.551115123125783e-15,
+      "carried": 1.6653345369377348e-15
+     },
+     "the 512 components of the control cells": {
+      "read": 1.9984014443252818e-15,
+      "carried": 9.992007221626409e-16
+     }
+    }
+   }
+  }
+ },
+ "check_against_run_54": {
+  "units": 385,
+  "units_of_run_54": 385,
+  "with_the_same_numbers_of_genes": 385
+ },
+ "check_against_run_53": {
+  "pairs_of_run_53": 151,
+  "the state": {
+   "pairs_in_both": 121,
+   "median_carried_here": 0.01768802015359683,
+   "median_carried_in_run_53": 0.01768802050407914,
+   "largest_difference_carried": 1.5662995567211624e-08,
+   "largest_difference_read": 6.638660121627282e-09
+  },
+  "the 512 components": {
+   "pairs_in_both": 121,
+   "median_carried_here": 0.23591524054207724,
+   "median_carried_in_run_53": 0.22928784281298353,
+   "largest_difference_carried": 0.12389958576744797,
+   "largest_difference_read": 0.11410053545750569
+  }
+ },
+ "single_gene": {
+  "pairs": 148,
+  "knockouts": 71,
+  "by_summary": {
+   "the state": {
+    "read": {
+     "median": 0.01906660415373384,
+     "quartiles": [
+      -0.010292101408955775,
+      0.049445935657054685
+     ],
+     "least": -0.09590917569604587,
+     "most": 0.6178542079767984
+    },
+    "carried": {
+     "median": 0.01870555953744496,
+     "quartiles": [
+      -0.015116146925707785,
+      0.06556134684240941
+     ],
+     "least": -0.11521072578250036,
+     "most": 0.998764470037917
+    },
+    "held_as_identity": 0
+   },
+   "the 512 components": {
+    "read": {
+     "median": 0.1987731709215556,
+     "quartiles": [
+      0.0917009210923035,
+      0.26880348287654526
+     ],
+     "least": -0.08209921861884283,
+     "most": 0.7411313119516942
+    },
+    "carried": {
+     "median": 0.2321307536290303,
+     "quartiles": [
+      0.11146527609708312,
+      0.30953912287948826
+     ],
+     "least": -0.08589775080572082,
+     "most": 0.8637097182760033
+    },
+    "held_as_identity": 0
+   },
+   "the 512 components of the control cells": {
+    "read": {
+     "median": 0.12188261306900319,
+     "quartiles": [
+      0.07682894968676204,
+      0.16436948653627143
+     ],
+     "least": -0.041494680308075245,
+     "most": 0.6606238858358937
+    },
+    "carried": {
+     "median": 0.12975789151591505,
+     "quartiles": [
+      0.08757552296017562,
+      0.17604731998864354
+     ],
+     "least": -0.04718347956883551,
+     "most": 0.7282646979866545
+    },
+    "held_as_identity": 0
+   }
+  }
+ },
+ "melanoma_by_breadth": {
+  "3 to 9 genes": {
+   "units": 33,
+   "knockouts": 28,
+   "breadth": {
+    "median": 4.0,
+    "quartiles": [
+     3.0,
+     5.0
+    ],
+    "least": 3.0,
+    "most": 9.0
+   },
+   "by_summary": {
+    "the state": {
+     "read": {
+      "median": 0.2843774431169741,
+      "quartiles": [
+       0.20145871572703256,
+       0.4730190522662028
+      ],
+      "least": -0.09498503942442471,
+      "most": 0.8981459004826574
+     },
+     "read_interval_of_the_median": [
+      0.2616683898385579,
+      0.4112299404559353
+     ],
+     "carried": {
+      "median": 0.30817334053338574,
+      "quartiles": [
+       0.19994097471203953,
+       0.5596874797779052
+      ],
+      "least": -0.07427398032289312,
+      "most": 0.8969665557669434
+     },
+     "held_as_identity": 0
+    },
+    "the 512 components": {
+     "read": {
+      "median": 0.6480251065994447,
+      "quartiles": [
+       0.5121709135741362,
+       0.7964268297657688
+      ],
+      "least": 0.2336900156965711,
+      "most": 0.9832752110686312
+     },
+     "read_interval_of_the_median": [
+      0.5153116223179574,
+      0.742776931757511
+     ],
+     "carried": {
+      "median": 0.6777109011345431,
+      "quartiles": [
+       0.5399803930395597,
+       0.8066870633625802
+      ],
+      "least": 0.25488786283936127,
+      "most": 0.9825856470550995
+     },
+     "held_as_identity": 0
+    },
+    "the 512 components of the control cells": {
+     "read": {
+      "median": 0.5160611982287147,
+      "quartiles": [
+       0.40356072765574946,
+       0.6973453240682479
+      ],
+      "least": 0.12537514793347349,
+      "most": 0.9686217202011285
+     },
+     "read_interval_of_the_median": [
+      0.449851233485858,
+      0.6718511638284714
+     ],
+     "carried": {
+      "median": 0.5367766283816453,
+      "quartiles": [
+       0.42470660356272316,
+       0.7065262691100005
+      ],
+      "least": 0.14932967786727158,
+      "most": 0.9671642151310254
+     },
+     "held_as_identity": 0
+    }
+   },
+   "components_of_the_control_cells_minus_state": {
+    "read": {
+     "median": 0.15516389981791046,
+     "interval_of_the_median": [
+      0.11846557928946744,
+      0.24921543759979026
+     ],
+     "mean": 0.18057337805298268,
+     "interval_of_the_mean": [
+      0.10595539811443369,
+      0.2691481766872989
+     ],
+     "units_where_the_first_is_ahead": 31
+    },
+    "carried": {
+     "median": 0.15396093596260418,
+     "interval_of_the_median": [
+      0.11055238327531025,
+      0.2457270525161227
+     ],
+     "mean": 0.1735885963661864,
+     "interval_of_the_mean": [
+      0.09712037523088446,
+      0.26087696585007014
+     ],
+     "units_where_the_first_is_ahead": 29
+    }
+   },
+   "components_minus_state": {
+    "read": {
+     "median": 0.29420580905719906,
+     "interval_of_the_median": [
+      0.14475128149797523,
+      0.3599299437286982
+     ],
+     "mean": 0.2781428131422065,
+     "interval_of_the_mean": [
+      0.1922852103433881,
+      0.3658062285765872
+     ],
+     "units_where_the_first_is_ahead": 31
+    },
+    "carried": {
+     "median": 0.28857128502480256,
+     "interval_of_the_median": [
+      0.12348303058895893,
+      0.37312724785468954
+     ],
+     "mean": 0.27824224828671046,
+     "interval_of_the_mean": [
+      0.19311616443366708,
+      0.3694561897660883
+     ],
+     "units_where_the_first_is_ahead": 31
+    }
+   }
+  },
+  "10 to 99 genes": {
+   "units": 15,
+   "knockouts": 10,
+   "breadth": {
+    "median": 16.0,
+    "quartiles": [
+     13.5,
+     25.5
+    ],
+    "least": 10.0,
+    "most": 43.0
+   },
+   "by_summary": {
+    "the state": {
+     "read": {
+      "median": 0.4062286341662762,
+      "quartiles": [
+       0.2975536561531301,
+       0.5882612274977788
+      ],
+      "least": 0.022353955443355056,
+      "most": 0.9486830703216945
+     },
+     "read_interval_of_the_median": [
+      0.30307655570070935,
+      0.5882612274977788
+     ],
+     "carried": {
+      "median": 0.4528946030369909,
+      "quartiles": [
+       0.323524892017496,
+       0.5906463181519916
+      ],
+      "least": 0.02385844509641699,
+      "most": 0.9572481146210335
+     },
+     "held_as_identity": 0
+    },
+    "the 512 components": {
+     "read": {
+      "median": 0.7047933814072029,
+      "quartiles": [
+       0.6176389348459739,
+       0.8620953486063561
+      ],
+      "least": 0.5257408293893039,
+      "most": 0.9602277893038931
+     },
+     "read_interval_of_the_median": [
+      0.6516566780743985,
+      0.8864728345998653
+     ],
+     "carried": {
+      "median": 0.7660532689403824,
+      "quartiles": [
+       0.7194219557619755,
+       0.9011252600005115
+      ],
+      "least": 0.569293813427296,
+      "most": 0.9652417661109134
+     },
+     "held_as_identity": 0
+    },
+    "the 512 components of the control cells": {
+     "read": {
+      "median": 0.5927592995988147,
+      "quartiles": [
+       0.49258402574508764,
+       0.7732093035775246
+      ],
+      "least": 0.3106334920661643,
+      "most": 0.9578962803385244
+     },
+     "read_interval_of_the_median": [
+      0.49258402574508764,
+      0.7958567950875622
+     ],
+     "carried": {
+      "median": 0.610186965782915,
+      "quartiles": [
+       0.5358828201035658,
+       0.8199086745424055
+      ],
+      "least": 0.33513424869474817,
+      "most": 0.9648404204718849
+     },
+     "held_as_identity": 0
+    }
+   },
+   "components_of_the_control_cells_minus_state": {
+    "read": {
+     "median": 0.2333519951938673,
+     "interval_of_the_median": [
+      0.08222176628011384,
+      0.2765169513979868
+     ],
+     "mean": 0.1852751915624749,
+     "interval_of_the_mean": [
+      0.11710625633755944,
+      0.230780373332513
+     ],
+     "units_where_the_first_is_ahead": 13
+    },
+    "carried": {
+     "median": 0.20668324195604526,
+     "interval_of_the_median": [
+      0.08123641931459968,
+      0.27517692186052184
+     ],
+     "mean": 0.185530777745386,
+     "interval_of_the_mean": [
+      0.11719594628346235,
+      0.2317107257266725
+     ],
+     "units_where_the_first_is_ahead": 14
+    }
+   },
+   "components_minus_state": {
+    "read": {
+     "median": 0.33664657737472936,
+     "interval_of_the_median": [
+      0.16962701748346581,
+      0.4106460540059431
+     ],
+     "mean": 0.29620856684245916,
+     "interval_of_the_mean": [
+      0.19352594599812206,
+      0.36788728500784845
+     ],
+     "units_where_the_first_is_ahead": 15
+    },
+    "carried": {
+     "median": 0.33970102578578154,
+     "interval_of_the_median": [
+      0.1980899297691049,
+      0.4527734733593335
+     ],
+     "mean": 0.3174105756892452,
+     "interval_of_the_mean": [
+      0.20947182897646816,
+      0.397007945885931
+     ],
+     "units_where_the_first_is_ahead": 15
+    }
+   }
+  },
+  "100 genes or more": {
+   "units": 10,
+   "knockouts": 5,
+   "breadth": {
+    "median": 284.0,
+    "quartiles": [
+     220.75,
+     334.0
+    ],
+    "least": 184.0,
+    "most": 372.0
+   },
+   "by_summary": {
+    "the state": {
+     "read": {
+      "median": 0.8530528277956875,
+      "quartiles": [
+       0.8253673861139341,
+       0.8848562002176893
+      ],
+      "least": 0.8121704389402391,
+      "most": 0.8932094785397362
+     },
+     "read_interval_of_the_median": [
+      0.8489098514220144,
+      0.859879518933906
+     ],
+     "carried": {
+      "median": 0.9229605900595249,
+      "quartiles": [
+       0.9146137315480771,
+       0.9290621543637266
+      ],
+      "least": 0.9016585336453719,
+      "most": 0.9381559596997356
+     },
+     "held_as_identity": 0
+    },
+    "the 512 components": {
+     "read": {
+      "median": 0.8683934731185623,
+      "quartiles": [
+       0.8135706184839399,
+       0.9178747250958191
+      ],
+      "least": 0.8080473940608078,
+      "most": 0.9236206107313037
+     },
+     "read_interval_of_the_median": [
+      0.8642247650707744,
+      0.8697827620679466
+     ],
+     "carried": {
+      "median": 0.977509494515745,
+      "quartiles": [
+       0.9743445960569987,
+       0.9782353616077426
+      ],
+      "least": 0.9680415269689974,
+      "most": 0.9799582030889677
+     },
+     "held_as_identity": 0
+    },
+    "the 512 components of the control cells": {
+     "read": {
+      "median": 0.8632466878969722,
+      "quartiles": [
+       0.8333009691371186,
+       0.8970944759770672
+      ],
+      "least": 0.829230601198946,
+      "most": 0.9060233813503429
+     },
+     "read_interval_of_the_median": [
+      0.861655919536098,
+      0.8669933343313658
+     ],
+     "carried": {
+      "median": 0.9407237771959747,
+      "quartiles": [
+       0.9345654592576249,
+       0.9430709566147456
+      ],
+      "least": 0.9281026095551664,
+      "most": 0.9445930051900359
+     },
+     "held_as_identity": 0
+    }
+   },
+   "components_of_the_control_cells_minus_state": {
+    "read": {
+     "median": 0.011766703833443137,
+     "interval_of_the_median": [
+      0.008906503323521164,
+      0.01706016225870688
+     ],
+     "mean": 0.01161917517509461,
+     "interval_of_the_mean": [
+      0.007424805588488214,
+      0.016118037841220022
+     ],
+     "units_where_the_first_is_ahead": 10
+    },
+    "carried": {
+     "median": 0.0159035973190636,
+     "interval_of_the_median": [
+      0.01115705609786588,
+      0.019623319349396373
+     ],
+     "mean": 0.017049412643953453,
+     "interval_of_the_mean": [
+      0.01303106189953972,
+      0.01993786655514589
+     ],
+     "units_where_the_first_is_ahead": 10
+    }
+   },
+   "components_minus_state": {
+    "read": {
+     "median": 0.011953146269997161,
+     "interval_of_the_median": [
+      0.008823041599509307,
+      0.01365696918512499
+     ],
+     "mean": 0.012303781730225926,
+     "interval_of_the_mean": [
+      0.007902616008678465,
+      0.016704947451773387
+     ],
+     "units_where_the_first_is_ahead": 5
+    },
+    "carried": {
+     "median": 0.05336299349272472,
+     "interval_of_the_median": [
+      0.04848968364713735,
+      0.05866982091319084
+     ],
+     "mean": 0.053972970683458965,
+     "interval_of_the_mean": [
+      0.04817759983244135,
+      0.05949950607871971
+     ],
+     "units_where_the_first_is_ahead": 10
+    }
+   }
+  }
+ },
+ "melanoma_units_not_read": {
+  "that_move_no_gene": 189,
+  "that_move_one_or_two": 138
+ },
+ "thp1": {
+  "units": [
+   {
+    "event": "IFNGR1",
+    "cells": 1339,
+    "breadth": 1157,
+    "the state": {
+     "read": 0.7393759533019538,
+     "carried": 0.9481955400565589,
+     "carried_by": "cells"
+    },
+    "the 512 components": {
+     "read": 0.5187438823369829,
+     "carried": 0.9758297069089451,
+     "carried_by": "cells"
+    },
+    "the 512 components of the control cells": {
+     "read": 0.8085445601922159,
+     "carried": 0.9778778203349238,
+     "carried_by": "cells"
+    }
+   },
+   {
+    "event": "IFNGR2",
+    "cells": 1213,
+    "breadth": 1226,
+    "the state": {
+     "read": 0.7637010445168811,
+     "carried": 0.9491951302558607,
+     "carried_by": "cells"
+    },
+    "the 512 components": {
+     "read": 0.5332573046952618,
+     "carried": 0.9760257198944576,
+     "carried_by": "cells"
+    },
+    "the 512 components of the control cells": {
+     "read": 0.8088892013145597,
+     "carried": 0.9767751601727368,
+     "carried_by": "cells"
+    }
+   },
+   {
+    "event": "IRF1",
+    "cells": 1072,
+    "breadth": 533,
+    "the state": {
+     "read": 0.44760330660772263,
+     "carried": 0.7705242796649754,
+     "carried_by": "cells"
+    },
+    "the 512 components": {
+     "read": 0.5899075643190039,
+     "carried": 0.9677361809801492,
+     "carried_by": "cells"
+    },
+    "the 512 components of the control cells": {
+     "read": 0.7027513733834256,
+     "carried": 0.9231779109924975,
+     "carried_by": "cells"
+    }
+   },
+   {
+    "event": "JAK2",
+    "cells": 1024,
+    "breadth": 1193,
+    "the state": {
+     "read": 0.751824813537054,
+     "carried": 0.9437633426049092,
+     "carried_by": "cells"
+    },
+    "the 512 components": {
+     "read": 0.5148482681366184,
+     "carried": 0.9632997924035397,
+     "carried_by": "cells"
+    },
+    "the 512 components of the control cells": {
+     "read": 0.8048376277682513,
+     "carried": 0.9713009738514985,
+     "carried_by": "cells"
+    }
+   },
+   {
+    "event": "STAT1",
+    "cells": 444,
+    "breadth": 1091,
+    "the state": {
+     "read": 0.8289298534295328,
+     "carried": 0.9627801928917115,
+     "carried_by": "cells"
+    },
+    "the 512 components": {
+     "read": 0.5304266283696181,
+     "carried": 0.9580735374588272,
+     "carried_by": "cells"
+    },
+    "the 512 components of the control cells": {
+     "read": 0.7985839607366316,
+     "carried": 0.959146637254852,
+     "carried_by": "cells"
+    }
+   }
+  ],
+  "knockouts": 5,
+  "breadth": {
+   "median": 1157.0,
+   "quartiles": [
+    1091.0,
+    1193.0
+   ],
+   "least": 533.0,
+   "most": 1226.0
+  },
+  "by_summary": {
+   "the state": {
+    "read": {
+     "median": 0.751824813537054,
+     "quartiles": [
+      0.7393759533019538,
+      0.7637010445168811
+     ],
+     "least": 0.44760330660772263,
+     "most": 0.8289298534295328
+    },
+    "read_interval_of_the_median": [
+     0.44760330660772263,
+     0.8289298534295328
+    ],
+    "carried": {
+     "median": 0.9481955400565589,
+     "quartiles": [
+      0.9437633426049092,
+      0.9491951302558607
+     ],
+     "least": 0.7705242796649754,
+     "most": 0.9627801928917115
+    },
+    "held_as_identity": 0
+   },
+   "the 512 components": {
+    "read": {
+     "median": 0.5304266283696181,
+     "quartiles": [
+      0.5187438823369829,
+      0.5332573046952618
+     ],
+     "least": 0.5148482681366184,
+     "most": 0.5899075643190039
+    },
+    "read_interval_of_the_median": [
+     0.5148482681366184,
+     0.5899075643190039
+    ],
+    "carried": {
+     "median": 0.9677361809801492,
+     "quartiles": [
+      0.9632997924035397,
+      0.9758297069089451
+     ],
+     "least": 0.9580735374588272,
+     "most": 0.9760257198944576
+    },
+    "held_as_identity": 0
+   },
+   "the 512 components of the control cells": {
+    "read": {
+     "median": 0.8048376277682513,
+     "quartiles": [
+      0.7985839607366316,
+      0.8085445601922159
+     ],
+     "least": 0.7027513733834256,
+     "most": 0.8088892013145597
+    },
+    "read_interval_of_the_median": [
+     0.7027513733834256,
+     0.8088892013145597
+    ],
+    "carried": {
+     "median": 0.9713009738514985,
+     "quartiles": [
+      0.959146637254852,
+      0.9767751601727368
+     ],
+     "least": 0.9231779109924975,
+     "most": 0.9778778203349238
+    },
+    "held_as_identity": 0
+   }
+  },
+  "components_of_the_control_cells_minus_state": {
+   "read": {
+    "median": 0.0530128142311973,
+    "interval_of_the_median": [
+     -0.030345892692901222,
+     0.255148066775703
+    ],
+    "mean": 0.07843435040038793,
+    "interval_of_the_mean": [
+     0.00466381712184738,
+     0.17272903427119696
+    ],
+    "units_where_the_first_is_ahead": 4
+   },
+   "carried": {
+    "median": 0.027580029916876136,
+    "interval_of_the_median": [
+     -0.003633555636859409,
+     0.15265363132752208
+    ],
+    "mean": 0.04676400342649858,
+    "interval_of_the_mean": [
+     0.009263848922875174,
+     0.1026241907632637
+    ],
+    "units_where_the_first_is_ahead": 4
+   }
+  },
+  "components_minus_state": {
+   "read": {
+    "median": -0.23044373982161936,
+    "interval_of_the_median": [
+     -0.2985032250599148,
+     0.1423042577112813
+    ],
+    "mean": -0.16885026470713188,
+    "interval_of_the_mean": [
+     -0.26931709719326696,
+     -0.008101502417642204
+    ],
+    "units_where_the_first_is_ahead": 1
+   },
+   "carried": {
+    "median": 0.02683058963859697,
+    "interval_of_the_median": [
+     -0.004706655432884288,
+     0.19721190131517385
+    ],
+    "mean": 0.05330129043438063,
+    "interval_of_the_mean": [
+     0.006610130070472753,
+     0.12617819140775613
+    ],
+    "units_where_the_first_is_ahead": 4
+   }
+  }
+ },
+ "breadth_against_read_by_the_state": {
+  "units": 58,
+  "rank_correlation": 0.5492940416500047,
+  "interval": [
+   0.19298746474336315,
+   0.7434749177948019
+  ]
+ },
+ "outcome": {
+  "class_that_decides": "10 to 99 genes",
+  "median_read_by_the_state": 0.4062286341662762,
+  "difference_to_the_components_of_the_control_cells": {
+   "median": 0.2333519951938673,
+   "interval_of_the_median": [
+    0.08222176628011384,
+    0.2765169513979868
+   ],
+   "mean": 0.1852751915624749,
+   "interval_of_the_mean": [
+    0.11710625633755944,
+    0.230780373332513
+   ],
+   "units_where_the_first_is_ahead": 13
+  },
+  "by_the_design": "A. Lost by the state, kept by the yardstick"
+ }
+}

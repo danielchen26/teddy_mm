@@ -404,6 +404,12 @@ repairs that were made delivered about two thirds. Disease is untested: every do
   0.48 of the change of a knocked-out gene's own protein with no record, and no more than the class of the edge
   already does (0.47 against 0.42, not resolved over 13 genes). It is kept as a reading of the instrument and not
   used for forecasts.
+- **What the state holds of a knockout's change of the RNA, by its breadth (30 November; exploratory, units read
+  before;** [`rna_breadth_20261130/`](anm_diag/runs/rna_breadth_20261130/)**):** a readout never shown the knockout
+  reads from the state 0.02 of a single gene's change, 0.28 where three to nine genes move, 0.41 where 10 to 99
+  move and 0.85 where 100 or more move; from 512 components of the control cells of the same library it reads 0.12,
+  0.52, 0.59 and 0.86. In the middle class the components are ahead by 0.23 [0.08, 0.28] (15 units, ten knockouts).
+  The representation can be bettered at the level of the RNA; the summary that does better is not trained.
 - **Corrected along the way:** the first sealed run fed the head un-normalized embeddings; after the fix the designs
   were resealed and run once. Loss locations did not change; magnitudes did. A post hoc two-sided reread
   (exploratory) drops the MHC-I head claim and moves HLA-E's step one stage later.
