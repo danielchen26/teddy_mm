@@ -164,6 +164,7 @@ many, and this repository holds some: the donors.
 | this library, the melanoma knockouts | mostly not (above) | no: the graph supplies the own pairs | about 2 protein pairs (run 54) |
 | donors and disease | not settled | yes: no grouping of donors covers a member, and a donor's batch-mates say about a fifth of what it measured ([`../type_growth_20261124`](../type_growth_20261124/README.md)) | the 73 reserve donors |
 | Chen 2025, knockouts of nuclear factors in T cells | not counted | yes, for a knockout never seen | all of it; not counted |
+| public knockout data with RNA only (added the same night, below) | yes: what is tested is the RNA itself | yes, for a knockout never seen | thousands of events; it tests whether the representation is enough, not whether a protein is forecast better |
 | a model with a planted, known fault | yes, by construction | yes | yes; it speaks for the method, not for TEDDY |
 
 **The reserve donors.** The owner's aim of 16 November is a head that works on donors and diseases it has not
@@ -180,10 +181,36 @@ state does not hold, the run could not say. On the eight development donors the 
 outside the input, by the measure of one cell that run 53 corrected, and one part before the state
 ([`../one_loop_20261125`](../one_loop_20261125/README.md)); a donor is also a batch there.
 
-**Proposed, not started.** Before any reserve donor: on the 48 donors already read, count how much of a protein's
-variation is readable from the RNA and not from the state. Nothing trained, nothing closed opened. If that is
-large, the donors are a place that tests the model and the 73 are its sealed test; if it is small, they are not
-one either. The owner's decision.
+**Proposed first, then set behind the next paragraph; not started.** Before any reserve donor: on the 48 donors
+already read, count how much of a protein's variation is readable from the RNA and not from the state. Nothing
+trained, nothing closed opened. If that is large, the donors are a place that tests the model and the 73 are its
+sealed test; if it is small, they are not one either.
+
+**The level of the RNA** (the owner's two thoughts of the same night: to show that the representation is not enough
+at the level of the RNA is what would say the model needs changing or training; and a model built natively on the
+TEG might solve much). The table above looked at proteins alone and lacked a row. At the level of the RNA the three
+conditions hold on public knockout data: what is tested is the RNA itself, a knockout never seen has no record in
+the graph, and the public sets hold thousands of events. It is not the multimodal task.
+
+What is known at that level is run 53: of a knocked-out gene's own transcript the state carries a median of 0.01
+(151 pairs); in THP-1 it carries 0.79 to 1.04 of PD-L1's change for the four knockouts that move more than 1,100
+genes and 0.56 for IRF1, which moves 550. Two things are missing before that says the model needs changing. A
+comparison: 512 numbers cannot hold twenty thousand genes, so any model loses something, and what has to be shown
+is a loss of something that could be kept and that someone needs; changes of middle breadth, tens to hundreds of
+genes, were never measured. And a use: for the protein forecasts of this library the representation is enough
+(above); for which genes a knockout never seen moves, it has not been asked.
+
+A model built natively on the TEG would, by design, keep what is named (a block of the state for each thing named)
+and give a located fault a place to be corrected. It would not read what is not in the RNA (the 26 points of own
+proteins above), and it could not be seen to do better on a library that does not test a model. It is a hypothesis:
+the native model has been trained on symbolic tasks and not on cells, and in the public benchmark of 2025 no deep
+model beat the simple yardsticks ([Ahlmann-Eltze 2025](https://doi.org/10.1038/s41592-025-02772-6)).
+
+**Proposed, not started; the owner's decision.** One: with nothing trained, on the units already read, set the
+knockouts out by the number of genes each moves and measure how much of each change the state carries. Two: if the
+narrow changes are lost, that is the evidence that the model needs changing. Three: only then train a small model
+built natively on the TEG, and test it sealed on public RNA data: more of the narrow changes carried, the broad ones
+no worse, and the simple yardsticks beaten.
 
 ## The third thing: the candidate with proteins
 
