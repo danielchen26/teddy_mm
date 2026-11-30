@@ -72,9 +72,16 @@ room for any model to stand out.
 - **The clones lesson carries over.** Where a screen offers donors or independent guides, replication is judged
   across them and not across random halves of cells ([Huang 2026](https://doi.org/10.48550/arXiv.2610.32962)).
   Replogle 2022 offers neither for most genes; its second cell line is the replicate.
-- None of these has the twenty proteins. They test a model built on the TEG on RNA; the audit of TEDDY stays here.
+- **These sets measure RNA only, so they serve another line of work than the audit of TEDDY.** Line 1 is the audit
+  of TEDDY, RNA to protein, on the two screens that measure both in the same cell (the melanoma screen and the THP-1
+  screen); it needs none of this. Line 2 would be a small model trained under the TEG, from an event to the change of
+  the RNA; it is not the multimodal task. In the usual collection of public perturbation data (scPerturb, version
+  1.4) the only sets with proteins are those two screens; newer sets were not searched for.
+- An event, in these sets: a gene switched on (Norman 2019), a gene turned down (Replogle 2022; Zhu 2026, followed by
+  a stimulation), a cytokine added (Oesinghaus 2025), rounds of signals given in sequence (Hutchins 2026), a drug at
+  a dose (Zhang 2026). A strong event is one that moves many genes.
 
-## Proposed, not started
+## Proposed for line 2, not started
 
 1. Count first, on pseudobulk-size files: for each candidate, how many (event, gene) pairs can be judged across its
    own replicates, by the rule of the count.
@@ -84,7 +91,8 @@ room for any model to stand out.
    and one donor held out. It is another laboratory, primary cells and another technology than the development sets.
 4. Hutchins 2026 for D, if its data turn out to be public.
 
-Each of these needs the owner's word: nothing is downloaded and nothing is trained before it.
+Each of these needs the owner's word, and so does opening line 2 at all: nothing is downloaded and nothing is
+trained before it.
 
 ## What was read
 
