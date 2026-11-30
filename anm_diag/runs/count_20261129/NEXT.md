@@ -150,6 +150,30 @@ transcripts are expected to be judged. What it would show: a fault the audit poi
 fresh sealed questions answered better. What it would not show: a better forecast of a protein. It needs the
 owner's word, for the change of rule and for opening the closed units.
 
+**Is that repair general, and what has it to do with the multimodal task?** (asked by the owner on 30 November)
+
+*General.* As first written it is a patch for one fault of one model. It is one case of a rule the owner's design
+already has: what the TEG names, the state keeps on its own. The gene of the event, the gene of the readout and the
+gene set of every type in the graph each get a guaranteed position and a block of the state; the rest is averaged
+as before; a single gene is the finest type. Put that way the framework has one rule for each stage at which an
+account can be open: not in the RNA, an edge of the graph; not given to the encoder, a guaranteed position; averaged
+away, the state in blocks; not read, another reading method. The state was put in blocks once before, by gene sets
+declared by hand and with nothing trained (run 40, one example: 0.52 to 0.73, with 0.89 in the input). The rule
+does not reach an event that names no gene (a cytokine, a drug, a donor) unless a type with a gene set is proposed
+for it.
+
+*Multimodal.* The purpose is a protein forecast. Of what changes in the proteins, a knocked-out gene's own protein
+is the largest kind: 29 pairs, 59% of the squared change (run 53, part A). The loop forecasts it today from records
+of the same pair in the graph, so a knockout with no record has no forecast. The knocked-out gene's transcript
+falls to 0.53 of its level on average, and if the protein followed in proportion about half of that kind's change
+(0.47) is in the RNA (run 53, part B). Only a state that keeps the gene lets the model itself forecast that half.
+
+*So the test has two levels.* The RNA level can be sealed on this library: about 27 own transcripts in the 95
+closed units. The protein level cannot: about two such pairs are expected there. It can be asked in retrospect on
+the 29 pairs already read, with the rule frozen on the RNA alone and the protein forecasts committed first; that is
+not confirmatory. A confirmatory answer on proteins needs fresh data that measure them, which is what the search
+below was for.
+
 **Public perturbation data that measure proteins.** Searched: scPerturb 1.4 (54 files), the 56 loaders of `pertpy`,
 a 2026 review of CRISPR screens in immunology ([Shi 2026](https://doi.org/10.1084/jem.20241266)) (not read in
 full), PubMed, bioRxiv and a web search.
