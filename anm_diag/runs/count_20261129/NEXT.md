@@ -107,14 +107,17 @@ and a sealed test gets better. Three reasons, by how sure they are:
    29 November (run 53): the state does not keep a single gene (151 pairs, median 0.01), while it keeps a broad
    change (0.93). No repair has been aimed at it since; the nearest thing is the untrained typed state of
    25 November (IRF1: 0.40 to 0.27, with 0.18 as the floor).
-2. *Established.* Even the right repair could not be judged on this library. The questions in which one gene decides
-   a protein are few: 42 pairs of a knockout and its own protein in the units read, and about two expected in the 95
-   closed units (run 54).
+2. *Established, and corrected on 30 November.* Whether a **protein forecast** gets better cannot be judged on this
+   library: the questions in which one gene decides a protein are few, 42 pairs of a knockout and its own protein in
+   the units read and about two expected in the 95 closed units (run 54). Whether **the state keeps the knocked-out
+   gene** can be judged: about 27 own transcripts are expected in the closed units (15 and 12 in the two conditions,
+   run 54). Run 53 had proposed exactly that test, and this note first left it out.
 3. *A hypothesis, not a cause:* that a model has to be trained under the TEG before it can be corrected. Other
    repairs exist (a state that keeps the named genes; training the encoder). None of them can be judged before
    reason 2 is lifted.
 
-**So what blocks line 1 is data, not the lack of a native model.**
+**So the located fault can be closed on this library, with neither a native model nor new data.** New data are
+needed only for the other question, whether a protein forecast gets better.
 
 **Where a forecast falls short, and what repairs each place** (added 30 November; the owner asked whether the loop
 stayed open because the trainings were aimed at the wrong place, whether training under the TEG was the right idea,
@@ -128,11 +131,24 @@ where the open part of an account lies:
 | held in the state, not read | 8 | another reading method | a readout fitted on control cells, with records of events of the same type, reads it (run 41). Correcting the head was tried once (run 52): the head is in no forecast, no conclusion |
 | lost before the state | 1 (IRF1) | change the state | of IRF1's change of PD-L1 the input holds 0.89 and the mean state 0.52; the state typed by hand, nothing trained, 0.73 (run 40); the averaging trained, 0.66, and 0.64 with the labels shuffled (run 50); the last layer trained does not bring it back, and the same with the labels shuffled (run 38) |
 
-Three things follow. Of the three trainings two were aimed at the third place, which is one account in 34, and one
-at the head. The first place, the largest, no training of the encoder can repair: the information is not in the RNA
-of the cell. And "training under the TEG" is aimed at doing the first place inside the model, that is, at moving
-the graph into the model; nothing shows that this would be better than the graph outside. For the third place the
-lightest repair, the state in blocks with nothing trained, went furthest.
+**Correction, 30 November.** The table above is the measure of 25 November, and run 53 had already corrected it
+([`../reaudit_20261129`](../reaudit_20261129/README.md)): "not in the input" had meant one minus what 512 components
+carry of one cell, and that view is itself nearly blind to a single gene. For a knockout and its own protein about
+half of the change is in the RNA of the group; "lost before the state" was understated wherever a single gene
+matters. So two sentences that first stood here are withdrawn: that the largest part cannot be repaired by any
+training because the information is not in the RNA, and that the located fault is one account in 34. What stands:
+of the three trainings none was aimed at the 151 pairs in which the fault was later measured; the repairs tried rest
+on one example (IRF1), and the lightest of them, the state in blocks with nothing trained, went furthest. Moving the
+graph into the model, which is what training under the TEG would do for the first place, has no bearing on the
+located fault.
+
+**The way to close the loop on the located fault** is run 53's second proposal, not started: (1) a state that keeps
+the genes a question names, that is, a position guaranteed for the gene of the event and the gene of the readout, and
+their outputs kept beside the mean, with no weight of the encoder changed; (2) developed on the 151 pairs already
+read, with the rule and the forecast committed first; (3) the 95 closed units read once, where about 27 own
+transcripts are expected to be judged. What it would show: a fault the audit points at, the state changed, and
+fresh sealed questions answered better. What it would not show: a better forecast of a protein. It needs the
+owner's word, for the change of rule and for opening the closed units.
 
 **Public perturbation data that measure proteins.** Searched: scPerturb 1.4 (54 files), the 56 loaders of `pertpy`,
 a 2026 review of CRISPR screens in immunology ([Shi 2026](https://doi.org/10.1084/jem.20241266)) (not read in
