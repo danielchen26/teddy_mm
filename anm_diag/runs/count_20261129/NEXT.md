@@ -174,6 +174,28 @@ the 29 pairs already read, with the rule frozen on the RNA alone and the protein
 not confirmatory. A confirmatory answer on proteins needs fresh data that measure them, which is what the search
 below was for.
 
+**The crux, and the order of the work** (asked by the owner on 30 November; nothing below is started).
+
+The state is one average, made without looking at the question, while a question always names something: the gene
+that was knocked out, the protein that is read. What only a few genes carry either does not get into the 2,048
+positions or is averaged away. The audit is typed and the state is not, so the audit can point at a part that the
+state does not have. The general repair is to let the TEG decide what the state keeps.
+
+1. **The instrument** (run 53, first proposal; no data, no training). The account gets its inputs by name: the
+   positions given to the encoder, a view that keeps the named genes, the RNA of the group. With them it tells four
+   stages apart: not in the RNA, not given to the encoder, averaged away, not read. The old accounts are made again.
+2. **The rule**, written and committed before any number: for each stage its repair (an edge; a guaranteed
+   position; a block of the state; another reading method), and the graph as the only source of what is named.
+3. **The encoder run again on the owner's machine**, inference only, with the guaranteed positions, keeping the
+   outputs at the named positions.
+4. **Development on the RNA alone**, on the 151 pairs already read; a broad change must not get worse. The rule is
+   frozen, the protein forecasts are committed, and the 29 own-protein pairs already read are judged in retrospect.
+5. **The sealed test on the RNA**: the 95 closed units, read once.
+
+Later, and only if the rule works with nothing trained: the same rule as a training target for the weights; and
+fresh data with proteins for a confirmatory answer on the multimodal task. Steps 1 and 2 need the owner's word for
+a change of rule; step 3 his machine; step 5 his word to open the closed units.
+
 **Public perturbation data that measure proteins.** Searched: scPerturb 1.4 (54 files), the 56 loaders of `pertpy`,
 a 2026 review of CRISPR screens in immunology ([Shi 2026](https://doi.org/10.1084/jem.20241266)) (not read in
 full), PubMed, bioRxiv and a web search.
