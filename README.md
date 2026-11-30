@@ -397,6 +397,13 @@ repairs that were made delivered about two thirds. Disease is untested: every do
   of every other knockout, where the null gives 143. Ten other knockouts move ten or more genes, with programmes
   that make sense (TXNDC17, EIF3K, NONO, HNRNPA1, the mitochondrial ones). The 95 closed units are expected to hold
   about four such events: too few to carry a sealed test of a model's forecasts for knockouts it has not seen.
+- **What a pair names, read in the group (30 November; exploratory, units read before;**
+  [`named_reading_20261130/`](anm_diag/runs/named_reading_20261130/)**):** one law with no constant, *a readout
+  follows what it is made from, above its background*, written into the framework. As declared it raised false
+  alarms where a gene has few counts (285 of 7,097 pairs in which nothing changes); amended once, 5. It forecasts
+  0.48 of the change of a knocked-out gene's own protein with no record, and no more than the class of the edge
+  already does (0.47 against 0.42, not resolved over 13 genes). It is kept as a reading of the instrument and not
+  used for forecasts.
 - **Corrected along the way:** the first sealed run fed the head un-normalized embeddings; after the fix the designs
   were resealed and run once. Loss locations did not change; magnitudes did. A post hoc two-sided reread
   (exploratory) drops the MHC-I head claim and moves HLA-E's step one stage later.

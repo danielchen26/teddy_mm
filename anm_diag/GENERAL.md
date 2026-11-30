@@ -519,6 +519,13 @@ none in the state; the rest happens after transcription. Two general points:
   answers it), events known beforehand to be broad, and everything else. Only the third says whether a forecast for
   an event never seen can be tested, and it has to be counted against a null made of unperturbed units. Here it is
   0.04% of the pairs, from a few events; a sealed set holds a test only if it is expected to hold enough events.
+- *What one cell does not hold, the group may* ([`runs/named_reading_20261130`](runs/named_reading_20261130/)). The
+  four parts of an account are about one cell. A readout that declares what it is made from can also be read in the
+  group of an event's cells, with no record of the event: the ratio of the named thing to its level among control
+  cells, used only where it stands out, and one law with no constant for a readout above its background. Two
+  cautions from its first use. A thing with no count among the few cells of an event has not changed by that alone:
+  the error is that of the two means if the event changed nothing. And a new reading is compared with what the
+  graph already forecasts, here the class of an edge, before it is called a gain.
 
 **What is not done.** The auxiliary fits of the account are linear. One class of edge was tried, in one study; the
 edge across cell types was not tested (the THP-1 screen has no such unit that is not final). The typed state had
