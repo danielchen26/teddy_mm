@@ -164,7 +164,8 @@ for it.
 
 *Multimodal.* The purpose is a protein forecast. Of what changes in the proteins, a knocked-out gene's own protein
 is the largest kind: 29 pairs, 59% of the squared change (run 53, part A). The loop forecasts it today from records
-of the same pair in the graph, so a knockout with no record has no forecast. The knocked-out gene's transcript
+of the same pair in the graph, so a knockout with no record has no forecast (*wrong; corrected under run 55
+below: the framework forecasts it by the class of its edge*). The knocked-out gene's transcript
 falls to 0.53 of its level on average, and if the protein followed in proportion about half of that kind's change
 (0.47) is in the RNA (run 53, part B). Only a state that keeps the gene lets the model itself forecast that half.
 
@@ -211,7 +212,8 @@ stand last. So a named gene cannot be carried through the frozen encoder, and st
   closed units are not worth opening for that.
 - **The test that matters is on proteins, and its answer in retrospect exists** (run 53, part B, exploratory): a
   protein following its own transcript in proportion explains 0.47 of the change of an own protein on the five
-  proteins measured well (15 pairs). What the rule adds is a forecast for a knockout with no record. On this library
+  proteins measured well (15 pairs). What the rule adds is a forecast for a knockout with no record (*wrong; see
+  run 55 below*). On this library
   that can only be asked in retrospect (29 pairs, each gene left out in turn). A confirmatory answer needs fresh
   data that measure proteins, in which knocked-out genes have their own protein in the panel.
 - **Writing the input in the form of the TEG and training** is a different step. It is needed only if the model
@@ -239,6 +241,32 @@ protein can be judged across its own replicates, and how many of its proteins th
 risks before any count: the cells are fixed and opened for the intracellular stain, so their RNA may differ from what
 TEDDY was trained on; they are T cells in culture; and the knocked-out genes were chosen because they move FOXP3.
 The 28 GB are downloaded only on the owner's word.
+
+**What came of it** (run 55, 30 November, on the owner's word to do all three; [`../named_reading_20261130`](../named_reading_20261130/README.md)).
+
+*A correction first.* Twice above it says that a knockout with no record has no forecast of its own protein. That
+was wrong. The framework forecasts an unseen pair that has an edge by the class of that edge: the mean share of the
+other own pairs, times the scale of the pair (`account.Law.new`). The comparison that matters is therefore the rule
+against the class, not the rule against nothing.
+
+1. *The instrument.* Done. The account keeps, beside its first part, what the group holds
+   (`in_the_group`). For a knocked-out gene's own protein, on the 30 pairs that change: a median of 0.07 readable
+   from one cell, 0.52 forecast from the group. Only this kind of the old accounts was made again.
+2. *The rule.* Written into the framework and measured on the 385 units read before. As declared it failed: 285
+   false alarms in the 7,097 pairs in which nothing changes, from genes with few counts. Amended once after the
+   result: 5. On own pairs it forecasts 0.47 of the squared change and the class of the edge 0.42 (42 pairs, 13
+   genes, each gene left out in turn); the state forecasts 0.09. The two are not told apart, and by the outcome
+   written beforehand the rule stays a reading of the instrument and is not used for forecasts.
+3. *The count on the candidate with proteins.* Not made: the file could not be fetched from the author's workspace.
+   It waits for the owner to download it.
+
+*What follows.* The fault located in run 53 is real, and on this library it does not cost a protein forecast: the
+graph already supplies what the state drops, and the other half of an own protein's change does not show in the
+transcript of its gene. Of the two kinds that hold most of the change in the proteins (own 54%, the pathway 34%, by
+the measure of run 55), one is supplied by the graph and the other is carried by the state (0.80). The link that
+corrects the model itself is not closed, and this library leaves it little room. What the model itself is worth
+would show where the graph has no record and the change is broad: an event never seen that moves other proteins.
+That needs fresh data with proteins. Nothing was trained; no closed unit and no reserve donor was opened.
 
 ## What was read
 
