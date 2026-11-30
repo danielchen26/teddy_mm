@@ -272,8 +272,9 @@ That needs fresh data with proteins. Nothing was trained; no closed unit and no 
 forecast; of the other 42 points a better encoder could supply about 5 at most (the pathway pairs), and the closed
 units hold about 2 protein pairs to test a gain on. The link has not closed because the model is not what limits a
 protein forecast here, not for want of a repair or of a model trained under the TEG. The count on the candidate
-loses its purpose and is proposed to be dropped; the two ways on are in the
-[README of run 55](../named_reading_20261130/README.md#where-the-change-that-is-not-forecast-lies). The owner's decision.
+loses its purpose and is proposed to be dropped. The verdict is about this library alone (single-gene knockouts, 20
+surface proteins), not about TEDDY or the multimodal task; what it covers, and the one decision left to the owner,
+are in the [README of run 55](../named_reading_20261130/README.md#where-the-change-that-is-not-forecast-lies).
 
 ## What was read
 

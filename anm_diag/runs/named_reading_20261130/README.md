@@ -127,18 +127,26 @@ about 2 protein pairs on which a gain could be tested (run 54). **The link that 
 because the model is not what limits a protein forecast here.** Neither the repair nor the form in which the model
 was trained is the binding constraint: with a perfect repair there would still be about 5 points to take.
 
-Two consequences, both the owner's decision.
+Two consequences.
 
 - *The count on the candidate with proteins loses its purpose.* It was to confirm the rule on fresh data, and the
   rule did not beat the class. Proposed: do not fetch the file for that.
-- *Two ways on.* One: take the verdict. The loop has closed on the system of the model and the graph (the audit
-  finds a gap, the graph supplies it by rule, data not seen admit it, the final test passes), and the audit's
-  verdict on the encoder is that nothing here is worth repairing; that holds for one study, one model and
-  knockouts. Two: to show an audit, then a corrected model, then a better sealed test, move to where the model is
-  the limit, and count the faults that cost something before any repair. Candidates: donors and disease, where no
-  event is named and the graph cannot stand in (the 73 reserve donors); a model with a planted, known fault, which
-  is the cleanest and speaks for the method, not for TEDDY; Chen 2025, where the author expects the state to
-  carry the broad changes as it does here (a guess).
+- *What the verdict covers* (the owner asked, the same night). It is about this library alone: the melanoma screen,
+  single-gene knockouts, RNA and 20 surface proteins. In it the change that is not forecast is almost never the
+  model's doing, so a corrected encoder could not be seen to forecast better here. It does not say that TEDDY has no
+  fault (the state drops a single gene; part of IRF1 is lost), nor that the model needs no correction, nor anything
+  about other data: THP-1 is not in this split, and the donors, whose data also hold RNA and proteins, are not
+  either. The reason lies in the data. Most proteins that change are a knocked-out gene's own, which the event
+  itself tells and no model has to infer from RNA; others follow genes of protein processing and delivery, after
+  the RNA; what does ask for RNA to protein is the five pathway knockouts, and of those the state carries 0.80;
+  and 120 of 7,700 pairs change at all. Taking the verdict means no longer looking for a repair of the encoder on
+  this library. It does not mean giving up the correction of the model.
+- *The one decision.* Whether to go on and show an audit, then a corrected model, then a better sealed test, in a
+  place where the model is the limit, counting first the faults that cost something. Candidates: donors and
+  disease, where no event is named and the graph cannot stand in (the 73 reserve donors); a model with a planted,
+  known fault, which is the cleanest and speaks for the method, not for TEDDY; Chen 2025, where the author expects
+  the state to carry the broad changes as it does here (a guess). An earlier wording gave this as two ways to
+  choose between; the verdict on this library stands either way.
 
 ## The third thing: the candidate with proteins
 
