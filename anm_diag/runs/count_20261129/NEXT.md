@@ -116,6 +116,24 @@ and a sealed test gets better. Three reasons, by how sure they are:
 
 **So what blocks line 1 is data, not the lack of a native model.**
 
+**Where a forecast falls short, and what repairs each place** (added 30 November; the owner asked whether the loop
+stayed open because the trainings were aimed at the wrong place, whether training under the TEG was the right idea,
+and what other repairs there are). The census of 25 November
+([`../batch2_forecast_20261125`](../batch2_forecast_20261125/README.md), 34 accounts, development data) already says
+where the open part of an account lies:
+
+| open part | accounts, of 34 | what repairs it | where that stands |
+|---|---|---|---|
+| not in the input | 23 | tell the forecast the event. Outside the model: the edges of the graph. Inside: the event written into the input, and training | outside: done, and the final test passes. Inside: never tried; it needs many events with proteins to train on and to judge |
+| held in the state, not read | 8 | another reading method | a readout fitted on control cells, with records of events of the same type, reads it (run 41). Correcting the head was tried once (run 52): the head is in no forecast, no conclusion |
+| lost before the state | 1 (IRF1) | change the state | of IRF1's change of PD-L1 the input holds 0.89 and the mean state 0.52; the state typed by hand, nothing trained, 0.73 (run 40); the averaging trained, 0.66, and 0.64 with the labels shuffled (run 50); the last layer trained does not bring it back, and the same with the labels shuffled (run 38) |
+
+Three things follow. Of the three trainings two were aimed at the third place, which is one account in 34, and one
+at the head. The first place, the largest, no training of the encoder can repair: the information is not in the RNA
+of the cell. And "training under the TEG" is aimed at doing the first place inside the model, that is, at moving
+the graph into the model; nothing shows that this would be better than the graph outside. For the third place the
+lightest repair, the state in blocks with nothing trained, went furthest.
+
 **Public perturbation data that measure proteins.** Searched: scPerturb 1.4 (54 files), the 56 loaders of `pertpy`,
 a 2026 review of CRISPR screens in immunology ([Shi 2026](https://doi.org/10.1084/jem.20241266)) (not read in
 full), PubMed, bioRxiv and a web search.
