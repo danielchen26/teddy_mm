@@ -196,6 +196,29 @@ Later, and only if the rule works with nothing trained: the same rule as a train
 fresh data with proteins for a confirmatory answer on the multimodal task. Steps 1 and 2 need the owner's word for
 a change of rule; step 3 his machine; step 5 his word to open the closed units.
 
+**Does the rule mean writing the input in the form of the TEG?** (asked by the owner on 30 November: the model was
+never trained that way.) No; and the question shows where the plan above was wrong.
+
+The input of TEDDY-G is the order of the 2,048 genes with the highest values; it carries no values, and a gene with
+no count has no token (`teddy_mm/teddy_encoder.py`, `rank_encode_official`). A gene forced into the window can only
+stand last. So a named gene cannot be carried through the frozen encoder, and steps 3 and 5 above are revised:
+
+- **The rule in its clean form.** A forecast reads two things: the state of the model, for a broad change, and the
+  reading of the genes the question names, taken straight from the RNA of the group. The model is not touched and the
+  encoder is not run again. Naming is a matter of capacity: one state of 512 numbers cannot hold what each of twenty
+  thousand genes does. Strictly this is not a repair of TEDDY; it sets beside it what it cannot hold.
+- **A sealed test on the RNA would only check the plumbing.** Told which gene to keep, the reading keeps it. The 95
+  closed units are not worth opening for that.
+- **The test that matters is on proteins, and its answer in retrospect exists** (run 53, part B, exploratory): a
+  protein following its own transcript in proportion explains 0.47 of the change of an own protein on the five
+  proteins measured well (15 pairs). What the rule adds is a forecast for a knockout with no record. On this library
+  that can only be asked in retrospect (29 pairs, each gene left out in turn). A confirmatory answer needs fresh
+  data that measure proteins, in which knocked-out genes have their own protein in the panel.
+- **Writing the input in the form of the TEG and training** is a different step. It is needed only if the model
+  itself is to learn how a named thing moves the other readouts. It is still a hypothesis.
+
+So the order of the work is: the instrument; the rule; the count on a candidate with proteins. Nothing is started.
+
 **Public perturbation data that measure proteins.** Searched: scPerturb 1.4 (54 files), the 56 loaders of `pertpy`,
 a 2026 review of CRISPR screens in immunology ([Shi 2026](https://doi.org/10.1084/jem.20241266)) (not read in
 full), PubMed, bioRxiv and a web search.
