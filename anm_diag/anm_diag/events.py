@@ -20,6 +20,7 @@ admission entry. Nothing here touches cell data: events are built from
 declarations and finished records.
 """
 import json
+import math
 import re
 import statistics
 
@@ -592,6 +593,69 @@ def own_edges(decl, sites, cls="own", partners=None, scale=None):
                 why = "a declared partner of the readout" if _site_in_readout(site, _as_list((partners or {}).get(r.get("id")))) else "a gene of the readout's own measurement"
                 out.append(edge(site, r.get("id"), cls, "declaration", scale=scale, provenance=f"the site is {why} (declaration; rule S3)"))
     return out
+
+
+NAMED_ERRORS = 4.0                                            # the logarithm of a ratio is used where it stands out by this many errors
+
+
+def group_ratio(event_mean, event_var, event_cells, control_mean, control_var, control_cells, under_no_change=True):
+    """The reading of one named thing in a group: the ratio of its mean among the event's cells to its mean among the
+    control cells, and by how many errors the two means differ. A thing with no count among the control cells has no
+    ratio.
+    under_no_change (the default): the error is that of the difference of the two means if the event changed nothing:
+    the variance among the control cells for both groups, and the event's own where it is larger. A thing with no
+    count among the few cells of an event does not stand out by that alone.
+    False: the error of the logarithm of the ratio, from each group's own variance. That is how run 55 first declared
+    the reading. It calls a mean of zero a change of many errors, which raised false alarms on genes with few counts;
+    it is kept only so that the run can be reproduced."""
+    if not (control_mean > 0):
+        return {"ratio": None, "errors": 0.0}
+    r = max(float(event_mean), 0.0) / float(control_mean)
+    if under_no_change:
+        se = math.sqrt(max(event_var, control_var) / event_cells + control_var / control_cells)
+        return {"ratio": r, "errors": (abs(event_mean - control_mean) / se if se > 0 else 0.0)}
+    vc, ve = control_var / control_cells, event_var / event_cells
+    floor = math.sqrt(vc) / control_mean if vc > 0 else 0.0                                # a mean of zero was read at one error of the control mean
+    se = math.sqrt(vc / control_mean ** 2 + (ve / event_mean ** 2 if event_mean > 0 else floor ** 2))
+    lr = math.log(max(r, 1e-12))
+    return {"ratio": r, "errors": (abs(lr) / se if se > 0 else 0.0)}
+
+
+def named(readings, minimum=NAMED_ERRORS):
+    """What a pair of an event and a readout names, read in the group, with no record of the event. readings: one entry
+    for each named thing, {"what": its name, "role": "own" (what the readout's own measurement is made from) or
+    "partner" (a declared partner of the readout that is the event's site), "ratio", "errors"} (`group_ratio`).
+    A reading is used only where the logarithm of its ratio stands out by `minimum` errors. The readout's own reading
+    is taken where it is used; a partner's where it is used and is the smaller ratio, since the measured thing is not
+    made without its partner. Returns the ratio the pair is forecast with and which reading gave it; ratio 1 and
+    `used` None where nothing stands out."""
+    ok = [r for r in readings if r.get("ratio") is not None and r.get("errors", 0.0) >= minimum]
+    own = [r for r in ok if r.get("role") == "own"]
+    part = [r for r in ok if r.get("role") == "partner"]
+    pick = max(own, key=lambda r: abs(math.log(max(r["ratio"], 1e-12)))) if own else None        # the own reading that moves most
+    if part:
+        low = min(part, key=lambda r: r["ratio"])
+        if pick is None or low["ratio"] < pick["ratio"]:
+            pick = low
+    if pick is None:
+        return {"ratio": 1.0, "used": None, "role": None, "errors": 0.0}
+    return {"ratio": float(pick["ratio"]), "used": pick.get("what"), "role": pick.get("role"), "errors": float(pick["errors"])}
+
+
+def follows(level, ratio):
+    """A readout follows what it is made from, above its background. No constant is fitted.
+
+    level: how far the readout stands above its background among control cells, on the logarithm of its counts (the
+    log count of its antibody minus that of the background). The amount above the background is e^level - 1 times the
+    background. If what the readout is made from changes by `ratio`, that amount is taken to change by the same
+    ratio, and the readout changes by
+
+        log(1 + ratio * (e^level - 1)) - level
+
+    which is -level at ratio 0 (the fall to the background), log(ratio) far above the background, and zero for a
+    readout that does not stand above its background."""
+    above = math.expm1(level) if level > 0 else 0.0
+    return math.log1p(max(float(ratio), 0.0) * above) - math.log1p(above)
 
 
 def propose_edges(flags, known=(), cls="flagged", stratum=None):

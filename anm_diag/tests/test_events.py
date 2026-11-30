@@ -203,3 +203,32 @@ def test_no_leakage_on_the_sealed_runs():
     fwd = json.load(open(os.path.join(ROOT, "runs", "forward_typed_events", "forward_record.json")))
     fe = {(e["site"], e["channel"]): e["no_leakage"] for e in ev.forward_events(fwd, "frangieh2021")}
     assert fe[("IFNGR1", "count")]["status"] == "pass" and fe[("HLA-E", "count")]["status"] == "flag"
+
+
+def test_a_readout_follows_what_it_is_made_from_above_its_background():
+    import math
+    assert ev.follows(2.0, 1.0) == 0.0                                   # nothing changes
+    assert abs(ev.follows(2.0, 0.0) + 2.0) < 1e-12                       # all of it gone: the fall to the background
+    assert abs(ev.follows(9.0, 0.5) - math.log(0.5)) < 1e-3              # far above the background: the log of the ratio
+    assert math.log(0.5) < ev.follows(0.7, 0.5) < 0                      # near the background it loses less than the ratio would give
+    assert ev.follows(-0.3, 0.2) == 0.0 and ev.follows(0.0, 0.2) == 0.0   # a readout at its background has nothing to lose
+    assert ev.follows(1.0, 2.0) > 0 and ev.follows(1.0, 2.0) < math.log(2.0)
+
+
+def test_what_a_pair_names_is_read_in_the_group_only_where_it_stands_out():
+    r = ev.group_ratio(5.0, 4.0, 400, 10.0, 4.0, 400)
+    assert abs(r["ratio"] - 0.5) < 1e-12 and r["errors"] > 4
+    assert ev.group_ratio(1.0, 0.0, 50, 0.0, 0.0, 50)["ratio"] is None   # no count among the control cells: no ratio
+    weak = ev.group_ratio(9.9, 4.0, 400, 10.0, 4.0, 400)
+    assert weak["errors"] < 4
+    rare = (0.0, 0.0, 60, 0.02, 0.04, 4000)                              # a gene with few counts, and none among the 60 cells of an event
+    assert ev.group_ratio(*rare)["errors"] < 1                           # does not stand out if the event changed nothing
+    assert ev.group_ratio(*rare, under_no_change=False)["errors"] > 4    # as first declared it did: the false alarms of run 55
+    own = {"what": "g", "role": "own", **r}
+    assert ev.named([own])["ratio"] == r["ratio"] and ev.named([own])["used"] == "g"
+    none = ev.named([{"what": "g", "role": "own", **weak}])
+    assert none == {"ratio": 1.0, "used": None, "role": None, "errors": 0.0}
+    partner = {"what": "p", "role": "partner", "ratio": 0.3, "errors": 9.0}
+    assert ev.named([{"what": "g", "role": "own", **weak}, partner])["used"] == "p"      # the measured thing is not made without its partner
+    assert ev.named([own, partner])["used"] == "p" and ev.named([own, {**partner, "ratio": 0.8}])["used"] == "g"
+    assert ev.named([own, {**partner, "errors": 1.0}])["used"] == "g"                    # a partner that does not stand out is not used

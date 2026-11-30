@@ -102,3 +102,23 @@ def test_the_command_reads_a_spec_and_credits_a_repair_up_to_what_the_stage_carr
     assert rep["credited"]["share"] < 0.25 and rep["beyond_what_the_stage_carries"]["reading"] == "a step"
     assert c1["stages"]["Z"]["shares"]["read"]["share"] > 0.8 and c1["a_repair_that_follows_the_mean"]["beyond_what_the_stage_carries"]["reading"] != "a step"
     assert "V over Z" in c1["gains"] and "_draws" not in c1["stages"]["Z"]
+
+
+def test_a_part_not_readable_from_one_cell_is_asked_of_the_group_first():
+    d = T.planted(0)
+    un = d["unit"]
+    m = np.isin(un, ["control", "x"])
+    kw = dict(inputs=["V"], state="Z", draws=60, seed=0, controls=False)
+    stages = {st: d[st][m] for st in ("V", "Z")}
+    first = cycle.halves(un, 0)[m]
+    plain = AC.account(stages, d["y"][m], un[m], first, "x", **kw)
+    assert "in_the_group" not in plain["chain"]                                           # nothing changes where no named reading is given
+    assert plain["plan"][0]["part"] == "not_in_the_input" and "named" not in plain["plan"][0]["reading"]
+    held = AC.account(stages, d["y"][m], un[m], first, "x", named={"share": 0.6, "used": "the readout's own gene", "ratio": 0.5}, **kw)
+    assert held["chain"]["parts"] == plain["chain"]["parts"]                              # the four parts are about one cell and do not move
+    step = held["plan"][0]
+    assert step["reading"] == "not_in_the_input, named in the group" and step["lever"].startswith("E: the reading of what the pair names")
+    assert step["credited_now"]["forecast_by_the_named_reading"]["share"] == 0.6
+    weak = AC.account(stages, d["y"][m], un[m], first, "x", named={"share": 0.03, "used": "the readout's own gene"}, **kw)
+    unused = AC.account(stages, d["y"][m], un[m], first, "x", named={"share": 0.0, "used": None}, **kw)
+    assert "named" not in weak["plan"][0]["reading"] and "named" not in unused["plan"][0]["reading"]

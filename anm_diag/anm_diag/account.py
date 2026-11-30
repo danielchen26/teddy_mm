@@ -24,7 +24,10 @@ and one number that is NOT evidence that a stage holds a change:
   held, not read         carried(state) - read(state)        the head: a readout with the records of events reads it
   read                   read(state)                         nothing to do
 
-These parts are about single cells: what a head could read from a cell. A readout that is measured in another way than
+These parts are about single cells: what a head could read from a cell. "Not in the input" therefore means "not
+readable from one cell at the views given", and nothing more: the same change can be in the group of the event's cells
+(`in_the_group`: what the reading of the things the pair names forecasts, `events.named`), and a view of the input is
+not what a model is given. A readout that is measured in another way than
 the input (a protein beside RNA) is often not in a cell's input in full, and its mean change can still follow from the
 mean shift of a stage by a law that holds across events. That is the other level, `others` for a few events and `Law`
 for many: what the system can forecast of an event's mean change without its record. A part that is not in the input
@@ -342,13 +345,16 @@ def says(ch):
     return "read: a readout of control cells reads the change, and no other part is as large as a step"
 
 
-def chain(by_stage, inputs, state):
+def chain(by_stage, inputs, state, named=None):
     """The four parts of a change, cell by cell, from the readings of its stages. inputs: the names of the views of the
     model's input; state: the stage the head reads. The input is taken to hold what the view that carries most holds,
     and at least what the state holds (if the state carries more than every view, nothing is lost before it and
     `input` names the state). Every part has the interval of its own resamples. `open`: the parts resolved as more than a step, largest first, each with the place it names.
     `unresolved`: the parts whose interval holds a step. `across_events`: what the rows of the other events forecast of
-    the change through the state; a part that is not in the input cell by cell needs an edge only if they do not."""
+    the change through the state; a part that is not in the input cell by cell needs an edge only if they do not.
+    named: what the reading of the things the pair names forecasts of the change, in the group and with no record,
+    {"share": forecast over change, "used": the thing read, ...} (`events.named`, `events.follows`). The four parts
+    are about one cell; this is the other level, and it is kept beside them as `in_the_group`. None: as before."""
     inp = max([*inputs, state], key=lambda s: by_stage[s]["shares"]["carried"]["share"])     # a view of the input is only a part of it: the input holds at least what the state holds
     ci_, cs, rd = by_stage[inp]["_draws"]["carried"], by_stage[state]["_draws"]["carried"], by_stage[state]["_draws"]["read"]
     d = {"not_in_the_input": 1 - ci_, "lost_before_the_state": ci_ - cs, "held_not_read": cs - rd, "read": rd}
@@ -356,6 +362,8 @@ def chain(by_stage, inputs, state):
     r = by_stage[state]
     out = {"event": r["event"], "change": r["change"], "snr": r["snr"], "input": inp, "state": state, "parts": parts,
            "carried_by": {inp: by_stage[inp]["carried_by"], state: by_stage[state]["carried_by"]}, "across_events": across_events(r), "open": [], "unresolved": []}
+    if named is not None:
+        out["in_the_group"] = dict(named)
     if r["snr"] >= MIN_SNR:
         for key, want in (("open", "a step"), ("unresolved", "unresolved")):
             out[key] = [{"part": k, "share": parts[k]["share"], "ci": parts[k]["ci"], "place": LEVER[k]} for k in sorted(PARTS[:3], key=lambda k: -parts[k]["share"]) if parts[k]["reading"] == want]
@@ -411,7 +419,10 @@ ROUTE = {   # the open part of an account -> (lever of the outer step, what is p
                                        "rows the proposal did not see, forecast without the edge (`events.test_edges`); its size from its class and its scale (`Law`)"),
     "not_in_the_input, undecided": ("E: records", "more recorded events of the type, so that it can be said whether they forecast the change",
                                     "the interval of `others` at the state"),
+    "not_in_the_input, named in the group": ("E: the reading of what the pair names", "the readout follows what it is made from, read in the group of the event's cells with no record of the event (`events.named`, `events.follows`)",
+                                             "pairs with no record: the forecast against no change and against the size by the class of the edge"),
 }
+NAMED = STEP                                                 # the named reading is asked first where it forecasts at least a step of the change
 
 
 def plan(acc, state=None):
@@ -438,22 +449,27 @@ def plan(acc, state=None):
                 now = {"candidate_states": g} if g else None
             elif part == "not_in_the_input":
                 a = (ch.get("across_events") or {}).get("reading")
-                key = "not_in_the_input, " + ("forecast" if a == "the other events forecast it" else "not forecast" if a == "the other events do not forecast it" else "undecided")
-                now = {"forecast_by_the_other_events": ch["across_events"]} if ch.get("across_events") else None
+                g = ch.get("in_the_group")
+                if g and g.get("used") is not None and g.get("share", 0.0) >= NAMED:     # the group holds it: asked first, since it needs no record
+                    key, now = "not_in_the_input, named in the group", {"forecast_by_the_named_reading": g}
+                else:
+                    key = "not_in_the_input, " + ("forecast" if a == "the other events forecast it" else "not forecast" if a == "the other events do not forecast it" else "undecided")
+                    now = {"forecast_by_the_other_events": ch["across_events"]} if ch.get("across_events") else None
             lever, proposal, judged = ROUTE[key]
             out.append({"part": part, "resolved": group == "open", "share": it["share"], "ci": it["ci"], "reading": key, "lever": lever, "proposal": proposal, "judged_by": judged, "credited_now": now})
     return out
 
 
-def account(stages, y, unit, first, event, others=(), inputs=(), state=None, o=None, pairs=(), control="control", draws=DRAWS, seed=0, controls=True, cluster=None):
+def account(stages, y, unit, first, event, others=(), inputs=(), state=None, o=None, pairs=(), control="control", draws=DRAWS, seed=0, controls=True, cluster=None, named=None):
     """The account of one event's change of one readout: the readings at every stage, the chain, the gains of the named
     pairs of stages (b over a), what a repair that follows the mean is credited with at the state, and the two controls
     of the measure at the state. stages: {name: array, or the two arrays of a stage chosen on the fitted half}.
     control=None and cluster: an event with no control cells, and arms made of units (see `reading`).
+    named: what the reading of the things the pair names forecasts in the group (see `chain`).
     The resamples are left out of what is returned."""
     state = state or list(stages)[-1]
     R = {n: reading(xs, y, unit, first, event, others=others, control=control, o=o if n == state else None, draws=draws, seed=seed, cluster=cluster) for n, xs in stages.items()}
-    out = {"stages": {n: {k: v for k, v in r.items() if k != "_draws"} for n, r in R.items()}, "chain": chain(R, [i for i in inputs if i in R], state),
+    out = {"stages": {n: {k: v for k, v in r.items() if k != "_draws"} for n, r in R.items()}, "chain": chain(R, [i for i in inputs if i in R], state, named=named),
            "gains": {f"{b} over {a}": {k: gain(R[a], R[b], k) for k in ("carried", "read", "others", "found_again") if k in R[a]["_draws"] and k in R[b]["_draws"]}
                      for a, b in pairs if a in R and b in R},
            "a_repair_that_follows_the_mean": credit(R[state])}

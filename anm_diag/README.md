@@ -256,6 +256,11 @@ A count made before anything else is drawn ([`runs/count_20261129`](runs/count_2
 can test: beyond the knocked-out gene's own transcript and the five pathway knockouts, about 460 of 1.12 million
 (knockout, gene) pairs stand above the null, from about ten knockouts; the 95 closed units are expected to hold
 about four such events.
+The account also keeps what the group of an event's cells holds beside what one cell does
+([`runs/named_reading_20261130`](runs/named_reading_20261130/)): `events.named` reads the things a pair names (the
+genes a readout is made from, a declared partner) in the group, and `events.follows` forecasts the readout from
+them with no record and no constant. On the melanoma library that reading forecasts about half of the change of a
+knocked-out gene's own protein, and no more than the class of its edge; it is a reading, not a forecast rule.
 
 ```
 python -m anm_diag scope SPEC.yaml --out DIR

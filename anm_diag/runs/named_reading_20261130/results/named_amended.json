@@ -1,0 +1,5913 @@
+{
+ "rule": {
+  "reading": "amended",
+  "used_at_errors": 4.0,
+  "units_of_at_least_cells": 50,
+  "changed_at_errors": 4.0,
+  "quiet_under_errors": 2.0,
+  "law": "log(1 + ratio * (e^level - 1)) - level; nothing fitted"
+ },
+ "conditions": {
+  "IFNγ": {
+   "cells": 25881,
+   "control_cells": 4000,
+   "units": 95,
+   "named_genes_with_counts": [
+    "B2M",
+    "CD274",
+    "CD44",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD9",
+    "CXCR4",
+    "HLA-A",
+    "HLA-B",
+    "HLA-C",
+    "HLA-E",
+    "IFNGR1",
+    "ITGA6",
+    "ITGB1",
+    "ITGB3",
+    "KDR",
+    "KIT",
+    "PDGFRA",
+    "PDGFRB",
+    "SIRPA",
+    "TEK"
+   ]
+  },
+  "Control": {
+   "cells": 24347,
+   "control_cells": 3978,
+   "units": 141,
+   "named_genes_with_counts": [
+    "B2M",
+    "CD274",
+    "CD44",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD9",
+    "CXCR4",
+    "HLA-A",
+    "HLA-B",
+    "HLA-C",
+    "HLA-E",
+    "IFNGR1",
+    "ITGA6",
+    "ITGB1",
+    "ITGB3",
+    "KDR",
+    "KIT",
+    "PDGFRA",
+    "PDGFRB",
+    "SIRPA",
+    "TEK"
+   ]
+  },
+  "Co-culture": {
+   "cells": 37871,
+   "control_cells": 5897,
+   "units": 149,
+   "named_genes_with_counts": [
+    "B2M",
+    "CD274",
+    "CD44",
+    "CD47",
+    "CD58",
+    "CD59",
+    "CD9",
+    "CXCR4",
+    "HLA-A",
+    "HLA-B",
+    "HLA-C",
+    "HLA-E",
+    "IFNGR1",
+    "ITGA6",
+    "ITGB1",
+    "ITGB3",
+    "KDR",
+    "KIT",
+    "PDGFRA",
+    "PDGFRB",
+    "SIRPA",
+    "TEK"
+   ]
+  }
+ },
+ "pairs": 7700,
+ "changed": {
+  "own": {
+   "pairs": 30,
+   "events": 28,
+   "the_named_reading_is_used": 23,
+   "share_of_the_squared_change": {
+    "named": 0.4769250413578079,
+    "state": 0.08959961842082342,
+    "named_where_used_else_state": 0.5139406362588452
+   },
+   "its_part_of_the_squared_change_of_all": 0.5362509403812976
+  },
+  "pathway": {
+   "pairs": 58,
+   "events": 10,
+   "the_named_reading_is_used": 26,
+   "share_of_the_squared_change": {
+    "named": 0.44928734578595375,
+    "state": 0.7987164381749022,
+    "named_where_used_else_state": 0.8524630498923353
+   },
+   "its_part_of_the_squared_change_of_all": 0.3405686387776008
+  },
+  "beside an own or pathway pair": {
+   "pairs": 10,
+   "events": 4,
+   "the_named_reading_is_used": 0,
+   "share_of_the_squared_change": {
+    "named": 0.0,
+    "state": 0.1551361994235042,
+    "named_where_used_else_state": 0.1551361994235042
+   },
+   "its_part_of_the_squared_change_of_all": 0.011387215379620228
+  },
+  "other": {
+   "pairs": 22,
+   "events": 16,
+   "the_named_reading_is_used": 2,
+   "share_of_the_squared_change": {
+    "named": 0.04724915387157458,
+    "state": 0.06510111515128214,
+    "named_where_used_else_state": 0.10780794797078053
+   },
+   "its_part_of_the_squared_change_of_all": 0.1117932054614813
+  },
+  "all": {
+   "pairs": 120,
+   "events": 52,
+   "the_named_reading_is_used": 51,
+   "share_of_the_squared_change": {
+    "named": 0.4140468160604833,
+    "state": 0.3291100814123823,
+    "named_where_used_else_state": 0.5797420953978921
+   },
+   "its_part_of_the_squared_change_of_all": 1.0
+  }
+ },
+ "where_nothing_changes": {
+  "pairs": 7700,
+  "the_named_reading_is_used": 68,
+  "used_by_kind": {
+   "own": 26,
+   "pathway": 33,
+   "beside an own or pathway pair": 1,
+   "other": 8
+  },
+  "pairs_under_two_errors": 7097,
+  "of_those_the_named_reading_is_used": 7,
+  "of_those_it_forecasts_more_than_four_errors": 5,
+  "used_pairs_same_sign_as_measured": 62.0,
+  "used_pairs_with_a_forecast": 66,
+  "squared_error_over_all_pairs": {
+   "no_change": 74.9442980697516,
+   "named": 54.586074265663996,
+   "state": 52.35988024072332,
+   "named_where_used_else_state": 40.56481797538641
+  }
+ },
+ "own_pairs_against_the_class": {
+  "own_pairs": 42,
+  "judged": 42,
+  "genes": 13,
+  "above_the_background": 32,
+  "the_named_reading_is_used": 26,
+  "changed_by_four_errors": 30,
+  "share_of_the_squared_change": {
+   "class": 0.42058215307987257,
+   "named": 0.47363480490044296,
+   "state": 0.08869450415627966
+  },
+  "squared_error_class_minus_named": {
+   "value": 1.4806272862871193,
+   "ci": [
+    -11.875440998502906,
+    14.65700477327388
+   ],
+   "resampled": "genes",
+   "as_a_share_of_the_squared_change": 0.0530526518205704
+  },
+  "by_gene": {
+   "CD44": 3.3967713879316865,
+   "HLA-A": 2.817915060645794,
+   "HLA-C": 1.881528155889289,
+   "HLA-B": 1.4014406240037178,
+   "CXCR4": 0.1679613660630959,
+   "IFNGR1": 0.06486472878145547,
+   "HLA-E": 0.007268795711861393,
+   "KDR": -0.009564956390864524,
+   "CD59": -0.2952260662480941,
+   "B2M": -0.7517859281703619,
+   "CD47": -1.4532227814832168,
+   "CD58": -1.637788894468966,
+   "CD274": -4.109534205978277
+  }
+ },
+ "own_pairs": [
+  {
+   "condition": "Co-culture",
+   "event": "B2M",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 280,
+   "y": -1.8671240699332672,
+   "se": 0.0658782530832331,
+   "errors": 28.342039786244353,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.3976337642881558,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 31.066759558101204
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.0690691429063797,
+     "errors": 2.368372717454135
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.3976337642881558,
+     "errors": 31.066759558101204
+    }
+   ],
+   "f_named": -0.8847894066891726,
+   "f_state": -0.17240582854584968,
+   "f_both": -0.8847894066891726,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5071334132571104,
+   "f_class": -1.1634819311012667,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.3108773406770079,
+    "forecast_by_the_named_reading_in_the_group": 0.473878207097826,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD274",
+   "readout": "PDL1",
+   "kind": "own",
+   "cells": 228,
+   "y": -1.6912321818654517,
+   "se": 0.05227910949950906,
+   "errors": 32.350057184530534,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.5159753807503501,
+     "errors": 1.7104021980550328
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.13622925492308216,
+   "f_both": -0.13622925492308216,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.6845156422405161,
+   "f_class": -0.755979351632313,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.06555300000035202,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD47",
+   "readout": "CD47",
+   "kind": "own",
+   "cells": 201,
+   "y": -1.624625287916856,
+   "se": 0.06649116810185927,
+   "errors": 24.433700509337676,
+   "level": 3.2024048933825977,
+   "scale": 6.643680157318093,
+   "named": {
+    "ratio": 0.6466594566053379,
+    "used": "CD47",
+    "role": "own",
+    "errors": 5.376174759389156
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.6466594566053379,
+     "errors": 5.376174759389156
+    }
+   ],
+   "f_named": -0.4139593825382666,
+   "f_state": -0.05680411670170023,
+   "f_both": -0.4139593825382666,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5073141410925138,
+   "f_class": -1.0475823626401433,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.026417988274697213,
+    "forecast_by_the_named_reading_in_the_group": 0.2548029909524909,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD274",
+   "readout": "PDL1",
+   "kind": "own",
+   "cells": 287,
+   "y": -1.5518574735189719,
+   "se": 0.048146660487315966,
+   "errors": 32.23188187533385,
+   "level": 2.5173256294205784,
+   "scale": 3.229774860729628,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.5584129156437931,
+     "errors": 3.6204892131549697
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.10781205624846972,
+   "f_both": -0.10781205624846972,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.6164706923021986,
+   "f_class": -0.7702460394509368,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.07124150523597983,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "B2M",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 277,
+   "y": -1.5240438477431661,
+   "se": 0.06089870252771323,
+   "errors": 25.025883713197633,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.4843325798648348,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 23.578539444049905
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.0469586431665554,
+     "errors": 1.6537804577805444
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.4843325798648348,
+     "errors": 23.578539444049905
+    }
+   ],
+   "f_named": -0.6506662569388113,
+   "f_state": -0.011306613070401202,
+   "f_both": -0.6506662569388113,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5806513276486845,
+   "f_class": -0.8294509898968219,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.20537888700151308,
+    "forecast_by_the_named_reading_in_the_group": 0.42693407929327665,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD47",
+   "readout": "CD47",
+   "kind": "own",
+   "cells": 253,
+   "y": -1.2666704098074864,
+   "se": 0.04523380587426575,
+   "errors": 28.00273789316755,
+   "level": 3.2255207340791823,
+   "scale": 7.152846519065657,
+   "named": {
+    "ratio": 0.48552795046355035,
+    "used": "CD47",
+    "role": "own",
+    "errors": 9.58469548380246
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.48552795046355035,
+     "errors": 9.58469548380246
+    }
+   ],
+   "f_named": -0.6812768308236339,
+   "f_state": -0.03694808074550785,
+   "f_both": -0.6812768308236339,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.39270260966686793,
+   "f_class": -1.0551441007143576,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.048079510171305295,
+    "forecast_by_the_named_reading_in_the_group": 0.537848540195375,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "B2M",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 150,
+   "y": -1.257472129237598,
+   "se": 0.07973516605894508,
+   "errors": 15.770609022222368,
+   "level": 2.433912408522711,
+   "scale": 4.286022142438235,
+   "named": {
+    "ratio": 0.41964360638558457,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 15.729925323562949
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.024658847385649,
+     "errors": 0.609765227181604
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.41964360638558457,
+     "errors": 15.729925323562949
+    }
+   ],
+   "f_named": -0.7538810235332742,
+   "f_state": -0.19302930194924983,
+   "f_both": -0.7538810235332742,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5166464186773402,
+   "f_class": -0.7691545896175067,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.23754080123941068,
+    "forecast_by_the_named_reading_in_the_group": 0.5995210597552967,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "CD47",
+   "readout": "CD47",
+   "kind": "own",
+   "cells": 148,
+   "y": -1.1572470964569466,
+   "se": 0.07031402476712102,
+   "errors": 16.45826846478681,
+   "level": 3.0271868375062105,
+   "scale": 6.051368567086029,
+   "named": {
+    "ratio": 0.3626152862833066,
+    "used": "CD47",
+    "role": "own",
+    "errors": 6.351663534781367
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.3626152862833066,
+     "errors": 6.351663534781367
+    }
+   ],
+   "f_named": -0.9326800800250163,
+   "f_state": -0.00043376653919407343,
+   "f_both": -0.9326800800250163,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.3822846618249318,
+   "f_class": -0.9902643934690699,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.023682019335187432,
+    "forecast_by_the_named_reading_in_the_group": 0.8059472198120267,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "CD58",
+   "readout": "CD58",
+   "kind": "own",
+   "cells": 141,
+   "y": -1.1571649519647471,
+   "se": 0.05434205129351783,
+   "errors": 21.294097746044766,
+   "level": 1.542666272445202,
+   "scale": 2.895120024601496,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 0.5293766948136887,
+     "errors": 3.3852763537821966
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.008950956273251353,
+   "f_both": -0.008950956273251353,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.7501071181977574,
+   "f_class": -0.45055528546874457,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.021032468865328835,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1891891891891892,
+     "control cells": 0.3739669421487603
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD58",
+   "readout": "CD58",
+   "kind": "own",
+   "cells": 215,
+   "y": -1.1241693630334597,
+   "se": 0.050584194786500745,
+   "errors": 22.223727545297677,
+   "level": 1.5050451782420278,
+   "scale": 2.962463566231331,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 0.5081161341555092,
+     "errors": 2.972214117840715
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.02730652388247104,
+   "f_both": -0.02730652388247104,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.7469339653621221,
+   "f_class": -0.43956756690568133,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.005349522886071489,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1891891891891892,
+     "control cells": 0.3739669421487603
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD44",
+   "readout": "CD44",
+   "kind": "own",
+   "cells": 289,
+   "y": -1.0728196581653435,
+   "se": 0.09993436215663876,
+   "errors": 10.735242963614342,
+   "level": 6.020441143931586,
+   "scale": 12.708369187187671,
+   "named": {
+    "ratio": 0.7175812317411661,
+    "used": "CD44",
+    "role": "own",
+    "errors": 7.212418353982161
+   },
+   "readings": [
+    {
+     "what": "CD44",
+     "role": "own",
+     "ratio": 0.7175812317411661,
+     "errors": 7.212418353982161
+    }
+   ],
+   "f_named": -0.33091375488909147,
+   "f_state": 0.01708787499932514,
+   "f_both": -0.33091375488909147,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.17819618737519125,
+   "f_class": -2.146374831938535,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.07281835234756617,
+    "forecast_by_the_named_reading_in_the_group": 0.30845235950932853,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD58",
+   "readout": "CD58",
+   "kind": "own",
+   "cells": 280,
+   "y": -0.9594187032413404,
+   "se": 0.030454825144915744,
+   "errors": 31.50301138410935,
+   "level": 1.1962415345527366,
+   "scale": 2.1394209037771073,
+   "named": {
+    "ratio": 0.5798120149632364,
+    "used": "CD58",
+    "role": "own",
+    "errors": 4.531673853091423
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 0.5798120149632364,
+     "errors": 4.531673853091423
+    }
+   ],
+   "f_named": -0.34694137836360983,
+   "f_state": 0.0013819732031160373,
+   "f_both": -0.34694137836360983,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.8020275801575958,
+   "f_class": -0.34937753921052456,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.020769125846102576,
+    "forecast_by_the_named_reading_in_the_group": 0.3616162340712022,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1891891891891892,
+     "control cells": 0.3739669421487603
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "CD119",
+   "kind": "own",
+   "cells": 321,
+   "y": -0.9406271035430287,
+   "se": 0.03448964356378998,
+   "errors": 27.27274063599124,
+   "level": 1.3269728320785472,
+   "scale": 2.185296684604199,
+   "named": {
+    "ratio": 0.33796357197270266,
+    "used": "IFNGR1",
+    "role": "own",
+    "errors": 9.347699254120378
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 0.33796357197270266,
+     "errors": 9.347699254120378
+    }
+   ],
+   "f_named": -0.6663339028969442,
+   "f_state": -0.07936101182526777,
+   "f_both": -0.6663339028969442,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.7088518173123761,
+   "f_class": -0.43267652384577376,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.10339169639574297,
+    "forecast_by_the_named_reading_in_the_group": 0.7083932627361964,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1875,
+     "control cells": 0.33155555555555555
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "CD44",
+   "readout": "CD44",
+   "kind": "own",
+   "cells": 180,
+   "y": -0.8798654206722691,
+   "se": 0.11558011052091925,
+   "errors": 7.612602347468938,
+   "level": 5.849908766958089,
+   "scale": 10.136957291451345,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD44",
+     "role": "own",
+     "ratio": 0.8668023692398696,
+     "errors": 2.815350836672187
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.022768067356126895,
+   "f_both": -0.022768067356126895,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.15040669106533655,
+   "f_class": -2.0855775592444052,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.04782489882975316,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "CD59",
+   "readout": "CD59",
+   "kind": "own",
+   "cells": 175,
+   "y": -0.6686178229674178,
+   "se": 0.05716291077409245,
+   "errors": 11.696707076548153,
+   "level": 1.9400511598724886,
+   "scale": 4.069205286179935,
+   "named": {
+    "ratio": 0.6669313722984838,
+    "used": "CD59",
+    "role": "own",
+    "errors": 5.229935515299869
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 0.6669313722984838,
+     "errors": 5.229935515299869
+    }
+   ],
+   "f_named": -0.3357634064590991,
+   "f_state": -0.03178444895823605,
+   "f_both": -0.3357634064590991,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.34463927384851195,
+   "f_class": -0.6443815744410283,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.07787210764986996,
+    "forecast_by_the_named_reading_in_the_group": 0.502175375716033,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.6967213114754098,
+     "control cells": 0.7133585722011898
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "CD274",
+   "readout": "PDL1",
+   "kind": "own",
+   "cells": 148,
+   "y": -0.6536611647342988,
+   "se": 0.05014478612065578,
+   "errors": 13.035476174162818,
+   "level": 1.0994376822624332,
+   "scale": 1.266799972825432,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.8396687889405275,
+     "errors": 0.5653976280432027
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.09910336257756988,
+   "f_both": -0.09910336257756988,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5945413508014286,
+   "f_class": -0.3364036461904518,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.09854656796045924,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD59",
+   "readout": "CD59",
+   "kind": "own",
+   "cells": 289,
+   "y": -0.649217118316997,
+   "se": 0.04880974361211184,
+   "errors": 13.300973745657982,
+   "level": 1.8971586552038788,
+   "scale": 3.945311515286326,
+   "named": {
+    "ratio": 0.6457710982841742,
+    "used": "CD59",
+    "role": "own",
+    "errors": 6.029431628035268
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 0.6457710982841742,
+     "errors": 6.029431628035268
+    }
+   ],
+   "f_named": -0.3582427739712708,
+   "f_state": 0.018679040192017504,
+   "f_both": -0.3582427739712708,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.3422049687495581,
+   "f_class": -0.6301349709174932,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.044869262703171264,
+    "forecast_by_the_named_reading_in_the_group": 0.5518073443595637,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.6967213114754098,
+     "control cells": 0.7133585722011898
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD59",
+   "readout": "CD59",
+   "kind": "own",
+   "cells": 251,
+   "y": -0.6054631085037517,
+   "se": 0.044429261653564554,
+   "errors": 13.627575295417396,
+   "level": 1.3461052666624986,
+   "scale": 2.42041016863258,
+   "named": {
+    "ratio": 0.7001547899084093,
+    "used": "CD59",
+    "role": "own",
+    "errors": 4.808113959213054
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 0.7001547899084093,
+     "errors": 4.808113959213054
+    }
+   ],
+   "f_named": -0.25078447119002756,
+   "f_state": -0.02224994899501243,
+   "f_both": -0.25078447119002756,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.4497888266977237,
+   "f_class": -0.44710441097458076,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.047040250349536517,
+    "forecast_by_the_named_reading_in_the_group": 0.4142027279081919,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.6967213114754098,
+     "control cells": 0.7133585722011898
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD44",
+   "readout": "CD44",
+   "kind": "own",
+   "cells": 263,
+   "y": -0.5963826314842917,
+   "se": 0.08367110427284868,
+   "errors": 7.127701213784723,
+   "level": 5.883663753755391,
+   "scale": 11.62228109247415,
+   "named": {
+    "ratio": 0.7986723685229415,
+    "used": "CD44",
+    "role": "own",
+    "errors": 4.649808703032288
+   },
+   "readings": [
+    {
+     "what": "CD44",
+     "role": "own",
+     "ratio": 0.7986723685229415,
+     "errors": 4.649808703032288
+    }
+   ],
+   "f_named": -0.22410278833566366,
+   "f_state": 0.0010619412020945697,
+   "f_both": -0.22410278833566366,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.10136245993045338,
+   "f_class": -2.0976117029860437,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.0585357833180733,
+    "forecast_by_the_named_reading_in_the_group": 0.3757701457165363,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "IFNGR1",
+   "readout": "CD119",
+   "kind": "own",
+   "cells": 152,
+   "y": -0.5707865242854517,
+   "se": 0.0625380068962016,
+   "errors": 9.127034144737348,
+   "level": 1.6087095817020036,
+   "scale": 2.787521654090645,
+   "named": {
+    "ratio": 0.3651430441063548,
+    "used": "IFNGR1",
+    "role": "own",
+    "errors": 4.80615897050443
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 0.3651430441063548,
+     "errors": 4.80615897050443
+    }
+   ],
+   "f_named": -0.7088560286978309,
+   "f_state": 0.019836553162291687,
+   "f_both": -0.7088560286978309,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.3548101725617644,
+   "f_class": -0.524540407204818,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.0705241882959754,
+    "forecast_by_the_named_reading_in_the_group": 1.2418934199352791,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1875,
+     "control cells": 0.33155555555555555
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-B",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 159,
+   "y": -0.39887016092208016,
+   "se": 0.060064608252799565,
+   "errors": 6.640685297460325,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.7163965912345847,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 8.367533363467906
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.7163965912345847,
+     "errors": 8.367533363467906
+    }
+   ],
+   "f_named": -0.30523981357137275,
+   "f_state": -0.03642204144136041,
+   "f_both": -0.30523981357137275,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.15196707682775318,
+   "f_class": -0.938565751558408,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.27043477886048606,
+    "forecast_by_the_named_reading_in_the_group": 0.7652610886353111,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-B",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 144,
+   "y": -0.39637452351136826,
+   "se": 0.05133934208627175,
+   "errors": 7.720677893481608,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.674386789991642,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 9.739299459412688
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.674386789991642,
+     "errors": 9.739299459412688
+    }
+   ],
+   "f_named": -0.381867344235034,
+   "f_state": 0.06874954287026132,
+   "f_both": -0.381867344235034,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.10766010051151308,
+   "f_class": -1.3165386579676353,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.38495664842932487,
+    "forecast_by_the_named_reading_in_the_group": 0.9634003236438625,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-C",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 158,
+   "y": -0.3578725271477676,
+   "se": 0.0653258167411098,
+   "errors": 5.478270996075539,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.6932333843403301,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 9.600159319369228
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.6932333843403301,
+     "errors": 9.600159319369228
+    }
+   ],
+   "f_named": -0.3553078203034685,
+   "f_state": -0.04190606521576154,
+   "f_both": -0.3553078203034685,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.09720249399917054,
+   "f_class": -1.3337939419582694,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.5252981179797054,
+    "forecast_by_the_named_reading_in_the_group": 0.9928334626165922,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.3835616438356164,
+     "control cells": 0.8724650743578188
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-B",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 112,
+   "y": -0.3388357836864704,
+   "se": 0.07347336165664317,
+   "errors": 4.611682057912675,
+   "level": 2.433912408522711,
+   "scale": 4.286022142438235,
+   "named": {
+    "ratio": 0.7673359918612299,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 4.994484380175502
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.7673359918612299,
+     "errors": 4.994484380175502
+    }
+   ],
+   "f_named": -0.23858844590937078,
+   "f_state": 0.028289999241532846,
+   "f_both": -0.23858844590937078,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.1392144526236794,
+   "f_class": -0.8703373246425976,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.05794962246842461,
+    "forecast_by_the_named_reading_in_the_group": 0.7041418214852423,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR1",
+   "readout": "CD119",
+   "kind": "own",
+   "cells": 198,
+   "y": -0.3339528429007741,
+   "se": 0.053711059606591345,
+   "errors": 6.217580612760652,
+   "level": 1.339009366966784,
+   "scale": 2.1825433504984924,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 0.48218862288382236,
+     "errors": 3.8033176377501268
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.0369561531753099,
+   "f_both": -0.0369561531753099,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.24940291766387493,
+   "f_class": -0.4366011905372787,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.08111565858692749,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1875,
+     "control cells": 0.33155555555555555
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-C",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 178,
+   "y": -0.2965208445436667,
+   "se": 0.05267520726679084,
+   "errors": 5.629229763479424,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.6505702821331089,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 11.06987562696821
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.6505702821331089,
+     "errors": 11.06987562696821
+    }
+   ],
+   "f_named": -0.39172476255229816,
+   "f_state": 0.025963662750802925,
+   "f_both": -0.39172476255229816,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.1129726171033397,
+   "f_class": -0.9508671135343824,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.5035256365754985,
+    "forecast_by_the_named_reading_in_the_group": 1.3210699003476345,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.3835616438356164,
+     "control cells": 0.8724650743578188
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-E",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 192,
+   "y": -0.1997229062048364,
+   "se": 0.022010505862129128,
+   "errors": 9.073980737011409,
+   "level": 0.19055443468469066,
+   "scale": 0.4524912658898839,
+   "named": {
+    "ratio": 0.3302653232362569,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 12.196308219884765
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.3302653232362569,
+     "errors": 12.196308219884765
+    }
+   ],
+   "f_named": -0.12352273619711866,
+   "f_state": -0.001487243331414206,
+   "f_both": -0.12352273619711866,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -1.0481147108190725,
+   "f_class": -0.07856519357711897,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.10270700647558906,
+    "forecast_by_the_named_reading_in_the_group": 0.6184705527488839,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-A",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 171,
+   "y": -0.189215637853287,
+   "se": 0.06224980079321394,
+   "errors": 3.039618367323579,
+   "level": 2.433912408522711,
+   "scale": 4.286022142438235,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.8525012170985372,
+     "errors": 3.8844440545386765
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.03902341859729894,
+   "f_both": 0.03902341859729894,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.07774135058875575,
+   "f_class": -0.8913782654181311,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.9584905660377359,
+     "control cells": 0.8449053201082056
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "B2M",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 277,
+   "y": -0.18001376072833794,
+   "se": 0.03854281018365954,
+   "errors": 4.670488733710856,
+   "level": 0.37255211821943524,
+   "scale": 0.6347923538250813,
+   "named": {
+    "ratio": 0.4843325798648348,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 23.578539444049905
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.9841164237711352,
+     "errors": 0.44224147387324314
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.4843325798648348,
+     "errors": 23.578539444049905
+    }
+   ],
+   "f_named": -0.1748131449362644,
+   "f_state": -0.00320941007678167,
+   "f_both": -0.1748131449362644,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -0.48319081257325946,
+   "f_class": -0.0940588302347741,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": 0.9711098986486822,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-E",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 203,
+   "y": -0.17333418741627724,
+   "se": 0.04132429172375792,
+   "errors": 4.194486588541455,
+   "level": 0.37255211821943524,
+   "scale": 0.6347923538250813,
+   "named": {
+    "ratio": 0.3460000102990101,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 16.017217533404015
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.3460000102990101,
+     "errors": 16.017217533404015
+    }
+   ],
+   "f_named": -0.22741662939396892,
+   "f_state": -0.008808100058764467,
+   "f_both": -0.22741662939396892,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -0.4652615807009919,
+   "f_class": -0.07856519357711897,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": 1.3120125509216942,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-A",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 280,
+   "y": -0.1706961828161564,
+   "se": 0.045613102348607215,
+   "errors": 3.7422620700424374,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.9266892322711603,
+     "errors": 2.866493222356332
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.008753032356891248,
+   "f_both": 0.008753032356891248,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.06503419525857813,
+   "f_class": -0.961256156569585,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.20458637758780107,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.9584905660377359,
+     "control cells": 0.8449053201082056
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "B2M",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 280,
+   "y": -0.1502241451675605,
+   "se": 0.01926957759999221,
+   "errors": 7.795923101481021,
+   "level": 0.19055443468469066,
+   "scale": 0.4524912658898839,
+   "named": {
+    "ratio": 0.3976337642881558,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 31.066759558101204
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 1.1468488771147347,
+     "errors": 2.8611146616880814
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.3976337642881558,
+     "errors": 31.066759558101204
+    }
+   ],
+   "f_named": -0.1103843142342386,
+   "f_state": -0.010049850438140148,
+   "f_both": -0.1103843142342386,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -0.788352920865555,
+   "f_class": -0.0940588302347741,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.41704950870112,
+    "forecast_by_the_named_reading_in_the_group": 0.7347974196232941,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-C",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 107,
+   "y": -0.12839122977581896,
+   "se": 0.06845888205707974,
+   "errors": 1.875450283701226,
+   "level": 2.433912408522711,
+   "scale": 4.286022142438235,
+   "named": {
+    "ratio": 0.6623300175768126,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 7.089284576728282
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.6623300175768126,
+     "errors": 7.089284576728282
+    }
+   ],
+   "f_named": -0.3682541032696376,
+   "f_state": -0.01632782223275256,
+   "f_both": -0.3682541032696376,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.05275096561660877,
+   "f_class": -0.8817444471098863,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.3835616438356164,
+     "control cells": 0.8724650743578188
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-E",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 123,
+   "y": -0.08803307408236859,
+   "se": 0.04043758987884135,
+   "errors": 2.1770109036204257,
+   "level": -0.10941662895973152,
+   "scale": -0.23923915746166818,
+   "named": {
+    "ratio": 0.48712557726322026,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 4.149065601424077
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.48712557726322026,
+     "errors": 4.149065601424077
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.00010822770559579229,
+   "f_both": 0.0,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": null,
+   "f_class": -0.07856519357711897,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "KDR",
+   "readout": "CD309",
+   "kind": "own",
+   "cells": 152,
+   "y": -0.08191304262141463,
+   "se": 0.041515781567827016,
+   "errors": 1.973057943943269,
+   "level": -0.015543871800344514,
+   "scale": -0.030654568136572417,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "KDR",
+     "role": "own",
+     "ratio": 1.3355428226880723,
+     "errors": 0.24852526871178815
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.002305712259819605,
+   "f_both": 0.002305712259819605,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": null,
+   "f_class": -0.11401167721847219,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.0,
+     "control cells": 0.0
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "KDR",
+   "readout": "CD309",
+   "kind": "own",
+   "cells": 276,
+   "y": -0.07918409388706736,
+   "se": 0.033665006181983426,
+   "errors": 2.3521187983456984,
+   "level": 0.12825824839621783,
+   "scale": 0.2177793292870076,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "KDR",
+     "role": "own",
+     "ratio": 0.10215710501440532,
+     "errors": 1.8513596990099392
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.002046474462607195,
+   "f_both": -0.002046474462607195,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -0.6173801285859631,
+   "f_class": -0.11401167721847219,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.0,
+     "control cells": 0.0
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "KDR",
+   "readout": "CD309",
+   "kind": "own",
+   "cells": 225,
+   "y": -0.051867645705527675,
+   "se": 0.01898291084705718,
+   "errors": 2.7323336301486365,
+   "level": 0.07054655074224202,
+   "scale": 0.17197227447137745,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "KDR",
+     "role": "own",
+     "ratio": 0.4233472055550109,
+     "errors": 0.5955984774560771
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.0058074246143997995,
+   "f_both": 0.0058074246143997995,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -0.7352258212458608,
+   "f_class": -0.11401167721847219,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.0,
+     "control cells": 0.0
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "B2M",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 150,
+   "y": -0.022396805203997824,
+   "se": 0.03203698123489116,
+   "errors": 0.6990922471685842,
+   "level": -0.10941662895973152,
+   "scale": -0.23923915746166818,
+   "named": {
+    "ratio": 0.41964360638558457,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 15.729925323562949
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.9705783070491196,
+     "errors": 0.2309689271708079
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.41964360638558457,
+     "errors": 15.729925323562949
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.00010841745556520646,
+   "f_both": 0.0,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": null,
+   "f_class": -0.0940588302347741,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-A",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 269,
+   "y": -0.01974819660379623,
+   "se": 0.03721726533952773,
+   "errors": 0.5306192280286122,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.9193069464351943,
+     "errors": 3.2651971265275064
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.010259111584110098,
+   "f_both": -0.010259111584110098,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.005363848343358136,
+   "f_class": -1.348366790746352,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.9584905660377359,
+     "control cells": 0.8449053201082056
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "CXCR4",
+   "readout": "CD184",
+   "kind": "own",
+   "cells": 119,
+   "y": -0.017619576609906096,
+   "se": 0.07084769834268523,
+   "errors": 0.24869652821579988,
+   "level": 0.9128512738487,
+   "scale": 1.246398146510973,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CXCR4",
+     "role": "own",
+     "ratio": 0.0,
+     "errors": 0.23836762742088272
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.00041175190845858323,
+   "f_both": 0.00041175190845858323,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.01930169471705907,
+   "f_class": -0.3277409726852153,
+   "class_pairs": 30,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CXCR4",
+   "readout": "CD184",
+   "kind": "own",
+   "cells": 206,
+   "y": 0.015643138274073293,
+   "se": 0.021058882404600285,
+   "errors": 0.7428285116714489,
+   "level": 0.029634856249854707,
+   "scale": 0.08163876145427436,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CXCR4",
+     "role": "own",
+     "ratio": 3.598323351919795,
+     "errors": 0.7163103508659604
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.0019572110702584544,
+   "f_both": -0.0019572110702584544,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": 0.5278628025789728,
+   "f_class": -0.11407662900193201,
+   "class_pairs": 9,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CXCR4",
+   "readout": "CD184",
+   "kind": "own",
+   "cells": 227,
+   "y": 0.013224245796940148,
+   "se": 0.04614428529173076,
+   "errors": 0.28658469219611005,
+   "level": 0.6204515975490212,
+   "scale": 1.0167429870898363,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CXCR4",
+     "role": "own",
+     "ratio": 0.0,
+     "errors": 0.23173775998198218
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.009810717605494446,
+   "f_both": 0.009810717605494446,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": 0.02131390401633274,
+   "f_class": -0.22276072336238603,
+   "class_pairs": 30,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": null,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  }
+ ],
+ "changed_pairs": [
+  {
+   "condition": "Co-culture",
+   "event": "B2M",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 280,
+   "y": -1.8671240699332672,
+   "se": 0.0658782530832331,
+   "errors": 28.342039786244353,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.3976337642881558,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 31.066759558101204
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.0690691429063797,
+     "errors": 2.368372717454135
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.3976337642881558,
+     "errors": 31.066759558101204
+    }
+   ],
+   "f_named": -0.8847894066891726,
+   "f_state": -0.17240582854584968,
+   "f_both": -0.8847894066891726,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5071334132571104,
+   "f_class": -1.1634819311012667,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.3108773406770079,
+    "forecast_by_the_named_reading_in_the_group": 0.473878207097826,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD274",
+   "readout": "PDL1",
+   "kind": "own",
+   "cells": 228,
+   "y": -1.6912321818654517,
+   "se": 0.05227910949950906,
+   "errors": 32.350057184530534,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.5159753807503501,
+     "errors": 1.7104021980550328
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.13622925492308216,
+   "f_both": -0.13622925492308216,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.6845156422405161,
+   "f_class": -0.755979351632313,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.06555300000035202,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD47",
+   "readout": "CD47",
+   "kind": "own",
+   "cells": 201,
+   "y": -1.624625287916856,
+   "se": 0.06649116810185927,
+   "errors": 24.433700509337676,
+   "level": 3.2024048933825977,
+   "scale": 6.643680157318093,
+   "named": {
+    "ratio": 0.6466594566053379,
+    "used": "CD47",
+    "role": "own",
+    "errors": 5.376174759389156
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.6466594566053379,
+     "errors": 5.376174759389156
+    }
+   ],
+   "f_named": -0.4139593825382666,
+   "f_state": -0.05680411670170023,
+   "f_both": -0.4139593825382666,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5073141410925138,
+   "f_class": -1.0475823626401433,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.026417988274697213,
+    "forecast_by_the_named_reading_in_the_group": 0.2548029909524909,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD274",
+   "readout": "PDL1",
+   "kind": "own",
+   "cells": 287,
+   "y": -1.5518574735189719,
+   "se": 0.048146660487315966,
+   "errors": 32.23188187533385,
+   "level": 2.5173256294205784,
+   "scale": 3.229774860729628,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.5584129156437931,
+     "errors": 3.6204892131549697
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.10781205624846972,
+   "f_both": -0.10781205624846972,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.6164706923021986,
+   "f_class": -0.7702460394509368,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.07124150523597983,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "B2M",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 277,
+   "y": -1.5240438477431661,
+   "se": 0.06089870252771323,
+   "errors": 25.025883713197633,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.4843325798648348,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 23.578539444049905
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.0469586431665554,
+     "errors": 1.6537804577805444
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.4843325798648348,
+     "errors": 23.578539444049905
+    }
+   ],
+   "f_named": -0.6506662569388113,
+   "f_state": -0.011306613070401202,
+   "f_both": -0.6506662569388113,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5806513276486845,
+   "f_class": -0.8294509898968219,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.20537888700151308,
+    "forecast_by_the_named_reading_in_the_group": 0.42693407929327665,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD47",
+   "readout": "CD47",
+   "kind": "own",
+   "cells": 253,
+   "y": -1.2666704098074864,
+   "se": 0.04523380587426575,
+   "errors": 28.00273789316755,
+   "level": 3.2255207340791823,
+   "scale": 7.152846519065657,
+   "named": {
+    "ratio": 0.48552795046355035,
+    "used": "CD47",
+    "role": "own",
+    "errors": 9.58469548380246
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.48552795046355035,
+     "errors": 9.58469548380246
+    }
+   ],
+   "f_named": -0.6812768308236339,
+   "f_state": -0.03694808074550785,
+   "f_both": -0.6812768308236339,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.39270260966686793,
+   "f_class": -1.0551441007143576,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.048079510171305295,
+    "forecast_by_the_named_reading_in_the_group": 0.537848540195375,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "B2M",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 150,
+   "y": -1.257472129237598,
+   "se": 0.07973516605894508,
+   "errors": 15.770609022222368,
+   "level": 2.433912408522711,
+   "scale": 4.286022142438235,
+   "named": {
+    "ratio": 0.41964360638558457,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 15.729925323562949
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.024658847385649,
+     "errors": 0.609765227181604
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.41964360638558457,
+     "errors": 15.729925323562949
+    }
+   ],
+   "f_named": -0.7538810235332742,
+   "f_state": -0.19302930194924983,
+   "f_both": -0.7538810235332742,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5166464186773402,
+   "f_class": -0.7691545896175067,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.23754080123941068,
+    "forecast_by_the_named_reading_in_the_group": 0.5995210597552967,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT1",
+   "readout": "MHC1",
+   "kind": "pathway",
+   "cells": 396,
+   "y": -1.1768246996955938,
+   "se": 0.0387069774361507,
+   "errors": 30.403425367863743,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.25286337356084104,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 36.309279388452225
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.25286337356084104,
+     "errors": 36.309279388452225
+    }
+   ],
+   "f_named": -1.3031452273216821,
+   "f_state": -0.47055643408177583,
+   "f_both": -1.3031452273216821,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "CD47",
+   "readout": "CD47",
+   "kind": "own",
+   "cells": 148,
+   "y": -1.1572470964569466,
+   "se": 0.07031402476712102,
+   "errors": 16.45826846478681,
+   "level": 3.0271868375062105,
+   "scale": 6.051368567086029,
+   "named": {
+    "ratio": 0.3626152862833066,
+    "used": "CD47",
+    "role": "own",
+    "errors": 6.351663534781367
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.3626152862833066,
+     "errors": 6.351663534781367
+    }
+   ],
+   "f_named": -0.9326800800250163,
+   "f_state": -0.00043376653919407343,
+   "f_both": -0.9326800800250163,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.3822846618249318,
+   "f_class": -0.9902643934690699,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.023682019335187432,
+    "forecast_by_the_named_reading_in_the_group": 0.8059472198120267,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "CD58",
+   "readout": "CD58",
+   "kind": "own",
+   "cells": 141,
+   "y": -1.1571649519647471,
+   "se": 0.05434205129351783,
+   "errors": 21.294097746044766,
+   "level": 1.542666272445202,
+   "scale": 2.895120024601496,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 0.5293766948136887,
+     "errors": 3.3852763537821966
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.008950956273251353,
+   "f_both": -0.008950956273251353,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.7501071181977574,
+   "f_class": -0.45055528546874457,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.021032468865328835,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1891891891891892,
+     "control cells": 0.3739669421487603
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK1",
+   "readout": "MHC1",
+   "kind": "pathway",
+   "cells": 390,
+   "y": -1.1373084103949735,
+   "se": 0.04151356326046138,
+   "errors": 27.396068202080265,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.29924647469648025,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 33.81230207010717
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.29924647469648025,
+     "errors": 33.81230207010717
+    }
+   ],
+   "f_named": -1.1491969110847529,
+   "f_state": -0.48189514544154705,
+   "f_both": -1.1491969110847529,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD58",
+   "readout": "CD58",
+   "kind": "own",
+   "cells": 215,
+   "y": -1.1241693630334597,
+   "se": 0.050584194786500745,
+   "errors": 22.223727545297677,
+   "level": 1.5050451782420278,
+   "scale": 2.962463566231331,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 0.5081161341555092,
+     "errors": 2.972214117840715
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.02730652388247104,
+   "f_both": -0.02730652388247104,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.7469339653621221,
+   "f_class": -0.43956756690568133,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.005349522886071489,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1891891891891892,
+     "control cells": 0.3739669421487603
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD44",
+   "readout": "CD44",
+   "kind": "own",
+   "cells": 289,
+   "y": -1.0728196581653435,
+   "se": 0.09993436215663876,
+   "errors": 10.735242963614342,
+   "level": 6.020441143931586,
+   "scale": 12.708369187187671,
+   "named": {
+    "ratio": 0.7175812317411661,
+    "used": "CD44",
+    "role": "own",
+    "errors": 7.212418353982161
+   },
+   "readings": [
+    {
+     "what": "CD44",
+     "role": "own",
+     "ratio": 0.7175812317411661,
+     "errors": 7.212418353982161
+    }
+   ],
+   "f_named": -0.33091375488909147,
+   "f_state": 0.01708787499932514,
+   "f_both": -0.33091375488909147,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.17819618737519125,
+   "f_class": -2.146374831938535,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.07281835234756617,
+    "forecast_by_the_named_reading_in_the_group": 0.30845235950932853,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "readout": "MHC1",
+   "kind": "pathway",
+   "cells": 418,
+   "y": -1.0652714184153398,
+   "se": 0.039537241600055985,
+   "errors": 26.943493660767455,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.2855063797697873,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 35.61219102932702
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.2855063797697873,
+     "errors": 35.61219102932702
+    }
+   ],
+   "f_named": -1.1923834412436136,
+   "f_state": -0.47838958912824414,
+   "f_both": -1.1923834412436136,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "readout": "MHC1",
+   "kind": "pathway",
+   "cells": 475,
+   "y": -1.030537771963198,
+   "se": 0.037345170669026755,
+   "errors": 27.594940751412953,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.32090244442192833,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 35.92030073641297
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.32090244442192833,
+     "errors": 35.92030073641297
+    }
+   ],
+   "f_named": -1.084703938699569,
+   "f_state": -0.430752867824453,
+   "f_both": -1.084703938699569,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT1",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 396,
+   "y": -1.019707415526002,
+   "se": 0.047010156838382236,
+   "errors": 21.691214922589765,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.914078223539014,
+     "errors": 0.39041855698073974
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.7216369662440414,
+   "f_both": -0.7216369662440414,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR1",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 198,
+   "y": -1.0161603994052668,
+   "se": 0.0675017084164518,
+   "errors": 15.053847128372887,
+   "level": 2.5173256294205784,
+   "scale": 3.229774860729628,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.43930590568595357,
+     "errors": 3.8585492553860004
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.8874471200837221,
+   "f_both": -0.8874471200837221,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "STAT1",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 203,
+   "y": -1.012962933804124,
+   "se": 0.06339305626944353,
+   "errors": 15.979083410944305,
+   "level": 2.5173256294205784,
+   "scale": 3.229774860729628,
+   "named": {
+    "ratio": 0.3571866618501661,
+    "used": "CD274",
+    "role": "own",
+    "errors": 4.476513435697827
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.3571866618501661,
+     "errors": 4.476513435697827
+    }
+   ],
+   "f_named": -0.893928453914701,
+   "f_state": -0.9020402199903839,
+   "f_both": -0.893928453914701,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "MHC1",
+   "kind": "pathway",
+   "cells": 321,
+   "y": -1.0107459074783023,
+   "se": 0.04627834437027273,
+   "errors": 21.840580540032526,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.28258737180272364,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 31.578758355015545
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.28258737180272364,
+     "errors": 31.578758355015545
+    }
+   ],
+   "f_named": -1.2018034077383581,
+   "f_state": -0.4341259513201537,
+   "f_both": -1.2018034077383581,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "TAPBP",
+   "readout": "MHC1",
+   "kind": "other",
+   "cells": 139,
+   "y": -1.0083770263959784,
+   "se": 0.06658446693129388,
+   "errors": 15.144328292610442,
+   "level": 2.433912408522711,
+   "scale": 4.286022142438235,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.9721239207875532,
+     "errors": 0.6644506842623432
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.03366585469284356,
+   "f_both": -0.03366585469284356,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 321,
+   "y": -0.9824215345477514,
+   "se": 0.05305258520310413,
+   "errors": 18.517882413961413,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.4769617711924478,
+     "errors": 2.1765918912903794
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.7273280403275313,
+   "f_both": -0.7273280403275313,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "JAK2",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 244,
+   "y": -0.9674719401848364,
+   "se": 0.06183340101457233,
+   "errors": 15.646429345796966,
+   "level": 2.5173256294205784,
+   "scale": 3.229774860729628,
+   "named": {
+    "ratio": 0.3129031917096702,
+    "used": "CD274",
+    "role": "own",
+    "errors": 5.2204969386818645
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.3129031917096702,
+     "errors": 5.2204969386818645
+    }
+   ],
+   "f_named": -0.9987630335670528,
+   "f_state": -0.786429445067288,
+   "f_both": -0.9987630335670528,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD58",
+   "readout": "CD58",
+   "kind": "own",
+   "cells": 280,
+   "y": -0.9594187032413404,
+   "se": 0.030454825144915744,
+   "errors": 31.50301138410935,
+   "level": 1.1962415345527366,
+   "scale": 2.1394209037771073,
+   "named": {
+    "ratio": 0.5798120149632364,
+    "used": "CD58",
+    "role": "own",
+    "errors": 4.531673853091423
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 0.5798120149632364,
+     "errors": 4.531673853091423
+    }
+   ],
+   "f_named": -0.34694137836360983,
+   "f_state": 0.0013819732031160373,
+   "f_both": -0.34694137836360983,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.8020275801575958,
+   "f_class": -0.34937753921052456,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.020769125846102576,
+    "forecast_by_the_named_reading_in_the_group": 0.3616162340712022,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1891891891891892,
+     "control cells": 0.3739669421487603
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 418,
+   "y": -0.9488530597889342,
+   "se": 0.044124082984158444,
+   "errors": 21.504198968386362,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.49881719768449556,
+     "errors": 2.3616418735442277
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.7317622132840113,
+   "f_both": -0.7317622132840113,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "CD119",
+   "kind": "own",
+   "cells": 321,
+   "y": -0.9406271035430287,
+   "se": 0.03448964356378998,
+   "errors": 27.27274063599124,
+   "level": 1.3269728320785472,
+   "scale": 2.185296684604199,
+   "named": {
+    "ratio": 0.33796357197270266,
+    "used": "IFNGR1",
+    "role": "own",
+    "errors": 9.347699254120378
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 0.33796357197270266,
+     "errors": 9.347699254120378
+    }
+   ],
+   "f_named": -0.6663339028969442,
+   "f_state": -0.07936101182526777,
+   "f_both": -0.6663339028969442,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.7088518173123761,
+   "f_class": -0.43267652384577376,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.10339169639574297,
+    "forecast_by_the_named_reading_in_the_group": 0.7083932627361964,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1875,
+     "control cells": 0.33155555555555555
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "ITGA3",
+   "readout": "CD49f",
+   "kind": "other",
+   "cells": 209,
+   "y": 0.914014759764004,
+   "se": 0.06101059642593521,
+   "errors": 14.981246099988333,
+   "level": 2.6015441044621777,
+   "scale": 3.2999984818126467,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "ITGA6",
+     "role": "own",
+     "ratio": 1.1045739375865977,
+     "errors": 0.9687290962352771
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.017178212959862656,
+   "f_both": 0.017178212959862656,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "TAPBP",
+   "readout": "MHC1",
+   "kind": "other",
+   "cells": 170,
+   "y": -0.9076593188369344,
+   "se": 0.05681479173235856,
+   "errors": 15.975757213239628,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.9762017664845514,
+     "errors": 0.7468684547232576
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.024326971527910052,
+   "f_both": 0.024326971527910052,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TAPBP",
+   "readout": "MHC1",
+   "kind": "other",
+   "cells": 220,
+   "y": -0.8994513368220491,
+   "se": 0.05070878051374329,
+   "errors": 17.7375856352585,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.9716750823131516,
+     "errors": 0.9926151330177633
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.015442730213703739,
+   "f_both": 0.015442730213703739,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 475,
+   "y": -0.8878608409454467,
+   "se": 0.04272040105098559,
+   "errors": 20.78306427614783,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.48035228366201504,
+     "errors": 2.598569647054478
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.6944220275318772,
+   "f_both": -0.6944220275318772,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "CD44",
+   "readout": "CD44",
+   "kind": "own",
+   "cells": 180,
+   "y": -0.8798654206722691,
+   "se": 0.11558011052091925,
+   "errors": 7.612602347468938,
+   "level": 5.849908766958089,
+   "scale": 10.136957291451345,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD44",
+     "role": "own",
+     "ratio": 0.8668023692398696,
+     "errors": 2.815350836672187
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.022768067356126895,
+   "f_both": -0.022768067356126895,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.15040669106533655,
+   "f_class": -2.0855775592444052,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.04782489882975316,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR2",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 278,
+   "y": -0.876943179266219,
+   "se": 0.060849093215524314,
+   "errors": 14.411770708893426,
+   "level": 2.5173256294205784,
+   "scale": 3.229774860729628,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.580282200777043,
+     "errors": 3.3903620923373388
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.7855273305633834,
+   "f_both": -0.7855273305633834,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK1",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 390,
+   "y": -0.7401450258247446,
+   "se": 0.04770328858098238,
+   "errors": 15.515597516264622,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 1.0297132934083857,
+     "errors": 0.12896469546124267
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.7014992697000816,
+   "f_both": -0.7014992697000816,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "JAK1",
+   "readout": "PDL1",
+   "kind": "pathway",
+   "cells": 248,
+   "y": -0.7220112220238772,
+   "se": 0.06525388924096596,
+   "errors": 11.064646573902653,
+   "level": 2.5173256294205784,
+   "scale": 3.229774860729628,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.47995581083293515,
+     "errors": 3.981626545096889
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.7003653081549601,
+   "f_both": -0.7003653081549601,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "CD59",
+   "readout": "CD59",
+   "kind": "own",
+   "cells": 175,
+   "y": -0.6686178229674178,
+   "se": 0.05716291077409245,
+   "errors": 11.696707076548153,
+   "level": 1.9400511598724886,
+   "scale": 4.069205286179935,
+   "named": {
+    "ratio": 0.6669313722984838,
+    "used": "CD59",
+    "role": "own",
+    "errors": 5.229935515299869
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 0.6669313722984838,
+     "errors": 5.229935515299869
+    }
+   ],
+   "f_named": -0.3357634064590991,
+   "f_state": -0.03178444895823605,
+   "f_both": -0.3357634064590991,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.34463927384851195,
+   "f_class": -0.6443815744410283,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.07787210764986996,
+    "forecast_by_the_named_reading_in_the_group": 0.502175375716033,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.6967213114754098,
+     "control cells": 0.7133585722011898
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "CD274",
+   "readout": "PDL1",
+   "kind": "own",
+   "cells": 148,
+   "y": -0.6536611647342988,
+   "se": 0.05014478612065578,
+   "errors": 13.035476174162818,
+   "level": 1.0994376822624332,
+   "scale": 1.266799972825432,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.8396687889405275,
+     "errors": 0.5653976280432027
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.09910336257756988,
+   "f_both": -0.09910336257756988,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.5945413508014286,
+   "f_class": -0.3364036461904518,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.09854656796045924,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD59",
+   "readout": "CD59",
+   "kind": "own",
+   "cells": 289,
+   "y": -0.649217118316997,
+   "se": 0.04880974361211184,
+   "errors": 13.300973745657982,
+   "level": 1.8971586552038788,
+   "scale": 3.945311515286326,
+   "named": {
+    "ratio": 0.6457710982841742,
+    "used": "CD59",
+    "role": "own",
+    "errors": 6.029431628035268
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 0.6457710982841742,
+     "errors": 6.029431628035268
+    }
+   ],
+   "f_named": -0.3582427739712708,
+   "f_state": 0.018679040192017504,
+   "f_both": -0.3582427739712708,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.3422049687495581,
+   "f_class": -0.6301349709174932,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.044869262703171264,
+    "forecast_by_the_named_reading_in_the_group": 0.5518073443595637,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.6967213114754098,
+     "control cells": 0.7133585722011898
+    }
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "ITGA3",
+   "readout": "CD49f",
+   "kind": "other",
+   "cells": 163,
+   "y": 0.6335072255240441,
+   "se": 0.08175983166545665,
+   "errors": 7.748391999095805,
+   "level": 2.3872913523287314,
+   "scale": 2.5966292636365735,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "ITGA6",
+     "role": "own",
+     "ratio": 1.102974491964103,
+     "errors": 0.9617929052137366
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.03217726652565731,
+   "f_both": 0.03217726652565731,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD59",
+   "readout": "CD59",
+   "kind": "own",
+   "cells": 251,
+   "y": -0.6054631085037517,
+   "se": 0.044429261653564554,
+   "errors": 13.627575295417396,
+   "level": 1.3461052666624986,
+   "scale": 2.42041016863258,
+   "named": {
+    "ratio": 0.7001547899084093,
+    "used": "CD59",
+    "role": "own",
+    "errors": 4.808113959213054
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 0.7001547899084093,
+     "errors": 4.808113959213054
+    }
+   ],
+   "f_named": -0.25078447119002756,
+   "f_state": -0.02224994899501243,
+   "f_both": -0.25078447119002756,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.4497888266977237,
+   "f_class": -0.44710441097458076,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.047040250349536517,
+    "forecast_by_the_named_reading_in_the_group": 0.4142027279081919,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.6967213114754098,
+     "control cells": 0.7133585722011898
+    }
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "ITGA3",
+   "readout": "CD49f",
+   "kind": "other",
+   "cells": 227,
+   "y": 0.602062342342859,
+   "se": 0.0756183853693713,
+   "errors": 7.961851332873344,
+   "level": 2.2817578127756715,
+   "scale": 2.6178777176002495,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "ITGA6",
+     "role": "own",
+     "ratio": 0.933361408042325,
+     "errors": 0.9297639427170307
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.018595637086570187,
+   "f_both": 0.018595637086570187,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD44",
+   "readout": "CD44",
+   "kind": "own",
+   "cells": 263,
+   "y": -0.5963826314842917,
+   "se": 0.08367110427284868,
+   "errors": 7.127701213784723,
+   "level": 5.883663753755391,
+   "scale": 11.62228109247415,
+   "named": {
+    "ratio": 0.7986723685229415,
+    "used": "CD44",
+    "role": "own",
+    "errors": 4.649808703032288
+   },
+   "readings": [
+    {
+     "what": "CD44",
+     "role": "own",
+     "ratio": 0.7986723685229415,
+     "errors": 4.649808703032288
+    }
+   ],
+   "f_named": -0.22410278833566366,
+   "f_state": 0.0010619412020945697,
+   "f_both": -0.22410278833566366,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.10136245993045338,
+   "f_class": -2.0976117029860437,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.0585357833180733,
+    "forecast_by_the_named_reading_in_the_group": 0.3757701457165363,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Control",
+   "event": "IFNGR1",
+   "readout": "CD119",
+   "kind": "own",
+   "cells": 152,
+   "y": -0.5707865242854517,
+   "se": 0.0625380068962016,
+   "errors": 9.127034144737348,
+   "level": 1.6087095817020036,
+   "scale": 2.787521654090645,
+   "named": {
+    "ratio": 0.3651430441063548,
+    "used": "IFNGR1",
+    "role": "own",
+    "errors": 4.80615897050443
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 0.3651430441063548,
+     "errors": 4.80615897050443
+    }
+   ],
+   "f_named": -0.7088560286978309,
+   "f_state": 0.019836553162291687,
+   "f_both": -0.7088560286978309,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.3548101725617644,
+   "f_class": -0.524540407204818,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.0705241882959754,
+    "forecast_by_the_named_reading_in_the_group": 1.2418934199352791,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1875,
+     "control cells": 0.33155555555555555
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK1",
+   "readout": "CD9",
+   "kind": "pathway",
+   "cells": 390,
+   "y": 0.5663279247945439,
+   "se": 0.03786692887984451,
+   "errors": 14.955739521194287,
+   "level": 3.0775977493504945,
+   "scale": 4.563747996014043,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 1.3336223486842735,
+     "errors": 2.9159582875989827
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.1862707229283511,
+   "f_both": 0.1862707229283511,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "STAT3",
+   "readout": "MHC1",
+   "kind": "other",
+   "cells": 143,
+   "y": 0.45737695255904587,
+   "se": 0.07191854906260273,
+   "errors": 6.359652113683694,
+   "level": 2.433912408522711,
+   "scale": 4.286022142438235,
+   "named": {
+    "ratio": 1.4258290787567967,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 4.196854705759775
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.4258290787567967,
+     "errors": 4.196854705759775
+    }
+   ],
+   "f_named": 0.32821453530683664,
+   "f_state": 0.024368986644347862,
+   "f_both": 0.32821453530683664,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "readout": "CD9",
+   "kind": "pathway",
+   "cells": 475,
+   "y": 0.4350806580174127,
+   "se": 0.034596796002921724,
+   "errors": 12.575750019761074,
+   "level": 3.0775977493504945,
+   "scale": 4.563747996014043,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 1.2358539867406548,
+     "errors": 2.683098675801757
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.1680355263225505,
+   "f_both": 0.1680355263225505,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK1",
+   "readout": "CD47",
+   "kind": "pathway",
+   "cells": 390,
+   "y": -0.4250872710022189,
+   "se": 0.030621099135620417,
+   "errors": 13.882168929322665,
+   "level": 3.2024048933825977,
+   "scale": 6.643680157318093,
+   "named": {
+    "ratio": 0.6140854202937445,
+    "used": "CD47",
+    "role": "own",
+    "errors": 8.055218884058315
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.6140854202937445,
+     "errors": 8.055218884058315
+    }
+   ],
+   "f_named": -0.4623873249267456,
+   "f_state": -0.33890134705413894,
+   "f_both": -0.4623873249267456,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT1",
+   "readout": "CD9",
+   "kind": "pathway",
+   "cells": 396,
+   "y": 0.4248605422481484,
+   "se": 0.0377223818643524,
+   "errors": 11.262823852850104,
+   "level": 3.0775977493504945,
+   "scale": 4.563747996014043,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 1.0909142402771272,
+     "errors": 0.9502440150865096
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.18785860462737247,
+   "f_both": 0.18785860462737247,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SSR2",
+   "readout": "CD9",
+   "kind": "other",
+   "cells": 142,
+   "y": 0.4098049558890837,
+   "se": 0.0723660940909825,
+   "errors": 5.6629414788347585,
+   "level": 3.0775977493504945,
+   "scale": 4.563747996014043,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 1.2050975613333275,
+     "errors": 0.946106445734165
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.010053229868920002,
+   "f_both": 0.010053229868920002,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "readout": "CD47",
+   "kind": "pathway",
+   "cells": 418,
+   "y": -0.39972686330924034,
+   "se": 0.03203402336401096,
+   "errors": 12.478197283152346,
+   "level": 3.2024048933825977,
+   "scale": 6.643680157318093,
+   "named": {
+    "ratio": 0.6556277581421792,
+    "used": "CD47",
+    "role": "own",
+    "errors": 7.4251492486947
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.6556277581421792,
+     "errors": 7.4251492486947
+    }
+   ],
+   "f_named": -0.4010278494863022,
+   "f_state": -0.3362060948775844,
+   "f_both": -0.4010278494863022,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "CD9",
+   "kind": "pathway",
+   "cells": 321,
+   "y": 0.39943026181109564,
+   "se": 0.04695260427578012,
+   "errors": 8.507094930560358,
+   "level": 3.0775977493504945,
+   "scale": 4.563747996014043,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 1.3281333680782186,
+     "errors": 2.8615418633310896
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.15043033745805123,
+   "f_both": 0.15043033745805123,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-B",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 159,
+   "y": -0.39887016092208016,
+   "se": 0.060064608252799565,
+   "errors": 6.640685297460325,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.7163965912345847,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 8.367533363467906
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.7163965912345847,
+     "errors": 8.367533363467906
+    }
+   ],
+   "f_named": -0.30523981357137275,
+   "f_state": -0.03642204144136041,
+   "f_both": -0.30523981357137275,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.15196707682775318,
+   "f_class": -0.938565751558408,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.27043477886048606,
+    "forecast_by_the_named_reading_in_the_group": 0.7652610886353111,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-B",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 144,
+   "y": -0.39637452351136826,
+   "se": 0.05133934208627175,
+   "errors": 7.720677893481608,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.674386789991642,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 9.739299459412688
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.674386789991642,
+     "errors": 9.739299459412688
+    }
+   ],
+   "f_named": -0.381867344235034,
+   "f_state": 0.06874954287026132,
+   "f_both": -0.381867344235034,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.10766010051151308,
+   "f_class": -1.3165386579676353,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.38495664842932487,
+    "forecast_by_the_named_reading_in_the_group": 0.9634003236438625,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "readout": "CD9",
+   "kind": "pathway",
+   "cells": 418,
+   "y": 0.39016370790109534,
+   "se": 0.03718342346647609,
+   "errors": 10.49294743537695,
+   "level": 3.0775977493504945,
+   "scale": 4.563747996014043,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 1.0643514376225456,
+     "errors": 0.6898334015750505
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.13532071437186255,
+   "f_both": 0.13532071437186255,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT1",
+   "readout": "CD47",
+   "kind": "pathway",
+   "cells": 396,
+   "y": -0.3826512867952503,
+   "se": 0.0327439060750255,
+   "errors": 11.68618325249555,
+   "level": 3.2024048933825977,
+   "scale": 6.643680157318093,
+   "named": {
+    "ratio": 0.6374928192985119,
+    "used": "CD47",
+    "role": "own",
+    "errors": 7.620981845352977
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.6374928192985119,
+     "errors": 7.620981845352977
+    }
+   ],
+   "f_named": -0.42735201220988683,
+   "f_state": -0.3138518911090841,
+   "f_both": -0.42735201220988683,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "CD47",
+   "kind": "pathway",
+   "cells": 321,
+   "y": -0.3825874855309479,
+   "se": 0.03671814096790106,
+   "errors": 10.419576684598637,
+   "level": 3.2024048933825977,
+   "scale": 6.643680157318093,
+   "named": {
+    "ratio": 0.6446467332358594,
+    "used": "CD47",
+    "role": "own",
+    "errors": 6.766483948128093
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.6446467332358594,
+     "errors": 6.766483948128093
+    }
+   ],
+   "f_named": -0.41688468003560786,
+   "f_state": -0.29891609970093685,
+   "f_both": -0.41688468003560786,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SSR2",
+   "readout": "CD9",
+   "kind": "other",
+   "cells": 208,
+   "y": 0.38060214045357244,
+   "se": 0.05260134228785931,
+   "errors": 7.235597494275685,
+   "level": 3.410556046821177,
+   "scale": 5.53914693930418,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 0.9166250709826371,
+     "errors": 0.5755290998365652
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.031625793750286416,
+   "f_both": 0.031625793750286416,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "NPC1",
+   "readout": "PDL1",
+   "kind": "other",
+   "cells": 240,
+   "y": -0.364971680817169,
+   "se": 0.058557616149967254,
+   "errors": 6.232693624044891,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.7621561480010455,
+     "errors": 0.7700480562584031
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.18749085171586816,
+   "f_both": -0.18749085171586816,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-C",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 158,
+   "y": -0.3578725271477676,
+   "se": 0.0653258167411098,
+   "errors": 5.478270996075539,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 0.6932333843403301,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 9.600159319369228
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.6932333843403301,
+     "errors": 9.600159319369228
+    }
+   ],
+   "f_named": -0.3553078203034685,
+   "f_state": -0.04190606521576154,
+   "f_both": -0.3553078203034685,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.09720249399917054,
+   "f_class": -1.3337939419582694,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.5252981179797054,
+    "forecast_by_the_named_reading_in_the_group": 0.9928334626165922,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.3835616438356164,
+     "control cells": 0.8724650743578188
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK1",
+   "readout": "CD59",
+   "kind": "pathway",
+   "cells": 390,
+   "y": 0.3560228960883325,
+   "se": 0.03243208805564487,
+   "errors": 10.977489191491204,
+   "level": 1.3461052666624986,
+   "scale": 2.42041016863258,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 1.082206432755674,
+     "errors": 1.4936642069737447
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.11546418960250424,
+   "f_both": 0.11546418960250424,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "CD59",
+   "kind": "pathway",
+   "cells": 321,
+   "y": 0.3462999081632945,
+   "se": 0.03754883080458473,
+   "errors": 9.22265489345173,
+   "level": 1.3461052666624986,
+   "scale": 2.42041016863258,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 1.0928039260175233,
+     "errors": 1.6734055775740713
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.1305551403574764,
+   "f_both": 0.1305551403574764,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "SSR2",
+   "readout": "CD9",
+   "kind": "other",
+   "cells": 100,
+   "y": 0.34412314540585287,
+   "se": 0.08409374785000084,
+   "errors": 4.092137099415167,
+   "level": 3.4142192133621334,
+   "scale": 5.307512630658386,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 0.9132616846192344,
+     "errors": 0.5486073376028467
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.043039851880118676,
+   "f_both": -0.043039851880118676,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "readout": "CD47",
+   "kind": "pathway",
+   "cells": 475,
+   "y": -0.34149874191221263,
+   "se": 0.028619300785779254,
+   "errors": 11.932462797340637,
+   "level": 3.2024048933825977,
+   "scale": 6.643680157318093,
+   "named": {
+    "ratio": 0.6785078631677984,
+    "used": "CD47",
+    "role": "own",
+    "errors": 7.356222603912005
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.6785078631677984,
+     "errors": 7.356222603912005
+    }
+   ],
+   "f_named": -0.3687748337900647,
+   "f_state": -0.2927604620043388,
+   "f_both": -0.3687748337900647,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "HLA-B",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 112,
+   "y": -0.3388357836864704,
+   "se": 0.07347336165664317,
+   "errors": 4.611682057912675,
+   "level": 2.433912408522711,
+   "scale": 4.286022142438235,
+   "named": {
+    "ratio": 0.7673359918612299,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 4.994484380175502
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.7673359918612299,
+     "errors": 4.994484380175502
+    }
+   ],
+   "f_named": -0.23858844590937078,
+   "f_state": 0.028289999241532846,
+   "f_both": -0.23858844590937078,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.1392144526236794,
+   "f_class": -0.8703373246425976,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.05794962246842461,
+    "forecast_by_the_named_reading_in_the_group": 0.7041418214852423,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "B2M",
+   "readout": "CD9",
+   "kind": "beside an own or pathway pair",
+   "cells": 280,
+   "y": 0.33840247593803285,
+   "se": 0.05173663610924118,
+   "errors": 6.540867388894415,
+   "level": 3.0775977493504945,
+   "scale": 4.563747996014043,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 1.0789640075179403,
+     "errors": 0.7004931587237645
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.07404776849408999,
+   "f_both": 0.07404776849408999,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR1",
+   "readout": "CD119",
+   "kind": "own",
+   "cells": 198,
+   "y": -0.3339528429007741,
+   "se": 0.053711059606591345,
+   "errors": 6.217580612760652,
+   "level": 1.339009366966784,
+   "scale": 2.1825433504984924,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 0.48218862288382236,
+     "errors": 3.8033176377501268
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.0369561531753099,
+   "f_both": -0.0369561531753099,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.24940291766387493,
+   "f_class": -0.4366011905372787,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.08111565858692749,
+    "forecast_by_the_named_reading_in_the_group": -0.0,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.1875,
+     "control cells": 0.33155555555555555
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT1",
+   "readout": "CD59",
+   "kind": "pathway",
+   "cells": 396,
+   "y": 0.3332035145308636,
+   "se": 0.03343150613370915,
+   "errors": 9.966751518708662,
+   "level": 1.3461052666624986,
+   "scale": 2.42041016863258,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 1.0538635124468336,
+     "errors": 1.0499480640926926
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.1449059419796891,
+   "f_both": 0.1449059419796891,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD44",
+   "readout": "CD47",
+   "kind": "beside an own or pathway pair",
+   "cells": 289,
+   "y": 0.33280495006156663,
+   "se": 0.041522277268840405,
+   "errors": 8.01509387134009,
+   "level": 3.2024048933825977,
+   "scale": 6.643680157318093,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 1.0066904720934209,
+     "errors": 0.12119265879409824
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.024779945602596876,
+   "f_both": 0.024779945602596876,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "STAT3",
+   "readout": "MHC1",
+   "kind": "other",
+   "cells": 203,
+   "y": 0.31420828982383897,
+   "se": 0.06325424360412464,
+   "errors": 4.967386722546316,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 1.2156789946450797,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 4.518156027899473
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.2156789946450797,
+     "errors": 4.518156027899473
+    }
+   ],
+   "f_named": 0.18236388628549927,
+   "f_state": 0.007455174400908225,
+   "f_both": 0.18236388628549927,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HNRNPA1",
+   "readout": "PDL1",
+   "kind": "other",
+   "cells": 171,
+   "y": -0.3135066859794158,
+   "se": 0.07336019564511058,
+   "errors": 4.273525761791106,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 0.678579523079165,
+     "errors": 0.9882463689024616
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.11720112768858806,
+   "f_both": -0.11720112768858806,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-C",
+   "readout": "MHC1",
+   "kind": "own",
+   "cells": 178,
+   "y": -0.2965208445436667,
+   "se": 0.05267520726679084,
+   "errors": 5.629229763479424,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.6505702821331089,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 11.06987562696821
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.6505702821331089,
+     "errors": 11.06987562696821
+    }
+   ],
+   "f_named": -0.39172476255229816,
+   "f_state": 0.025963662750802925,
+   "f_both": -0.39172476255229816,
+   "f_none": 0.0,
+   "above_the_background": true,
+   "share_of_its_level": -0.1129726171033397,
+   "f_class": -0.9508671135343824,
+   "class_pairs": 29,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.5035256365754985,
+    "forecast_by_the_named_reading_in_the_group": 1.3210699003476345,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.3835616438356164,
+     "control cells": 0.8724650743578188
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "readout": "CD59",
+   "kind": "pathway",
+   "cells": 475,
+   "y": 0.2903208661921639,
+   "se": 0.028954846296346367,
+   "errors": 10.02667612947397,
+   "level": 1.3461052666624986,
+   "scale": 2.42041016863258,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 1.0390624921134197,
+     "errors": 0.846401791455711
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.13643827776209136,
+   "f_both": 0.13643827776209136,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "readout": "CD59",
+   "kind": "pathway",
+   "cells": 418,
+   "y": 0.2860885439692853,
+   "se": 0.03220518318771407,
+   "errors": 8.883307457118423,
+   "level": 1.3461052666624986,
+   "scale": 2.42041016863258,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 1.1021708180252912,
+     "errors": 1.753472271089824
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.10374953838238118,
+   "f_both": 0.10374953838238118,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "EIF3K",
+   "readout": "CD9",
+   "kind": "other",
+   "cells": 149,
+   "y": 0.2776269340302724,
+   "se": 0.06897026613631238,
+   "errors": 4.025313364480461,
+   "level": 3.0775977493504945,
+   "scale": 4.563747996014043,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD9",
+     "role": "own",
+     "ratio": 1.1525512186903224,
+     "errors": 0.9978361787942588
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.04503458819945715,
+   "f_both": 0.04503458819945715,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR1",
+   "readout": "MHC1",
+   "kind": "pathway",
+   "cells": 198,
+   "y": -0.27577403008689494,
+   "se": 0.04872359474138067,
+   "errors": 5.6599688826465355,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.6718324177767895,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 10.938661319423751
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.6718324177767895,
+     "errors": 10.938661319423751
+    }
+   ],
+   "f_named": -0.362963834414995,
+   "f_state": -0.2852863396306925,
+   "f_both": -0.362963834414995,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TXNDC17",
+   "readout": "CD49f",
+   "kind": "other",
+   "cells": 214,
+   "y": -0.27411022587628864,
+   "se": 0.06491111605504857,
+   "errors": 4.222854921240709,
+   "level": 2.2817578127756715,
+   "scale": 2.6178777176002495,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "ITGA6",
+     "role": "own",
+     "ratio": 0.7499783105222585,
+     "errors": 3.3922463947166586
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.022479157005706178,
+   "f_both": -0.022479157005706178,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "SSR2",
+   "readout": "MHC1",
+   "kind": "other",
+   "cells": 208,
+   "y": 0.27235081034841446,
+   "se": 0.04543801703902459,
+   "errors": 5.993897359440335,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.0139237966612515,
+     "errors": 0.4344185593309721
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.02111008169120553,
+   "f_both": 0.02111008169120553,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "SSR2",
+   "readout": "MHC1",
+   "kind": "other",
+   "cells": 100,
+   "y": 0.2707669229587455,
+   "se": 0.06609974290430054,
+   "errors": 4.096338519058431,
+   "level": 2.433912408522711,
+   "scale": 4.286022142438235,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.0087043452922226,
+     "errors": 0.1768180498699863
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.011634211223788042,
+   "f_both": -0.011634211223788042,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "SSR2",
+   "readout": "CD119",
+   "kind": "other",
+   "cells": 142,
+   "y": 0.2694616268018102,
+   "se": 0.06608509268538741,
+   "errors": 4.077494875956994,
+   "level": 1.3269728320785472,
+   "scale": 2.185296684604199,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 0.8991422804911914,
+     "errors": 0.7885362663860435
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.0019077492912536985,
+   "f_both": -0.0019077492912536985,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "readout": "CD119",
+   "kind": "pathway",
+   "cells": 475,
+   "y": 0.2677320985782874,
+   "se": 0.03272383328813783,
+   "errors": 8.181562845063707,
+   "level": 1.3269728320785472,
+   "scale": 2.185296684604199,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 0.9696775741595294,
+     "errors": 0.5144800644103198
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.07999287147400279,
+   "f_both": -0.07999287147400279,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "STAT1",
+   "readout": "MHC1",
+   "kind": "pathway",
+   "cells": 203,
+   "y": -0.261280976194723,
+   "se": 0.04959379398557681,
+   "errors": 5.268420808271101,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.6544154821411664,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 11.656810126392633
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.6544154821411664,
+     "errors": 11.656810126392633
+    }
+   ],
+   "f_named": -0.3864617800236636,
+   "f_state": -0.28781892479431637,
+   "f_both": -0.3864617800236636,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "CTSD",
+   "readout": "CD29",
+   "kind": "other",
+   "cells": 182,
+   "y": -0.2538595110475521,
+   "se": 0.0581411443145785,
+   "errors": 4.366262722213029,
+   "level": 4.388531438200961,
+   "scale": 7.686072608638408,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "ITGB1",
+     "role": "own",
+     "ratio": 0.9536809376102282,
+     "errors": 0.8504444802042048
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.1438093109533245,
+   "f_both": -0.1438093109533245,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "SSR2",
+   "readout": "CD119",
+   "kind": "other",
+   "cells": 100,
+   "y": 0.24782937774156566,
+   "se": 0.060680738652617715,
+   "errors": 4.084152290240365,
+   "level": 1.6087095817020036,
+   "scale": 2.787521654090645,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 1.121946444194187,
+     "errors": 0.6134040921880146
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.011295182956517269,
+   "f_both": 0.011295182956517269,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK1",
+   "readout": "CD58",
+   "kind": "pathway",
+   "cells": 390,
+   "y": 0.2464222172572883,
+   "se": 0.031273219792360134,
+   "errors": 7.879656104917212,
+   "level": 1.1962415345527366,
+   "scale": 2.1394209037771073,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 1.2210580624465814,
+     "errors": 2.763508088244377
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.03890373769114741,
+   "f_both": 0.03890373769114741,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "readout": "CD119",
+   "kind": "pathway",
+   "cells": 418,
+   "y": 0.24496150374642833,
+   "se": 0.035435807707112486,
+   "errors": 6.912824049930178,
+   "level": 1.3269728320785472,
+   "scale": 2.185296684604199,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 1.0300224034771686,
+     "errors": 0.4752619742750216
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.11894273908725615,
+   "f_both": -0.11894273908725615,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "B2M",
+   "readout": "CD59",
+   "kind": "beside an own or pathway pair",
+   "cells": 280,
+   "y": 0.24011421908020658,
+   "se": 0.040920021945828604,
+   "errors": 5.867890769904239,
+   "level": 1.3461052666624986,
+   "scale": 2.42041016863258,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD59",
+     "role": "own",
+     "ratio": 1.0051400311708434,
+     "errors": 0.08592757844054251
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.03176220384198618,
+   "f_both": 0.03176220384198618,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Control",
+   "event": "CD44",
+   "readout": "CD47",
+   "kind": "beside an own or pathway pair",
+   "cells": 180,
+   "y": 0.23971383732698115,
+   "se": 0.059831661308211714,
+   "errors": 4.006471357900957,
+   "level": 3.0271868375062105,
+   "scale": 6.051368567086029,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 1.0043496701448056,
+     "errors": 0.04761786598917599
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.0024318327312678294,
+   "f_both": -0.0024318327312678294,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD44",
+   "readout": "MHC1",
+   "kind": "beside an own or pathway pair",
+   "cells": 263,
+   "y": 0.23785026305021573,
+   "se": 0.04477870382106764,
+   "errors": 5.311682624862203,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.0432785534367515,
+     "errors": 1.5297584061278136
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.02004024519852287,
+   "f_both": 0.02004024519852287,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD44",
+   "readout": "MHC1",
+   "kind": "beside an own or pathway pair",
+   "cells": 289,
+   "y": 0.22911604860453982,
+   "se": 0.04102959468655925,
+   "errors": 5.584165535995295,
+   "level": 3.681721655730577,
+   "scale": 6.7765430791652745,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 1.020193239969108,
+     "errors": 0.788106559151655
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.029456156679452804,
+   "f_both": 0.029456156679452804,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT1",
+   "readout": "CD119",
+   "kind": "pathway",
+   "cells": 396,
+   "y": 0.22214046750620287,
+   "se": 0.03752477087971531,
+   "errors": 5.919835412673629,
+   "level": 1.3269728320785472,
+   "scale": 2.185296684604199,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 0.9804160332702841,
+     "errors": 0.30529175597803976
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.0989429466200575,
+   "f_both": -0.0989429466200575,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR1",
+   "readout": "CD47",
+   "kind": "pathway",
+   "cells": 198,
+   "y": -0.21594412970685894,
+   "se": 0.04068890448408237,
+   "errors": 5.307199405954441,
+   "level": 3.2255207340791823,
+   "scale": 7.152846519065657,
+   "named": {
+    "ratio": 0.4368889734913147,
+    "used": "CD47",
+    "role": "own",
+    "errors": 9.34134419414488
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.4368889734913147,
+     "errors": 9.34134419414488
+    }
+   ],
+   "f_named": -0.7781295529342507,
+   "f_state": -0.2041619965649918,
+   "f_both": -0.7781295529342507,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "JAK2",
+   "readout": "MHC1",
+   "kind": "pathway",
+   "cells": 244,
+   "y": -0.2148407303985267,
+   "se": 0.04586640408856409,
+   "errors": 4.684054367630122,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.6998536258159892,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 11.045806920457128
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.6998536258159892,
+     "errors": 11.045806920457128
+    }
+   ],
+   "f_named": -0.32628102755192323,
+   "f_state": -0.26471191297074625,
+   "f_both": -0.32628102755192323,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "readout": "CD58",
+   "kind": "pathway",
+   "cells": 418,
+   "y": 0.2128607727144296,
+   "se": 0.03312440533734083,
+   "errors": 6.426100953259186,
+   "level": 1.1962415345527366,
+   "scale": 2.1394209037771073,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 1.0191228383364483,
+     "errors": 0.24706140609198607
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.028060767312791328,
+   "f_both": 0.028060767312791328,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "CD44",
+   "readout": "CD47",
+   "kind": "beside an own or pathway pair",
+   "cells": 263,
+   "y": 0.20977533976005613,
+   "se": 0.04426607182450173,
+   "errors": 4.738964428371602,
+   "level": 3.2255207340791823,
+   "scale": 7.152846519065657,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.9999841999068123,
+     "errors": 0.0002997669997901077
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.010064472315458914,
+   "f_both": 0.010064472315458914,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD44",
+   "readout": "PDL1",
+   "kind": "beside an own or pathway pair",
+   "cells": 289,
+   "y": 0.20804237228406874,
+   "se": 0.051136128134812504,
+   "errors": 4.0684029055856,
+   "level": 2.4706991009435675,
+   "scale": 3.116777180728275,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD274",
+     "role": "own",
+     "ratio": 1.5662950152386987,
+     "errors": 1.8818128957002287
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.02860726702684891,
+   "f_both": 0.02860726702684891,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "HLA-E",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 192,
+   "y": -0.1997229062048364,
+   "se": 0.022010505862129128,
+   "errors": 9.073980737011409,
+   "level": 0.19055443468469066,
+   "scale": 0.4524912658898839,
+   "named": {
+    "ratio": 0.3302653232362569,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 12.196308219884765
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.3302653232362569,
+     "errors": 12.196308219884765
+    }
+   ],
+   "f_named": -0.12352273619711866,
+   "f_state": -0.001487243331414206,
+   "f_both": -0.12352273619711866,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -1.0481147108190725,
+   "f_class": -0.07856519357711897,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.10270700647558906,
+    "forecast_by_the_named_reading_in_the_group": 0.6184705527488839,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TAPBP",
+   "readout": "CD29",
+   "kind": "other",
+   "cells": 220,
+   "y": -0.1979541661217814,
+   "se": 0.04856360450200515,
+   "errors": 4.0761835566305225,
+   "level": 4.406283563561738,
+   "scale": 7.964302908463004,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "ITGB1",
+     "role": "own",
+     "ratio": 0.9125593614647246,
+     "errors": 1.5149875595027569
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.02617620844462456,
+   "f_both": -0.02617620844462456,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "TAPBP",
+   "readout": "HLAE",
+   "kind": "other",
+   "cells": 220,
+   "y": -0.19763892046362164,
+   "se": 0.04112034580419545,
+   "errors": 4.806353560466819,
+   "level": 0.37255211821943524,
+   "scale": 0.6347923538250813,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 1.0410899349900797,
+     "errors": 0.9355510897765689
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.007297548807775061,
+   "f_both": 0.007297548807775061,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "STAT1",
+   "readout": "HLAE",
+   "kind": "pathway",
+   "cells": 203,
+   "y": -0.18951613174896378,
+   "se": 0.04259379190008008,
+   "errors": 4.449383895980566,
+   "level": 0.37255211821943524,
+   "scale": 0.6347923538250813,
+   "named": {
+    "ratio": 0.24338376593677322,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 18.53040825862461
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.24338376593677322,
+     "errors": 18.53040825862461
+    }
+   ],
+   "f_named": -0.2683076618156446,
+   "f_state": -0.07765808076567067,
+   "f_both": -0.2683076618156446,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR2",
+   "readout": "CD119",
+   "kind": "pathway",
+   "cells": 278,
+   "y": 0.18904345307338377,
+   "se": 0.040046982248215,
+   "errors": 4.72054178518807,
+   "level": 1.339009366966784,
+   "scale": 2.1825433504984924,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "IFNGR1",
+     "role": "own",
+     "ratio": 1.0897584652920245,
+     "errors": 0.7738504817295212
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.042537816012234,
+   "f_both": -0.042537816012234,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "readout": "CD58",
+   "kind": "pathway",
+   "cells": 475,
+   "y": 0.18207523178460794,
+   "se": 0.030842809895688793,
+   "errors": 5.9033282765218615,
+   "level": 1.1962415345527366,
+   "scale": 2.1394209037771073,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 0.9714992489151151,
+     "errors": 0.3941758632770599
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.04574991248932177,
+   "f_both": 0.04574991248932177,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "JAK2",
+   "readout": "CD47",
+   "kind": "pathway",
+   "cells": 244,
+   "y": -0.1820494525555949,
+   "se": 0.041777026129118135,
+   "errors": 4.357645084476427,
+   "level": 3.2255207340791823,
+   "scale": 7.152846519065657,
+   "named": {
+    "ratio": 0.44261275653085136,
+    "used": "CD47",
+    "role": "own",
+    "errors": 10.208647677885299
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.44261275653085136,
+     "errors": 10.208647677885299
+    }
+   ],
+   "f_named": -0.7662328750118435,
+   "f_state": -0.17117632823414614,
+   "f_both": -0.7662328750118435,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR2",
+   "readout": "MHC1",
+   "kind": "pathway",
+   "cells": 278,
+   "y": -0.18170922543971457,
+   "se": 0.04357793587130147,
+   "errors": 4.169752922129117,
+   "level": 2.624714308179915,
+   "scale": 4.949456597965174,
+   "named": {
+    "ratio": 0.6792007770917636,
+    "used": "HLA-A+HLA-B+HLA-C",
+    "role": "own",
+    "errors": 12.551407679732293
+   },
+   "readings": [
+    {
+     "what": "HLA-A+HLA-B+HLA-C",
+     "role": "own",
+     "ratio": 0.6792007770917636,
+     "errors": 12.551407679732293
+    }
+   ],
+   "f_named": -0.353186699390458,
+   "f_state": -0.2606966822084613,
+   "f_both": -0.353186699390458,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "JAK1",
+   "readout": "CD309",
+   "kind": "pathway",
+   "cells": 248,
+   "y": -0.18039861720584094,
+   "se": 0.031337917948945436,
+   "errors": 5.756560391144671,
+   "level": 0.12825824839621783,
+   "scale": 0.2177793292870076,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "KDR",
+     "role": "own",
+     "ratio": 0.4874566897158603,
+     "errors": 1.005122323093205
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -2.5478160374660386e-05,
+   "f_both": -2.5478160374660386e-05,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "B2M",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 277,
+   "y": -0.18001376072833794,
+   "se": 0.03854281018365954,
+   "errors": 4.670488733710856,
+   "level": 0.37255211821943524,
+   "scale": 0.6347923538250813,
+   "named": {
+    "ratio": 0.4843325798648348,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 23.578539444049905
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.9841164237711352,
+     "errors": 0.44224147387324314
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.4843325798648348,
+     "errors": 23.578539444049905
+    }
+   ],
+   "f_named": -0.1748131449362644,
+   "f_state": -0.00320941007678167,
+   "f_both": -0.1748131449362644,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -0.48319081257325946,
+   "f_class": -0.0940588302347741,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": 0.9711098986486822,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "CD58",
+   "kind": "pathway",
+   "cells": 321,
+   "y": 0.1739585780485704,
+   "se": 0.038612354772723206,
+   "errors": 4.505256907342501,
+   "level": 1.1962415345527366,
+   "scale": 2.1394209037771073,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD58",
+     "role": "own",
+     "ratio": 0.9868043612666091,
+     "errors": 0.15187363071567211
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.06296032459717074,
+   "f_both": 0.06296032459717074,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "HLA-E",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 203,
+   "y": -0.17333418741627724,
+   "se": 0.04132429172375792,
+   "errors": 4.194486588541455,
+   "level": 0.37255211821943524,
+   "scale": 0.6347923538250813,
+   "named": {
+    "ratio": 0.3460000102990101,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 16.017217533404015
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.3460000102990101,
+     "errors": 16.017217533404015
+    }
+   ],
+   "f_named": -0.22741662939396892,
+   "f_state": -0.008808100058764467,
+   "f_both": -0.22741662939396892,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -0.4652615807009919,
+   "f_class": -0.07856519357711897,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": null,
+    "forecast_by_the_named_reading_in_the_group": 1.3120125509216942,
+    "token_of_the_site_given_to_the_encoder": null
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "CD44",
+   "readout": "CD29",
+   "kind": "beside an own or pathway pair",
+   "cells": 289,
+   "y": 0.17015444641634048,
+   "se": 0.04121792717808605,
+   "errors": 4.128166020604862,
+   "level": 4.595863728507487,
+   "scale": 9.129204284881842,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "ITGB1",
+     "role": "own",
+     "ratio": 1.078157935215716,
+     "errors": 1.2385888258039712
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.00566025247614702,
+   "f_both": 0.00566025247614702,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR2",
+   "readout": "HLAE",
+   "kind": "pathway",
+   "cells": 278,
+   "y": -0.1651508512680801,
+   "se": 0.03748839880943364,
+   "errors": 4.405385572950139,
+   "level": 0.37255211821943524,
+   "scale": 0.6347923538250813,
+   "named": {
+    "ratio": 0.32530523435611336,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 19.16683292319801
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.32530523435611336,
+     "errors": 19.16683292319801
+    }
+   ],
+   "f_named": -0.2355296785204916,
+   "f_state": -0.06778220002582615,
+   "f_both": -0.2355296785204916,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR1",
+   "readout": "CD309",
+   "kind": "pathway",
+   "cells": 198,
+   "y": -0.16080803348884137,
+   "se": 0.03961082189756089,
+   "errors": 4.059699490828879,
+   "level": 0.12825824839621783,
+   "scale": 0.2177793292870076,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "KDR",
+     "role": "own",
+     "ratio": 0.35942017942572846,
+     "errors": 1.1291181645432797
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.011631450141205892,
+   "f_both": -0.011631450141205892,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "B2M",
+   "readout": "CD47",
+   "kind": "beside an own or pathway pair",
+   "cells": 280,
+   "y": 0.15708481490477766,
+   "se": 0.03835629826197724,
+   "errors": 4.095411236816262,
+   "level": 3.2024048933825977,
+   "scale": 6.643680157318093,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 1.0581266807965344,
+     "errors": 0.9999286221776081
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": -0.056301800518080786,
+   "f_both": -0.056301800518080786,
+   "f_none": 0.0
+  },
+  {
+   "condition": "IFNγ",
+   "event": "IFNGR2",
+   "readout": "CD47",
+   "kind": "pathway",
+   "cells": 278,
+   "y": -0.15080236133027203,
+   "se": 0.03642960355264147,
+   "errors": 4.139555378700725,
+   "level": 3.2255207340791823,
+   "scale": 7.152846519065657,
+   "named": {
+    "ratio": 0.4675561066963342,
+    "used": "CD47",
+    "role": "own",
+    "errors": 10.367637962252788
+   },
+   "readings": [
+    {
+     "what": "CD47",
+     "role": "own",
+     "ratio": 0.4675561066963342,
+     "errors": 10.367637962252788
+    }
+   ],
+   "f_named": -0.7159802627828102,
+   "f_state": -0.17322912907794744,
+   "f_both": -0.7159802627828102,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "B2M",
+   "readout": "HLAE",
+   "kind": "own",
+   "cells": 280,
+   "y": -0.1502241451675605,
+   "se": 0.01926957759999221,
+   "errors": 7.795923101481021,
+   "level": 0.19055443468469066,
+   "scale": 0.4524912658898839,
+   "named": {
+    "ratio": 0.3976337642881558,
+    "used": "B2M",
+    "role": "partner",
+    "errors": 31.066759558101204
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 1.1468488771147347,
+     "errors": 2.8611146616880814
+    },
+    {
+     "what": "B2M",
+     "role": "partner",
+     "ratio": 0.3976337642881558,
+     "errors": 31.066759558101204
+    }
+   ],
+   "f_named": -0.1103843142342386,
+   "f_state": -0.010049850438140148,
+   "f_both": -0.1103843142342386,
+   "f_none": 0.0,
+   "above_the_background": false,
+   "share_of_its_level": -0.788352920865555,
+   "f_class": -0.0940588302347741,
+   "class_pairs": 7,
+   "first_part": {
+    "readable_from_one_cell_at_the_best_view": 0.41704950870112,
+    "forecast_by_the_named_reading_in_the_group": 0.7347974196232941,
+    "token_of_the_site_given_to_the_encoder": {
+     "its cells": 0.8992805755395683,
+     "control cells": 0.9007123775601068
+    }
+   }
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "readout": "HLAE",
+   "kind": "pathway",
+   "cells": 418,
+   "y": -0.14274850453108576,
+   "se": 0.01571860422569615,
+   "errors": 9.081500016249928,
+   "level": 0.19055443468469066,
+   "scale": 0.4524912658898839,
+   "named": {
+    "ratio": 0.2843458649713695,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 18.882201431630477
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.2843458649713695,
+     "errors": 18.882201431630477
+    }
+   ],
+   "f_named": -0.1325780690061404,
+   "f_state": -0.05678962866193641,
+   "f_both": -0.1325780690061404,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT1",
+   "readout": "HLAE",
+   "kind": "pathway",
+   "cells": 396,
+   "y": -0.1396802040728847,
+   "se": 0.01654982640819551,
+   "errors": 8.43998001113261,
+   "level": 0.19055443468469066,
+   "scale": 0.4524912658898839,
+   "named": {
+    "ratio": 0.23915883914207992,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 19.5731491051177
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.23915883914207992,
+     "errors": 19.5731491051177
+    }
+   ],
+   "f_named": -0.14156973767662692,
+   "f_state": -0.05252483353401341,
+   "f_both": -0.14156973767662692,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "STAT1",
+   "readout": "CD117",
+   "kind": "pathway",
+   "cells": 396,
+   "y": 0.12698209771852703,
+   "se": 0.024470363741954812,
+   "errors": 5.189219868473565,
+   "level": -0.0005897698674097655,
+   "scale": -0.0016167634185091247,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "KIT",
+     "role": "own",
+     "ratio": 0.0,
+     "errors": 0.45989465997547874
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.02757463326629247,
+   "f_both": 0.02757463326629247,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "HLAE",
+   "kind": "pathway",
+   "cells": 321,
+   "y": -0.1263743743455681,
+   "se": 0.018513366663588687,
+   "errors": 6.826115241055314,
+   "level": 0.19055443468469066,
+   "scale": 0.4524912658898839,
+   "named": {
+    "ratio": 0.2287170032516444,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 17.971688916399344
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.2287170032516444,
+     "errors": 17.971688916399344
+    }
+   ],
+   "f_named": -0.14365908671622518,
+   "f_state": -0.04893005308909901,
+   "f_both": -0.14365908671622518,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK1",
+   "readout": "HLAE",
+   "kind": "pathway",
+   "cells": 390,
+   "y": -0.12037278521986335,
+   "se": 0.01697297166710146,
+   "errors": 7.092027700321959,
+   "level": 0.19055443468469066,
+   "scale": 0.4524912658898839,
+   "named": {
+    "ratio": 0.29779889448708646,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 17.93577140379439
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.29779889448708646,
+     "errors": 17.93577140379439
+    }
+   ],
+   "f_named": -0.1299166238180684,
+   "f_state": -0.062132368206822684,
+   "f_both": -0.1299166238180684,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "JAK2",
+   "readout": "CD117",
+   "kind": "pathway",
+   "cells": 418,
+   "y": 0.10472205511099625,
+   "se": 0.02051341345527457,
+   "errors": 5.105052620292665,
+   "level": -0.0005897698674097655,
+   "scale": -0.0016167634185091247,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "KIT",
+     "role": "own",
+     "ratio": 0.0,
+     "errors": 0.4716730940189232
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.02020031273429755,
+   "f_both": 0.02020031273429755,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "readout": "HLAE",
+   "kind": "pathway",
+   "cells": 475,
+   "y": -0.10448524280220582,
+   "se": 0.01697042416997447,
+   "errors": 6.156902252748053,
+   "level": 0.19055443468469066,
+   "scale": 0.4524912658898839,
+   "named": {
+    "ratio": 0.30557105506795446,
+    "used": "HLA-E",
+    "role": "own",
+    "errors": 19.443959767494803
+   },
+   "readings": [
+    {
+     "what": "HLA-E",
+     "role": "own",
+     "ratio": 0.30557105506795446,
+     "errors": 19.443959767494803
+    }
+   ],
+   "f_named": -0.1283822606186478,
+   "f_state": -0.050808112720199625,
+   "f_both": -0.1283822606186478,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR1",
+   "readout": "CD117",
+   "kind": "pathway",
+   "cells": 321,
+   "y": 0.09915686759665002,
+   "se": 0.022534352335700995,
+   "errors": 4.400253715726127,
+   "level": -0.0005897698674097655,
+   "scale": -0.0016167634185091247,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "KIT",
+     "role": "own",
+     "ratio": 14.207347991145237,
+     "errors": 1.3059151483259623
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.02720751497327313,
+   "f_both": 0.02720751497327313,
+   "f_none": 0.0
+  },
+  {
+   "condition": "Co-culture",
+   "event": "IFNGR2",
+   "readout": "CD117",
+   "kind": "pathway",
+   "cells": 475,
+   "y": 0.07545467989275541,
+   "se": 0.01863393944036876,
+   "errors": 4.049314431562958,
+   "level": -0.0005897698674097655,
+   "scale": -0.0016167634185091247,
+   "named": {
+    "ratio": 1.0,
+    "used": null,
+    "role": null,
+    "errors": 0.0
+   },
+   "readings": [
+    {
+     "what": "KIT",
+     "role": "own",
+     "ratio": 0.0,
+     "errors": 0.5005512623778812
+    }
+   ],
+   "f_named": 0.0,
+   "f_state": 0.024187219949396772,
+   "f_both": 0.024187219949396772,
+   "f_none": 0.0
+  }
+ ]
+}
