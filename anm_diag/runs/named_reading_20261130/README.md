@@ -107,6 +107,39 @@ and 0.87, but by 0.6 to 3.8 errors: with a hundred cells and few counts a halvin
 - **Nothing here tests the model, and nothing is confirmatory.** The reading was amended after its result; the
   amended numbers describe these units and are not a test of the amended rule.
 
+## Where the change that is not forecast lies
+
+*Derived afterwards, on 30 November, from `results/named_amended.json`; exploratory.* The owner asked whether the
+count on the candidate is still needed, and where the root of the problem is. Over the 120 pairs that change, with
+the named reading where it is used and the state elsewhere, 58% of the squared change is forecast (with the class
+of the edge in place of the named reading it is 58% as well). Each kind's part of the squared change, times the
+share that is not forecast, gives the other 42 points:
+
+| kind | points not forecast | can a better model of the RNA supply them |
+|---|---|---|
+| own | 26.1 | no: they do not show in the transcript of the gene |
+| other | 10.0 | mostly not, by mechanism: 15 of the 22 pairs come from SSR2, TAPBP and ITGA3, genes of the processing, the delivery to the surface and the pairing of proteins. Not measured in this run |
+| pathway | 5.0 | possibly: the one part known to be lost inside the model (runs 41 and 42: for IRF1, 0.89 in the input and 0.52 in the state) |
+| beside an own or pathway pair | 1.0 | |
+
+So on this library a better encoder has about 5 points to gain at most, and the closed units are expected to hold
+about 2 protein pairs on which a gain could be tested (run 54). **The link that corrects the model has not closed
+because the model is not what limits a protein forecast here.** Neither the repair nor the form in which the model
+was trained is the binding constraint: with a perfect repair there would still be about 5 points to take.
+
+Two consequences, both the owner's decision.
+
+- *The count on the candidate with proteins loses its purpose.* It was to confirm the rule on fresh data, and the
+  rule did not beat the class. Proposed: do not fetch the file for that.
+- *Two ways on.* One: take the verdict. The loop has closed on the system of the model and the graph (the audit
+  finds a gap, the graph supplies it by rule, data not seen admit it, the final test passes), and the audit's
+  verdict on the encoder is that nothing here is worth repairing; that holds for one study, one model and
+  knockouts. Two: to show an audit, then a corrected model, then a better sealed test, move to where the model is
+  the limit, and count the faults that cost something before any repair. Candidates: donors and disease, where no
+  event is named and the graph cannot stand in (the 73 reserve donors); a model with a planted, known fault, which
+  is the cleanest and speaks for the method, not for TEDDY; Chen 2025, where the author expects the state to
+  carry the broad changes as it does here (a guess).
+
 ## The third thing: the candidate with proteins
 
 The processed object of Chen 2025 (Zenodo record 16020737, one file of 28 GB) **was not fetched**: the host is not
