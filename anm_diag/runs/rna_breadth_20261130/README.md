@@ -141,6 +141,45 @@ and on the units already read: components that have been shown the other knockou
 to beat is then known. Training a small model built natively on the TEG, and its sealed test, need public knockout
 data with RNA, which could not be fetched from the author's workspace, and the owner's word.
 
+## Where this leaves the work
+
+*Asked by the owner on the evening of 30 November: what is most needed now, what the limits are, and what to do to
+repair or better the model. No new number.*
+
+**The limits, the first of which the others wait on.**
+
+1. *Nothing is known that is worth repairing.* For proteins the model has about 5 points to gain on this library
+   (run 55). For the RNA there is a gap (0.41 against 0.59 where 10 to 99 genes move), and no use is known yet in
+   which that gap costs a forecast.
+2. *The data are used up.* The 95 closed units are expected to hold about 2 protein pairs (run 54); THP-1 has no
+   unit that was not read.
+3. *The model itself was never changed.* Every repair acted outside it or at its end. That a model trained under the
+   TEG could be corrected is not tested.
+4. *The yardstick is not low.* For the RNA a linear summary with nothing trained reads more than the state; a
+   trained model has to beat it first.
+5. *The evidence is narrow.* One library, one model, knockouts, linear readouts; runs 55 and 56 are exploratory.
+
+**What is most needed: a place where the gap of the model costs a forecast and where questions are left to test a
+repair.** The author now proposes the candidate with proteins for that
+([Chen 2025](https://doi.org/10.1038/s41586-025-08795-5)) (not read in full), and had proposed on the night
+before not to count it. What changed is this run. The count was then meant to confirm the naming rule, which did
+not win. Now it is known where the state is weak: changes of narrow and middle breadth. The candidate knocks out
+107 nuclear factors and measures 317 protein epitopes with the RNA (by the preprint of its method,
+[Chen 2025, icCITE-seq](https://doi.org/10.1101/2025.01.11.632564)), and knockouts of
+such factors may often be of that breadth, while the differences between donors are mostly broad, where the state
+does as well as the yardstick. That is an expectation and not a result, so the first thing to do with the file is to
+count: the protein pairs that change, and of those what the state reads, what the components of the control cells
+read and what the RNA itself reads. Its cells were fixed, so their RNA may differ from what the model was trained
+on; the Nature paper was not read in full, and what the file holds is known only when it is opened.
+
+**The order of a repair, once there is such a place.** The cheapest first: the components of the control cells kept
+beside the state, with nothing trained; then a state kept in blocks by the TEG; and only if those fall short, a
+small model trained natively on the TEG. Each is tried on units set aside for development and then read once on
+closed units, and has to beat two things: what is done now, and the linear summary that is not trained.
+
+**Waiting for the owner:** the file of the candidate (28 GB, which could not be fetched from the author's
+workspace); the word to make the second yardstick proposed above; any training.
+
 ## How to make the numbers again
 
 ```
