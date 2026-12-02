@@ -146,6 +146,19 @@ data with RNA, which could not be fetched from the author's workspace, and the o
 *Asked by the owner on the evening of 30 November: what is most needed now, what the limits are, and what to do to
 repair or better the model. No new number.*
 
+**How far the loop has closed** (asked again on 2 December: what has been reached, and whether the loop cannot be
+closed).
+
+- *The outer loop, the model with the graph: closed.* The audit finds what the model does not read, the graph
+  supplies it by rule, and the final test, read once, passes: 95.3% of 2,564 pairs within the range where 90% was
+  required, and on the 160 pairs where the graph has something to say the error falls from 0.336 to 0.140 (run 49).
+- *The prediction head: located and repaired, not yet tested sealed.* A sealed run located the loss in the head; with
+  a simple readout in its place the share not read falls from 0.91 to 0.037. A passed sealed test of a repaired model
+  is still lacking.
+- *The inner loop, the model itself: not closed, and not closable on this library.* The fault of the encoder is
+  located (the state does not keep a narrow change). For proteins there are about 5 points to take and about 2 pairs
+  never read. The reason lies in the data, not in the method.
+
 **The limits, the first of which the others wait on.**
 
 1. *Nothing is known that is worth repairing.* For proteins the model has about 5 points to gain on this library
