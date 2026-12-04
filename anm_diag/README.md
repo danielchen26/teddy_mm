@@ -2,8 +2,9 @@
 
 Basis: the ANM paper (Active Neural Matter, arXiv 2610.14549), §2.2–§2.3, Table 2 and §8.3.
 
-**What was tested with it and what came out:** [`docs/ANM_DIAGNOSIS.md`](../docs/ANM_DIAGNOSIS.md).
-This page is the how-to.
+**What was tested with it and what came out:** [`docs/ANM_DIAGNOSIS.md`](../docs/ANM_DIAGNOSIS.md); the close of the
+first chapter, [`chapters/1_knockout_screens.md`](chapters/1_knockout_screens.md), and the plan of the second,
+[`chapters/2_correcting_the_model.md`](chapters/2_correcting_the_model.md). This page is the how-to.
 
 One diagnosis = **one declaration** (YAML; template in `declarations/TEMPLATE.yaml`) + **one adapter** (turns a dataset
 into arrays). The declaration names the frozen system, the measurements, the source perturbation, the readouts, the
