@@ -35,7 +35,16 @@ change still be recovered from each stage of the computation** (normalized RNA �
 Run with [`anm_diag/`](anm_diag/), a declaration-driven runner that rejects illegal designs before any statistic and
 seals the design with data and code hashes. Full write-up: [`docs/ANM_DIAGNOSIS.md`](docs/ANM_DIAGNOSIS.md).
 
-**Where this stands (12 Nov 2026).** TEDDY's own stages keep the PD-L1 response to IFN-γ-pathway knockouts; the teddy_mm
+**Where this stands (4 December 2026): the first chapter is closed**
+([`anm_diag/chapters/1_knockout_screens.md`](anm_diag/chapters/1_knockout_screens.md)). On the two knockout screens
+the loop closes on the model with the graph (the final audit, read once: 95.3% of 2,564 pairs inside their intervals;
+error 0.336 → 0.140 where the graph has something to say). The loop that would correct the model itself is not
+closed, and these data cannot close it: the encoder's fault is located (a change of a few genes is kept less well than
+by 512 components of the control cells) and costs no protein forecast here (a better encoder has about 5 points of 100
+to take), and the questions never read are used up. The next chapter looks for a place where the fault costs a
+forecast ([`anm_diag/chapters/2_correcting_the_model.md`](anm_diag/chapters/2_correcting_the_model.md)).
+
+**Where this stood on 12 Nov 2026.** TEDDY's own stages keep the PD-L1 response to IFN-γ-pathway knockouts; the teddy_mm
 phase-1 head loses about half of it, starting at its first network (the MLP). On knockouts of genes a repair never saw,
 repairing that step removes 84% and 91% of what the head loses (melanoma and THP-1), and repairing the decoder
 removes 5% and 15%: the located step is the one that matters. No repaired head is yet shown to be free of the loss.
