@@ -185,6 +185,11 @@ count: the protein pairs that change, and of those what the state reads, what th
 read and what the RNA itself reads. Its cells were fixed, so their RNA may differ from what the model was trained
 on; the Nature paper was not read in full, and what the file holds is known only when it is opened.
 
+*Corrected on 6 December:* the candidate does not knock out 107 nuclear factors; that is another experiment of the
+method's preprint. Its screen has 295 knockouts (905 guides), candidate regulators of FOXP3 with controls, read with
+277 surface and 46 intracellular epitopes (the accepted manuscript, read for its design); see [chapter
+2](../../chapters/2_correcting_the_model.md).
+
 **The order of a repair, once there is such a place.** The cheapest first: the components of the control cells kept
 beside the state, with nothing trained; then a state kept in blocks by the TEG; and only if those fall short, a
 small model trained natively on the TEG. Each is tried on units set aside for development and then read once on
