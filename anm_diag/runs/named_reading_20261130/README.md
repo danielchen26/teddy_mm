@@ -228,6 +228,12 @@ and most of the panel is surface markers, so such pairs are likely a handful (th
 include IRF4, STAT3, T-bet, TCF7 and FOXP3), not hundreds. That is an estimate from the method's preprint, not a
 count on the object of the Nature paper.
 
+*Corrected on 6 December.* The numbers above belong to another experiment of the method's preprint. The screen of the
+Nature paper (its accepted manuscript, read for its design) has 295 knockouts made by 905 guides, candidate regulators
+of FOXP3 with controls, in CD4 T cells polarized toward regulatory T cells, read with 277 surface and 46 intracellular
+epitopes. The estimate of own-protein pairs above does not apply to it; see [chapter
+2](../../chapters/2_correcting_the_model.md).
+
 ## Limits
 
 - One study, one library, units read before; the kinds and the classes are those of earlier runs.
