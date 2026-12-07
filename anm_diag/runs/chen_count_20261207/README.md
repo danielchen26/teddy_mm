@@ -74,8 +74,33 @@ not in the RNA as a readout fitted on control cells finds it.
 The closed third, 98 knockouts and 7 control guides, stays closed and unread. The plan leaves the next place to the
 owner: a model with a fault planted by hand (kept in reserve), or a place of another kind.
 
+## Where the change is lost (exploratory, read after the gate)
+
+Asked on 7 December, after the gate: where the root lies. The verdict does not change. `carried` lets the readout
+learn from the knockout's own cells (of the other half); `read` shows it control cells only.
+
+| over the 881 pairs | carried | read |
+|---|---|---|
+| the state | 0.525 | 0.281 |
+| the first yardstick (components of the control cells) | 0.518 | 0.284 |
+| the second yardstick (components that saw the other knockouts) | 0.708 | 0.313 |
+
+For none of the 122 knockouts, in any summary, does `carried` rest on the identity convention (overlap < 0.10): it
+is measured, not assumed ([`scripts/probe57.py`](scripts/probe57.py), [`results/probe57.json`](results/probe57.json)).
+
+1. **The largest loss is the readout's.** Of what a summary carries of the change, a readout that has seen only
+   control cells reads about half: the relation of RNA to protein learned on unperturbed cells does not hold in
+   knocked-out ones.
+2. **The encoder loses a part the gate could not see.** The state carries as much as components of the control cells,
+   and 0.18 less than components that saw the other knockouts. Part of that may be the number of cells they were
+   fitted on (about 68,000 against 1,931), which these data cannot separate from having seen perturbations.
+3. **G2 was set on `read`**, where the readout holds every summary between 0.28 and 0.38 and the differences between
+   them are hidden.
+4. **Two thirds of the knockouts do not lower their own transcript** (26 of 90 do): which gene was knocked out is
+   mostly not in the RNA at all, only in the event.
+
 ## Files
 
 `DESIGN.md`; `scripts/export_dev.R`, `scripts/states57.py`, `scripts/count57.py`; `results/count57.json` (the
 summary, the null, the kinds, the gate, the checks), `results/per_knockout.json`, `results/states_manifest.json`,
-`results/export.txt`.
+`results/export.txt`; exploratory, after the gate: `scripts/probe57.py`, `results/probe57.json`.
