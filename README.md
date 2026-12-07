@@ -42,7 +42,9 @@ error 0.336 → 0.140 where the graph has something to say). The loop that would
 closed, and these data cannot close it: the encoder's fault is located (a change of a few genes is kept less well than
 by 512 components of the control cells) and costs no protein forecast here (a better encoder has about 5 points of 100
 to take), and the questions never read are used up. The next chapter looks for a place where the fault costs a
-forecast ([`anm_diag/chapters/2_correcting_the_model.md`](anm_diag/chapters/2_correcting_the_model.md)).
+forecast ([`anm_diag/chapters/2_correcting_the_model.md`](anm_diag/chapters/2_correcting_the_model.md)). Its candidate,
+a screen of 295 knockouts in primary human T cells with 323 proteins, was opened on 7 December and a third of its
+knockouts sealed by lot before any count was read ([`anm_diag/chapters/2_seal/`](anm_diag/chapters/2_seal/)).
 
 **Where this stood on 12 Nov 2026.** TEDDY's own stages keep the PD-L1 response to IFN-γ-pathway knockouts; the teddy_mm
 phase-1 head loses about half of it, starting at its first network (the MLP). On knockouts of genes a repair never saw,
