@@ -1,8 +1,10 @@
 # Chapter 2: correcting the model itself — the plan
 
 Written on 4 December 2026, on the owner's word to close chapter 1 and go on. Every threshold below is fixed before
-the file it applies to is opened. **Where it stands, 7 December:** steps 0 and 1 are done, the file opened and the lot
-sealed ([`2_seal/`](2_seal/)); no count has been read. Chapter 1:
+the file it applies to is opened. **Where it stands, 7 December:** steps 0 to 2 are done. The file was opened, the lot
+sealed ([`2_seal/`](2_seal/)), and the count made on the development knockouts
+([run 57](../runs/chen_count_20261207/)). **The gate fails on G2, by 0.003, and chapter 2 stops on this file.** The
+closed third stays unread. Chapter 1:
 [`1_knockout_screens.md`](1_knockout_screens.md).
 
 ## The question
@@ -95,6 +97,13 @@ The place tests a model only if all three hold on the development knockouts:
 
 If the gate fails, chapter 2 says so and stops on this file. That would be a second library where the encoder is not
 what limits a protein forecast. The model with a planted fault is then the owner's decision.
+
+*Counted on 7 December* ([run 57](../runs/chen_count_20261207/)). G1 holds: the closed third is expected to hold 55.8
+[49.3, 62.3] knockouts with a protein pair that changes, and 433 [333, 548] pairs. G3 holds: 0.992 of the squared
+change is in pairs that are not own. **G2 fails**: over 881 protein pairs that change, the RNA itself reads 0.377 of
+the squared change and the state 0.281, a difference of 0.097 [0.066, 0.129], short of 0.10. The state reads as much
+as 512 components of the control cells (0.284); components that saw the other knockouts read 0.313. Most of the
+change, 0.62 of it, is read by no linear readout of the RNA.
 
 ## Step 3. Corrections of the model, on the development knockouts
 
