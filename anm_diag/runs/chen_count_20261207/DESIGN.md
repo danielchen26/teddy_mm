@@ -56,13 +56,14 @@ phospho-STAT5; ZBTB7B† – ThPOK. CD3D – CD3 is not own: the antibody binds 
 1. **the state**: TEDDY-G 70M, the mean of the last layer, made by the official tokeniser as in chapter 1 (counts
    per 10,000 divided by the gene medians, the 2,048 largest in order). Genes are named by symbol in this file; they
    are mapped to TEDDY's vocabulary through the 10x GRCh38-3.0.0 feature table, as teddy_mm maps its own genes
-   (`tools/symbol_map_10x.py`). The share of counts that maps is reported.
-2. **the first yardstick**: 512 components of the log values of the judged genes, fitted on the control cells alone
-   (run 56).
+   (`tools/symbol_map_10x.py`). The share of counts that maps is reported. As in runs 53 to 56, each cell's state
+   is scaled to unit length.
+2. **the first yardstick**: 512 components of log(1 + counts per 10,000) of the genes detected in at least 1% of the
+   control cells, fitted on the control cells alone, as run 56 made them.
 3. **the second yardstick**: 512 components fitted on the control cells and the cells of the other development
    knockouts. The knockouts are split into ten folds by seed 20261207; a knockout is read with the components fitted
    without its fold. It has seen as much as a model trained on these knockouts would, and never this one.
-4. **the RNA itself**: the log values of all judged genes.
+4. **the RNA itself**: the same log values of the same genes, whole: what the two yardsticks summarize.
 
 **What is read** is the `read` share of `account.reading`: a readout of each epitope fitted on the control cells of
 one half of the cells and applied to the knockout's cells of the other half, both ways, the change and what is read
