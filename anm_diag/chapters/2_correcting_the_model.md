@@ -1,7 +1,8 @@
 # Chapter 2: correcting the model itself — the plan
 
-Written on 4 December 2026, on the owner's word to close chapter 1 and go on. **Nothing of it has run.** Every
-threshold below is fixed before the file it applies to is opened. Chapter 1:
+Written on 4 December 2026, on the owner's word to close chapter 1 and go on. Every threshold below is fixed before
+the file it applies to is opened. **Where it stands, 7 December:** steps 0 and 1 are done, the file opened and the lot
+sealed ([`2_seal/`](2_seal/)); no count has been read. Chapter 1:
 [`1_knockout_screens.md`](1_knockout_screens.md).
 
 ## The question
@@ -34,7 +35,7 @@ for its design; an author correction followed on 10 July 2025,
 toward regulatory T cells (anti-CD3 and anti-CD28 with TGF-β, IL-2 and ascorbate), carry one of 295 knockouts made by
 905 guides: candidate regulators of FOXP3 from a genome-wide screen, with controls. Each cell is fixed and
 permeabilized, and its RNA is read with 277 surface and 46 intracellular epitopes. How many cells the processed file
-holds was not stated in what was read. It is chosen because it has knockouts, RNA and proteins in the same cell, many
+holds was not stated in what was read (it holds 114,398: step 0). It is chosen because it has knockouts, RNA and proteins in the same cell, many
 more knockouts than chapter 1 had, and regulators of a transcription factor among them, whose changes may often be of
 narrow or middle breadth, where chapter 1 found the state weakest. That is an expectation; step 2 counts it. The
 others were weighed and set aside: the donors (the encoder is not the limit there); the public screens with RNA alone
@@ -54,11 +55,18 @@ memory, which may need more memory than the file is large. Then `tools/inspect_r
 and its table of cells, and reads no value of a count matrix. TEDDY's states for these cells are computed on the
 owner's machine, as for chapter 1.
 
+*Done on 7 December.* A Seurat object of 114,398 cells: 29,297 genes, 277 surface and 46 intracellular epitopes, 907
+guides; 295 knockouts, each in both donors, and 2,938 control cells with 20 non-targeting guides
+([`2_seal/`](2_seal/README.md)).
+
 ## Step 1. The split, sealed before any count is read
 
 The unit is the knockout, with all its cells. From the table of cells alone, a third of the knockouts are drawn by
 lot (seed 20261204) and closed; the controls are split the same way. The lot and the sha256 of the file are committed
 before any count matrix is read. The closed knockouts are not read until step 4.
+
+*Sealed on 7 December.* Closed: 98 knockouts and 7 control guides (38,613 cells). Development: 197 knockouts and 13
+control guides (75,785 cells). The lot, the method and both sha256 are in [`2_seal/seal.json`](2_seal/seal.json).
 
 ## Step 2. The count, on the development knockouts (nothing trained)
 
@@ -125,5 +133,5 @@ is known only when it is opened. Computing the states needs time on the owner's 
 
 ## What needs the owner's word
 
-The download. Any training (step 3, second correction). The sealed read (step 4). The 95 closed melanoma units and
+The download (given on 6 December, done on 7 December). Any training (step 3, second correction). The sealed read (step 4). The 95 closed melanoma units and
 the 73 reserve donors stay closed throughout.
